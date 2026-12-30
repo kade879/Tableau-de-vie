@@ -1304,6 +1304,115 @@ html.app-ouverte #accueil,html.app-ouverte #voyage,html.app-ouverte #tableau,htm
   #rail,.tl-b,.sup,.livre .couv,.crs{transition:none!important}
   .eau-verre .vague,.eau-verre .vague2,.dots circle.on,.mod.edition .sup::after{animation:none!important}
 }
+
+/* ---- module Mes habitudes ---- */
+.t-ic{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.16);font-size:18px;color:#fff}
+.t-ic .ph-fire{color:#FFD36E;filter:drop-shadow(0 0 6px rgba(255,211,110,.7))}
+.hj-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-bottom:10px}
+.hj{position:relative;display:flex;align-items:center;gap:10px;padding:9px 12px 9px 9px;border-radius:16px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);color:#fff;text-align:left;font:inherit;font-size:14px;transition:background .35s var(--ease),border-color .35s,box-shadow .35s,transform .2s var(--ease)}
+.hj:hover{background:rgba(255,255,255,.13)}
+.hj:active{transform:scale(.97)}
+.hj::after{content:"";position:absolute;top:8px;right:8px;width:7px;height:7px;border-radius:50%;background:var(--dc);box-shadow:0 0 6px var(--dc)}
+.hj-i{width:34px;height:34px;flex:none;border-radius:11px;display:grid;place-items:center;font-size:18px;background:color-mix(in srgb,var(--c) 32%,transparent)}
+.hj-n{flex:1;line-height:1.25}
+.hj-c{width:24px;height:24px;flex:none;border-radius:50%;border:1.5px solid rgba(255,255,255,.55);display:grid;place-items:center;font-size:13px;margin-right:8px}
+.hj.auto .hj-c{border-style:dashed;color:rgba(255,255,255,.8)}
+.hj.on{background:color-mix(in srgb,var(--c) 30%,rgba(255,255,255,.08));border-color:color-mix(in srgb,var(--c) 70%,#fff);box-shadow:0 0 18px -6px var(--c)}
+.hj.on .hj-c{background:#fff;border:0;color:var(--encre);box-shadow:0 0 12px rgba(255,255,255,.7)}
+.hab-gt{display:flex;align-items:center;gap:10px;margin:22px 0 12px;font:500 15px/1.2 Inter,system-ui,sans-serif;color:#fff}
+.hab-gt:first-of-type{margin-top:0}
+.hab-gt .ph{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 40%,transparent);font-size:16px}
+.hab-gt small{font-size:12px;color:var(--texte-pale);font-weight:500}
+
+/* ---- roue de la vie automatique ---- */
+.rw-barre{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 18px}
+.rw-p{gap:8px}
+.rw-p .ph-caret-down{font-size:13px;opacity:.8}
+.rw-nav{display:flex;align-items:center;gap:8px;padding:4px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2)}
+.rw-nav b{min-width:150px;text-align:center;font:400 22px/1 "Cormorant Garamond",serif}
+.rw-nav button[disabled]{opacity:.3;pointer-events:none}
+.rw-menu{display:grid;gap:4px;min-width:200px}
+.rw-menu button{display:flex;align-items:center;gap:10px;padding:9px 12px;border:0;border-radius:12px;background:none;color:inherit;font:inherit;font-size:14px;text-align:left}
+.rw-menu button:hover,.rw-menu button.act{background:rgba(255,255,255,.14)}
+.rw-menu .ph-check{margin-left:auto}
+.rw-q.on{color:#fff}
+.rw-aide{margin:0 0 14px;padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);font-size:13.5px;line-height:1.55;color:var(--texte-doux);overflow:hidden}
+.rw-aide p{margin:0 0 6px;color:#fff}
+.rw-aide ol{margin:0;padding-left:20px;display:grid;gap:6px}
+.rw-aide b{color:#fff;font-weight:600}
+.roue .seg-r.pale{opacity:.4}
+.roue .seg-r.sel{filter:brightness(1.12) drop-shadow(0 0 14px rgba(255,255,255,.55))!important}
+.dom{display:block;padding:0;overflow:hidden;transition:background .3s,border-color .3s}
+.dom.ouvert{background:rgba(255,255,255,.14);border-color:color-mix(in srgb,var(--c) 60%,#fff)}
+.dom-h{width:100%;display:flex;align-items:center;gap:12px;padding:10px 14px;border:0;background:none;color:#fff;font:inherit;text-align:left}
+.dom-t{flex:1;min-width:0}
+.dom-v{font:400 26px/1 "Cormorant Garamond",serif}
+.dom-v small{font:500 11px Inter,system-ui,sans-serif;color:var(--texte-pale);margin-left:2px;display:inline}
+.dom-v small::before{display:none}
+.dom .car{font-size:14px;opacity:.7;transition:transform .35s var(--ease)}
+.dom.ouvert .car{transform:rotate(180deg)}
+.dom-b{height:3px;margin:0 14px 10px;border-radius:3px;background:rgba(255,255,255,.12);overflow:hidden}
+.dom-b i{display:block;height:100%;border-radius:3px;background:var(--c);box-shadow:0 0 8px var(--c)}
+.dom-d{padding:2px 14px 14px;display:grid;gap:8px}
+.dom-d .lib{margin:6px 0 0}
+.dd-l{display:grid;grid-template-columns:22px 1fr auto;align-items:center;gap:4px 10px;font-size:13.5px}
+.dd-l em{font-style:normal;font-size:12px;color:var(--texte-pale)}
+.dd-l b{font-weight:600;font-size:13px}
+.dd-l .mini{grid-column:2/4;height:4px;border-radius:4px;background:rgba(255,255,255,.12);overflow:hidden}
+.dd-l .mini i{display:block;height:100%;border-radius:4px}
+.dom-a{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.focus{border-color:color-mix(in srgb,var(--c) 60%,rgba(255,255,255,.3))}
+
+/* ---- bibliothèque ---- */
+.ap-sous{margin:6px 0 0;font-size:14px;color:var(--texte-doux)}
+.ap-sous .lien-s{font-size:14px}
+.bib-haut{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:18px;margin-bottom:18px}
+.bib-bas{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;margin-bottom:28px}
+.ec{position:relative;display:flex;gap:28px;align-items:center;padding:26px;border-radius:28px;overflow:hidden;
+  background:linear-gradient(140deg,rgba(28,14,52,.72),rgba(40,20,70,.55));border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 60px -30px rgba(15,5,35,.7),inset 0 1px 0 rgba(255,255,255,.18)}
+.ec::before{content:"";position:absolute;width:340px;height:340px;left:-90px;top:-120px;border-radius:50%;background:var(--c,#C9A7F0);filter:blur(90px);opacity:.35;pointer-events:none}
+.ec-couv{flex:none;width:170px;perspective:900px;position:relative}
+.ec-couv .couv{transform:rotateY(-12deg);box-shadow:18px 24px 40px -14px rgba(0,0,0,.6),inset 4px 0 0 rgba(0,0,0,.12)}
+.ec-couv .couv h4{font-size:24px}
+.couv.fantome{background:rgba(255,255,255,.08)!important;border:1.5px dashed rgba(255,255,255,.4);display:grid;place-items:center;font-size:44px;color:rgba(255,255,255,.6)}
+.couv.fantome::after{display:none}
+.ec-i{position:relative;flex:1;min-width:0}
+.ec-i h2{margin:2px 0 2px;font:400 clamp(28px,3.4vw,40px)/1.05 "Cormorant Garamond",serif;color:#fff;text-wrap:balance}
+.ec-a{margin:0 0 14px;font-size:14px;color:var(--texte-doux)}
+.ec-n{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
+.ec-n b{display:inline-block;font:400 64px/1 "Cormorant Garamond",serif;color:#fff;text-shadow:0 0 24px rgba(255,255,255,.35)}
+.ec-n span{font-size:14px;color:var(--texte-doux)}
+.ec-n em{margin-left:auto;font-style:normal;font-size:13px;color:var(--texte-pale)}
+.ec-b{height:7px;margin-bottom:16px}
+.ec-act{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:8px}
+.ec-act .pilule{position:relative}
+.ec-plus{position:absolute;left:50%;top:-6px;transform:translateX(-50%);font-weight:700;font-size:15px;color:#fff;text-shadow:0 0 10px rgba(255,255,255,.8);pointer-events:none}
+.ec .note{margin:0}
+.bib-haut .alire{align-self:start}
+.alire .al-l{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.al-l li{display:flex;align-items:center;gap:12px;padding:8px 4px;border-bottom:1px solid rgba(255,255,255,.1)}
+.al-l li:last-child{border:0}
+.al-l .n{width:26px;height:26px;flex:none;border-radius:8px;display:grid;place-items:center;font:500 18px/1 "Cormorant Garamond",serif;background:color-mix(in srgb,var(--c) 45%,transparent);color:#fff}
+.al-t{flex:1;min-width:0;border:0;background:none;padding:0;color:#fff;text-align:left;font:inherit}
+.al-t b{display:block;font-weight:500;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.al-t small{font-size:12px;color:var(--texte-pale)}
+.pilule.petit{padding:5px 12px;font-size:12.5px;min-height:0}
+.vide-al{color:var(--texte-doux);font-size:13.5px;border:0!important}
+.etagere{position:relative;padding:10px 6px 0;min-height:230px;display:flex;flex-direction:column;justify-content:flex-end}
+.dos-l{display:flex;align-items:flex-end;gap:5px;padding:0 10px;overflow-x:auto;scrollbar-width:none;min-height:200px}
+.dos{flex:none;position:relative;border:0;padding:0;border-radius:5px 5px 3px 3px;cursor:pointer;
+  background:linear-gradient(90deg,color-mix(in srgb,var(--c) 70%,#000) 0,var(--c) 18%,color-mix(in srgb,var(--c) 75%,#fff) 50%,var(--c) 82%,color-mix(in srgb,var(--c) 70%,#000) 100%);
+  box-shadow:0 10px 18px -8px rgba(10,0,30,.6),inset 0 2px 0 rgba(255,255,255,.35);transition:translate .3s var(--ease),filter .3s}
+.dos:hover{translate:0 -10px;filter:brightness(1.08)}
+.dos::before,.dos::after{content:"";position:absolute;left:4px;right:4px;height:2px;background:rgba(40,20,50,.25);border-radius:2px}
+.dos::before{top:14px}.dos::after{bottom:16px}
+.dos span{position:absolute;inset:26px 0 26px;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;transform:rotate(180deg);font:500 14px/1 "Cormorant Garamond",serif;color:#2a1438;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dos.fant{width:36px;background:none;border:1.5px dashed rgba(255,255,255,.3);box-shadow:none;cursor:default}
+.dos.fant::before,.dos.fant::after{display:none}
+.planche{height:12px;border-radius:6px;background:linear-gradient(180deg,rgba(255,255,255,.75),rgba(200,170,255,.45));box-shadow:0 0 24px rgba(200,170,255,.55),0 10px 20px -6px rgba(10,0,30,.55)}
+.bib-t{margin:4px 0 12px;font:400 30px/1 "Cormorant Garamond",serif;color:#fff}
+@media (max-width:1000px){.bib-haut,.bib-bas{grid-template-columns:1fr}}
+@media (max-width:620px){.ec{flex-direction:column;align-items:flex-start}.ec-couv{width:130px}}
 </style>
 </head>
 <body>
@@ -3598,7 +3707,7 @@ const ICO_V=['drop','barbell','book-open','person-simple-run','flower-lotus','mo
 
 /* données */
 function vieD(){
-  if(D.vie&&D.vie.v===1)return D.vie;
+  if(D.vie&&D.vie.v>=1){if(D.vie.v<2)vieMig(D.vie);return D.vie}
   const S=(f,e,heure,c,forme)=>({id:uid('s'),nom:L(f,e),heure,c,forme});
   const stock=['riz','pates','tomate','creme','eau','jus','lait','oeufs','pain','fruits','legumes','pq','menager'].map(k=>({id:uid('c'),k,nom:CATA_I[k].nom,i:CATA_I[k].i,bas:false}));
   stock[1].bas=stock[11].bas=true;
@@ -3621,13 +3730,13 @@ function vieD(){
   for(let i=1;i<=160;i++){const d=agAjJ(auj,-i),s=iso(d),r=Math.random,lv=420+Math.round(r()*6)*15,dur=330+Math.round(r()*14)*15;
     const pris={};V.supps.forEach(x=>{if(r()<.82)pris[x.id]=x.heure});const rr={};V.regles.forEach(x=>{if(r()<.55)rr[x.id]=1});const h={};man.forEach(x=>{if(r()<.5)h[x.id]=1});
     V.log[s]={x:1,eau:Math.round(2+r()*6)*250,dodo:{c:mh((lv-dur+1440)%1440),l:mh(lv)},pages:r()<.2?0:Math.round(r()*35),pris,r:rr,h}}
-  return V}
+  vieMig(V);return V}
 const vieT=()=>{D.theme=D.theme||{c:'rose',a:'petales',n:2};return D.theme};
 const logJ=(s=iso(jRef))=>{const V=vieD();let l=V.log[s];if(!l)l=V.log[s]={};if(l.x)delete l.x;return l};
 const logL=s=>vieD().log[s]||null;
 const dureeDodo=dd=>(hm(dd.l)-hm(dd.c)+1440)%1440||1440;
 function suppsPris(l){const V=vieD();return V.supps.filter(x=>l&&l.pris&&l.pris[x.id]).length}
-function habFait(h,s){const V=vieD(),l=logL(s);if(!l)return false;
+function habFait(h,s){const V=vieD();if(h.auto==='humeur')return humBonne(s);const l=logL(s);if(!l)return false;
   if(h.auto==='eau')return (l.eau||0)>=V.eauObj*V.verre;if(h.auto==='lecture')return (l.pages||0)>=V.pagesObj;
   if(h.auto==='supps')return V.supps.length>0&&suppsPris(l)>=V.supps.length;if(h.auto==='sommeil'){if(!l.dodo)return false;const x=dureeDodo(l.dodo)/60;return x>=V.dodoObj[0]&&x<=V.dodoObj[1]}
   return !!(l.h&&l.h[h.id])}
@@ -3712,10 +3821,11 @@ function rendJour(){const d=jRef,s=iso(d),auj=iso(new Date()),est=s===auj,l0=agL
     <section class="mod verre c4" id="m-hum"></section>
     <section class="mod verre c7" id="m-crs"></section>
     <section class="mod verre c5" id="m-prog"></section>
+    <section class="mod verre c12" id="m-hab"></section>
   </div>`;
   eauNiv=null;dodoAng=null;['tl','eau','dodo','lec','sup','hum','crs','prog'].forEach(k=>majMod(k))}
-const MODS={tl:modTL,eau:modEau,dodo:modDodo,lec:modLec,sup:modSup,hum:modHum,crs:modCrs,prog:modProg};
-function majMod(k,o){const z=$('#m-'+k);if(!z)return;z.innerHTML=MODS[k](o);z.classList.toggle('edition',k==='sup'&&supEd||k==='crs'&&crsEd);APRES[k]?.(z)}
+const MODS={tl:modTL,eau:modEau,dodo:modDodo,lec:modLec,sup:modSup,hum:modHum,crs:modCrs,prog:modProg,hab:modHab};
+function majMod(k,o){const z=$('#m-'+k);if(!z)return;z.innerHTML=MODS[k](o);z.classList.toggle('edition',k==='sup'&&supEd||k==='crs'&&crsEd);APRES[k]?.(z);if(k!=='hab'&&k!=='tl')majMod('hab')}
 const APRES={tl:apresTL,eau:apresEau,dodo:apresDodo};
 
 /* frise horizontale */
@@ -3835,7 +3945,7 @@ function modLec(o={}){const V=vieD(),l=logL(iso(jRef))||{},p=l.pages||0,r=Math.m
   <p class="note" style="margin:10px 0 0">${L('Objectif','Goal')} <button class="lien-s" data-a="pagesObj">${V.pagesObj} pages</button> · ${L('maintiens + pour aller plus vite','hold + to speed up')}</p>
   ${lv?`<div class="lec-livre"><span class="mini-couv" style="background:linear-gradient(150deg,${mixHex(lv.c,'#fff',.2)},${mixHex(lv.c,'#2a1040',.3)})"></span><span>${esc(lv.titre)}<br><small>${L('page','page')} ${lv.page} / ${lv.pages||'?'}</small></span></div>`:`<div class="lec-livre"><i class="ph ph-books"></i><span>${L('Choisis le livre que tu lis dans','Pick the book you are reading in')} <button class="lien-s" data-a="vers" data-v="livres">${L('Lectures','Library')}</button></span></div>`}`}
 let pgT=null;
-function pgAjoute(n,anim){const V=vieD(),l=logJ(),av=l.pages||0;l.pages=Math.max(0,av+n);const d=l.pages-av;if(!d)return;
+function pgAjoute(n,anim,s){const V=vieD(),l=logJ(s),av=l.pages||0;l.pages=Math.max(0,av+n);const d=l.pages-av;if(!d)return;
   const lv=V.livres.find(x=>x.id===V.enCours&&x.statut!=='lu');if(lv){lv.page=Math.max(0,Math.min(lv.pages||1e6,(lv.page||0)+d));if(lv.pages&&lv.page>=lv.pages){lv.statut='lu';lv.fin=iso(new Date());toast(L(`Bravo, tu as fini « ${lv.titre} »`,`Well done, you finished “${lv.titre}”`))}}
   if(av<V.pagesObj&&l.pages>=V.pagesObj&&anim!==false)setTimeout(()=>{toast(L('Objectif de lecture atteint','Reading goal reached'));etincelles($('#m-lec .barre-p'))},50);
   sauve();majMod('lec',{anim:false})}
@@ -3922,7 +4032,7 @@ $('#appli').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if
   case 'eau':{const l=logJ(),av=l.eau||0,ml=+b.dataset.ml,obj=V.eauObj*V.verre;l.eau=av+ml;(eauPile[s]=eauPile[s]||[]).push(ml);sauve();majMod('eau');if(av<obj&&l.eau>=obj){toast(L('Objectif d’eau atteint','Water goal reached'));etincelles($('#m-eau .segs'))}return}
   case 'eauU':{const l=logJ(),ml=(eauPile[s]||[]).pop()||V.verre;l.eau=Math.max(0,(l.eau||0)-ml);sauve();return majMod('eau')}
   case 'eauObj':return popNombre(b,L('Objectif d’eau','Water goal'),L('Verres de 25 cl par jour','25 cl glasses a day'),()=>V.eauObj,v=>{V.eauObj=v;sauve();majMod('eau')},1,1,16);
-  case 'pagesObj':return popNombre(b,L('Objectif de lecture','Reading goal'),L('Pages par jour','Pages a day'),()=>V.pagesObj,v=>{V.pagesObj=v;sauve();majMod('lec')},5,5,300);
+  case 'pagesObj':return popNombre(b,L('Objectif de lecture','Reading goal'),L('Pages par jour','Pages a day'),()=>V.pagesObj,v=>{V.pagesObj=v;sauve();majMod('lec');if($('.bib-z'))rendLivres(true)},5,5,300);
   case 'dodoH':dodoHeures=!dodoHeures;return majMod('dodo');
   case 'regle':{const l=logJ();l.r=l.r||{};if(l.r[id])delete l.r[id];else l.r[id]=1;sauve();return majMod('dodo')}
   case 'regleX':{const i=V.regles.findIndex(x=>x.id===id),c=V.regles[i];V.regles.splice(i,1);sauve();majMod('dodo');return annuler(L('Habitude retirée','Habit removed'),()=>{V.regles.splice(i,0,c);sauve();majMod('dodo')})}
@@ -3944,20 +4054,29 @@ $('#appli').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if
   case 'actNouv':return ouvreAct(null,s);
   case 'vers':return ouvreVue(b.dataset.v);
   case 'demoX':{Object.keys(V.log).forEach(k=>{if(V.log[k].x)delete V.log[k]});sauve();toast(L('Exemples effacés','Examples cleared'));return rendSuivi()}
-  case 'livF':livF=b.dataset.v;return rendLivres(true);
+  case 'livF':livF=b.dataset.v;return rendLivres('filtre');
   case 'livreAdd':return formLivre(null);
   case 'livre':return formLivre(V.livres.find(x=>x.id===id));
   case 'livreObj':return popNombre(b,L('Objectif de l’année','Goal for the year'),L('Livres à lire','Books to read'),()=>V.livresObj,v=>{V.livresObj=v;sauve();rendLivres(true)},1,1,200);
   case 'butO':butO=b.dataset.v;return rendButs(true);
   case 'butAdd':return formBut(null,b.dataset.cat);
   case 'butEd':return formBut(V.buts.find(x=>x.id===id));
-  case 'etape':{const g=V.buts.find(x=>x.id===b.dataset.but),t=g?.etapes.find(x=>x.id===id);if(!t)return;t.ok=!t.ok;sauve();majBut(g);if(g.etapes.length&&g.etapes.every(x=>x.ok)){toast(L('Objectif accompli, bravo','Goal achieved, well done'));etincelles($(`[data-but-c="${g.id}"] .anneau`))}return}
+  case 'etape':{const g=V.buts.find(x=>x.id===b.dataset.but),t=g?.etapes.find(x=>x.id===id);if(!t)return;t.ok=!t.ok;t.okD=t.ok?iso(new Date()):null;sauve();majBut(g);if(g.etapes.length&&g.etapes.every(x=>x.ok)){toast(L('Objectif accompli, bravo','Goal achieved, well done'));etincelles($(`[data-but-c="${g.id}"] .anneau`))}return}
   case 'etapeX':{const g=V.buts.find(x=>x.id===b.dataset.but);if(!g)return;g.etapes=g.etapes.filter(x=>x.id!==id);sauve();return majBut(g)}
   case 'habT':{const h=V.habs.find(x=>x.id===id);if(!h)return;if(h.auto)return toast(L('Celle-ci se coche toute seule depuis Ma journée','This one ticks itself from My day'));habBascule(h,iso(new Date()));return}
   case 'habCase':{const h=V.habs.find(x=>x.id===id);if(!h||h.auto)return;habBascule(h,b.dataset.d);return}
   case 'habAdd':return formHab(null);
   case 'habEd':return formHab(V.habs.find(x=>x.id===id));
-  case 'dom':{const k=b.dataset.k;V.roue[k]=Math.max(0,Math.min(10,(V.roue[k]||0)+ +b.dataset.n));sauve();return rendRoue()}
+  case 'dom':rwSel=rwSel===b.dataset.k?null:b.dataset.k;return rendRoue();
+  case 'rwP':return rwMenu(b);
+  case 'rwNav':return rwNav(+b.dataset.n);
+  case 'rwAide':rwAide=!rwAide;return rendRoue();
+  case 'habDom':habDomDef=b.dataset.k;formHab(null);habDomDef=null;return;
+  case 'habJ':return habJour(id,b);
+  case 'versRoue':butO='roue';return ouvreVue('objectifs');
+  case 'livPg':return livPages(+b.dataset.n,b);
+  case 'livFini':return livFini();
+  case 'livCommence':return livCommence(id);
   }});
 $('#appli').addEventListener('submit',e=>{const f=e.target.closest('form[data-f]');if(!f)return;e.preventDefault();const t=f.querySelector('input').value.trim();if(!t)return;const V=vieD();
   if(f.dataset.f==='regle'){V.regles.push({id:uid('r'),t});sauve();majMod('dodo');$('#m-dodo .chk-add input')?.focus()}
@@ -4026,17 +4145,6 @@ function rendSuivi(){const V=vieD(),y=annee0(),auj=new Date(),sA=iso(auj),demo=O
 
 /* ---------- LECTURES ---------- */
 let livF='tous';const STL={lire:L('À lire','To read'),cours:L('En cours','Reading'),lu:L('Lu','Read')};
-function rendLivres(partiel){const V=vieD(),y=String(annee0()),lus=V.livres.filter(l=>l.statut==='lu'&&(l.fin||'').startsWith(y)),pagesAn=Object.entries(V.log).filter(([s,l])=>s.startsWith(y)&&!l.x).reduce((a,[,l])=>a+(l.pages||0),0);
-  const C=2*Math.PI*40,r=Math.min(1,lus.length/V.livresObj),cnt=k=>k==='tous'?V.livres.length:V.livres.filter(l=>l.statut===k).length;
-  const L_=V.livres.filter(l=>livF==='tous'||l.statut===livF).sort((a,b)=>({cours:0,lire:1,lu:2}[a.statut]-{cours:0,lire:1,lu:2}[b.statut])||(b.fin||'').localeCompare(a.fin||''));
-  const carte=l=>{const pc=l.pages?Math.round((l.page||0)/l.pages*100):0;return `<button class="livre" data-a="livre" data-id="${l.id}" style="--c:${l.c}"><div class="couv"><h4>${esc(l.titre)}</h4><small>${esc(l.auteur||'')}</small><span class="st">${l.id===V.enCours&&l.statut==='cours'?L('Je lis','Reading now'):STL[l.statut]}</span></div>
-    <div class="pg">${l.statut==='cours'?`<div class="barre-p" style="height:6px;margin-bottom:6px"><i style="width:${pc}%"></i></div>${L('page','page')} ${l.page||0} / ${l.pages||'?'} · ${pc} %`:l.statut==='lu'?`<span class="etoiles">${[1,2,3,4,5].map(k=>`<i class="ph${k<=l.note?'-fill':''} ph-star"></i>`).join('')}</span>`:`${l.pages?l.pages+' pages':''}`}</div></button>`};
-  $('#ap-in').innerHTML=`<header class="ap-tete"><div><p class="surt">${L('Tes lectures','Your reading')}</p><h1>${L('Bibliothèque','Library')}</h1></div><span class="esp"></span><button class="pilule plein" data-a="livreAdd"><i class="ph ph-plus"></i>${L('Ajouter un livre','Add a book')}</button></header>
-  <div class="bib-stats"><button class="anneau" data-a="livreObj" style="border:0;background:none;padding:0;color:#fff" data-bulle="${L('Changer l’objectif','Change the goal')}"><svg viewBox="0 0 92 92"><circle cx="46" cy="46" r="40" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="7"/><circle class="arc" cx="46" cy="46" r="40" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-dasharray="${C*r} ${C}" style="filter:drop-shadow(0 0 5px rgba(255,255,255,.7))"/></svg><span class="val"><span><b>${lus.length}/${V.livresObj}</b>${L('en','in')} ${y}</span></span></button>
-    <div class="st-tuile"><b>${pagesAn}</b><span>${L(`pages lues en ${y}`,`pages read in ${y}`)}</span></div><div class="st-tuile"><b>${cnt('cours')}</b><span>${L('en cours','reading now')}</span></div><div class="st-tuile"><b>${cnt('lire')}</b><span>${L('à lire','to read')}</span></div></div>
-  <div class="ap-onglets">${[['tous',L('Tous','All')],['cours',STL.cours],['lu',L('Lus','Read')],['lire',STL.lire]].map(([k,n])=>`<button class="${livF===k?'act':''}" data-a="livF" data-v="${k}">${n} · ${cnt(k)}</button>`).join('')}</div>
-  <div class="livres">${L_.map(carte).join('')||`<p class="vide-v">${L('Aucun livre ici pour l’instant.','No books here yet.')}</p>`}</div>`;
-  if(!REDUIT&&window.gsap){const z=$('#ap-in');gsap.from(z.querySelectorAll('.livre'),{opacity:0,y:30,rotateY:-25,duration:.7,ease:'power3.out',stagger:.06,delay:partiel?0:.2,clearProps:'transform,opacity'});gsap.from(z.querySelector('.anneau .arc'),{strokeDasharray:`0 ${C}`,duration:1.2,ease:'power3.out',delay:.3})}}
 function formLivre(x){const V=vieD(),v=x||{titre:'',auteur:'',statut:'cours',pages:'',page:0,note:0,c:VCOUL[V.livres.length%VCOUL.length]};
   formV({titre:x?L('Modifier le livre','Edit the book'):L('Nouveau livre','New book'),
     html:`<div><label class="lib" for="fv-t">${L('Titre','Title')}</label><input class="champ" id="fv-t" name="titre" maxlength="80" value="${esc(v.titre)}" autocomplete="off"></div>
@@ -4082,7 +4190,7 @@ function formBut(x,cat){const V=vieD(),v=x||{titre:'',cat:cat||'corps',ech:'',et
       sauve();if(butO!=='buts')butO='buts';rendButs(true)},
     suppr:x?()=>{const i=V.buts.indexOf(x);V.buts.splice(i,1);sauve();rendButs(true);annuler(L('Objectif supprimé','Goal deleted'),()=>{V.buts.splice(i,0,x);sauve();rendButs(true)})}:null})}
 /* habitudes */
-function habBascule(h,s){const V=vieD(),l=V.log[s]||(V.log[s]={});delete l.x;l.h=l.h||{};if(l.h[h.id])delete l.h[h.id];else l.h[h.id]=1;sauve();
+function habBascule(h,s){const V=vieD(),l=V.log[s]||(V.log[s]={});delete l.x;l.h=l.h||{};if(l.h[h.id])delete l.h[h.id];else l.h[h.id]=1;sauve();majMod('hab');
   const z=$(`[data-hab-c="${h.id}"]`);if(z){const t=document.createElement('div');t.innerHTML=carteHab(h);z.replaceWith(t.firstElementChild);const c=$(`[data-hab-c="${h.id}"] [data-d="${s}"]`);if(c&&l.h[h.id]&&!REDUIT&&window.gsap)gsap.fromTo(c,{scale:.2},{scale:1,duration:.5,ease:'back.out(3)'})}}
 function serie(h){let n=0,d=new Date();if(!habFait(h,iso(d)))d=agAjJ(d,-1);while(habFait(h,iso(d))&&n<999){n++;d=agAjJ(d,-1)}return n}
 function carteHab(h){const auj=new Date(),sA=iso(auj),dep=agAjJ(agLun(auj),-77),on=habFait(h,sA);
@@ -4093,14 +4201,15 @@ function carteHab(h){const auj=new Date(),sA=iso(auj),dep=agAjJ(agLun(auj),-77),
     ${auto?`<p class="note" style="margin:-8px 0 6px">${L('Automatique','Automatic')}${DP}${auto}</p>`:''}<div class="hab-g">${cols}</div>
     <div class="hab-p"><span><i class="ph-fill ph-fire"></i> ${se} ${L(se>1?'jours d’affilée':'jour d’affilée',se>1?'days in a row':'day in a row')}</span><span>${wk} ${L('sur 7 cette semaine','of 7 this week')}</span></div>
     <div style="margin-top:10px"><button class="lien-s" data-a="habEd" data-id="${h.id}">${L('Modifier','Edit')}</button></div></article>`}
-function rendHabs(){const V=vieD();$('#buts-z').innerHTML=`<p class="note" style="margin:-6px 0 14px">${L('12 semaines d’un coup d’œil. Touche une case pour la cocher.','12 weeks at a glance. Tap a square to tick it.')}</p><div class="habs">${V.habs.map(carteHab).join('')}</div>`;
+function rendHabs(){const V=vieD();$('#buts-z').innerHTML=`<p class="note" style="margin:-6px 0 14px">${L('12 semaines d’un coup d’œil. Touche une case pour la cocher.','12 weeks at a glance. Tap a square to tick it.')}</p>${DOMS.map(d=>{const hs=V.habs.filter(h=>(h.dom||'esprit')===d.k);return hs.length?`<h4 class="hab-gt" style="--c:${d.c}"><i class="ph ph-${d.i}"></i>${esc(d.n)}<small>${hs.length}</small></h4><div class="habs">${hs.map(carteHab).join('')}</div>`:''}).join('')}`;
   if(!REDUIT&&window.gsap)gsap.from('#buts-z .hab-g i.on',{scale:0,duration:.4,ease:'back.out(2)',stagger:{each:.004,from:'start'},delay:.25})}
-function formHab(x){const V=vieD(),v=x||{nom:'',i:'sparkle',c:VCOUL[V.habs.length%VCOUL.length],auto:''};
+function formHab(x){const V=vieD(),v=x||{nom:'',i:'sparkle',c:VCOUL[V.habs.length%VCOUL.length],auto:'',dom:habDomDef||'corps'};
   formV({titre:x?L('Modifier l’habitude','Edit the habit'):L('Nouvelle habitude','New habit'),
     html:`<div><label class="lib" for="fv-n">${L('Habitude','Habit')}</label><input class="champ" id="fv-n" name="nom" maxlength="50" value="${esc(v.nom)}" placeholder="${L('ex. Méditer 5 minutes','e.g. Meditate 5 minutes')}" autocomplete="off"></div>
-      <div><span class="lib">${L('Comment elle se coche','How it gets ticked')}</span>${champChoix('auto',[['',L('Moi-même','By me')],['eau',L('Eau','Water')],['lecture',L('Lecture','Reading')],['supps',L('Compléments','Supplements')],['sommeil',L('Sommeil','Sleep')]],v.auto||'')}</div>
+      <div><span class="lib">${L('Comment elle se coche','How it gets ticked')}</span>${champChoix('auto',[['',L('Moi-même','By me')],['eau',L('Eau','Water')],['lecture',L('Lecture','Reading')],['supps',L('Compléments','Supplements')],['sommeil',L('Sommeil','Sleep')],['humeur',L('Humeur','Mood')]],v.auto||'')}</div>
+      <div><span class="lib">${L('Domaine de la roue de la vie','Life wheel area')}</span>${champChoix('dom',DOMS.map(d=>[d.k,d.n,d.i]),v.dom||'esprit')}</div>
       <div><span class="lib">${L('Icône','Icon')}</span>${champIco('i',v.i)}</div><div><span class="lib">${L('Couleur','Colour')}</span>${champCoul('c',v.c)}</div>`,
-    ok:f=>{const nom=f.nom.value.trim();if(!nom)return L('Donne un nom à l’habitude.','Give the habit a name.');const o={nom,i:f.i.value,c:f.c.value,auto:f.auto.value};if(x)Object.assign(x,o);else V.habs.push({id:uid('h'),...o});sauve();rendButs(true)},
+    ok:f=>{const nom=f.nom.value.trim();if(!nom)return L('Donne un nom à l’habitude.','Give the habit a name.');const o={nom,i:f.i.value,c:f.c.value,auto:f.auto.value,dom:f.dom.value};if(x)Object.assign(x,o);else V.habs.push({id:uid('h'),...o});sauve();rendButs(true)},
     suppr:x?()=>{const i=V.habs.indexOf(x);V.habs.splice(i,1);sauve();rendButs(true);annuler(L('Habitude supprimée','Habit deleted'),()=>{V.habs.splice(i,0,x);sauve();rendButs(true)})}:null})}
 /* roue de la vie */
 const RW={r0:46,r1:150};
@@ -4108,23 +4217,6 @@ const pol=(a,r)=>[r*Math.cos(a*Math.PI/180),r*Math.sin(a*Math.PI/180)];
 function arcR(a1,a2,r1,r2){const [x1,y1]=pol(a1,r2),[x2,y2]=pol(a2,r2),[x3,y3]=pol(a2,r1),[x4,y4]=pol(a1,r1);return `M${x1} ${y1}A${r2} ${r2} 0 0 1 ${x2} ${y2}L${x3} ${y3}A${r1} ${r1} 0 0 0 ${x4} ${y4}Z`}
 const segR=(i,v)=>arcR(-90+i*45+1.5,-90+(i+1)*45-1.5,RW.r0,RW.r0+(RW.r1-RW.r0)*Math.max(.02,v/10));
 const etatD=v=>v<=4?[L('À soigner','Needs care'),'#F28C8C']:v<=7?[L('En bonne voie','On track'),'#F6D488']:[L('Au top','Thriving'),'#A8DDB5'];
-function rendRoue(anim){const V=vieD(),R=V.roue,moy=Math.round(DOMS.reduce((a,d)=>a+(R[d.k]||0),0)/DOMS.length*10),bas=DOMS.slice().sort((a,b)=>(R[a.k]||0)-(R[b.k]||0))[0];
-  const defs=DOMS.map(d=>`<radialGradient id="rw-${d.k}" cx="0" cy="0" r="${RW.r1}" gradientUnits="userSpaceOnUse"><stop offset=".3" stop-color="${mixHex(d.c,'#ffffff',.35)}"/><stop offset="1" stop-color="${d.c}"/></radialGradient>`).join('');
-  const fonds=DOMS.map((d,i)=>`<path d="${arcR(-90+i*45+1.5,-90+(i+1)*45-1.5,RW.r0,RW.r1)}" fill="${d.c}" fill-opacity=".13"/>`).join('');
-  const guides=[2,4,6,8].map(k=>`<circle r="${RW.r0+(RW.r1-RW.r0)*k/10}" fill="none" stroke="rgba(255,255,255,.12)" stroke-dasharray="2 4"/>`).join('');
-  const segs=DOMS.map((d,i)=>`<path class="seg-r" data-i="${i}" d="${segR(i,anim&&!REDUIT?0:R[d.k]||0)}" fill="url(#rw-${d.k})" style="filter:drop-shadow(0 0 8px ${d.c}88)"><title>${esc(d.n)} · ${R[d.k]||0}/10</title></path>`).join('');
-  const ics=DOMS.map((d,i)=>{const [x,y]=pol(-90+i*45+22.5,RW.r1+22);return `<i class="ph ph-${d.i}" style="position:absolute;left:${50+x/380*100}%;top:${50+y/380*100}%;transform:translate(-50%,-50%);font-size:20px;color:#fff;filter:drop-shadow(0 0 6px ${d.c})"></i>`}).join('');
-  $('#buts-z').innerHTML=`<div class="roue-z"><section class="mod verre"><div class="mod-t"><h3>${L('Note chaque domaine de 0 à 10','Rate each area from 0 to 10')}</h3></div><p class="note" style="margin:-8px 0 10px">${L('Touche ou fais glisser dans une part : plus loin du centre, plus la note est haute.','Tap or drag inside a slice: the further from the centre, the higher the score.')}</p>
-    <div class="roue" id="roue"><svg viewBox="-190 -190 380 380"><defs>${defs}</defs><circle r="${RW.r1+6}" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.25)"/>${fonds}${guides}${segs}<circle r="${RW.r0-4}" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.45)"/></svg>${ics}<div class="roue-c"><div>${dots(String(moy),{t:7})}<small>${L('SCORE DE VIE','LIFE SCORE')}</small></div></div></div></section>
-    <div><div class="focus"><small>${L('Focus de la semaine','Focus this week')}</small><h4>${esc(bas.n)}</h4><p>${L('Ta note la plus basse en ce moment. Un petit pas :','Your lowest score right now. One small step:')} ${esc(bas.s)}</p><button class="pilule plein" data-a="butAdd" data-cat="${bas.k}"><i class="ph ph-plus"></i>${L('En faire un objectif','Make it a goal')}</button></div>
-      <div class="dom-l">${DOMS.map(d=>{const v=R[d.k]||0,e=etatD(v);return `<div class="dom" style="--c:${d.c};--e:${e[1]}"><span class="ic"><i class="ph ph-${d.i}"></i></span><div><b>${esc(d.n)}</b><small>${e[0]}</small></div><div class="note-d"><button data-a="dom" data-k="${d.k}" data-n="-1" aria-label="${L('Moins','Less')}"><i class="ph ph-minus"></i></button><span>${v}</span><button data-a="dom" data-k="${d.k}" data-n="1" aria-label="${L('Plus','More')}"><i class="ph ph-plus"></i></button></div></div>`}).join('')}</div></div></div>`;
-  const svg=$('#roue svg');
-  if(anim&&!REDUIT&&window.gsap){const o={t:0};gsap.to(o,{t:1,duration:1.3,ease:'elastic.out(1,.7)',delay:.2,onUpdate:()=>svg.querySelectorAll('.seg-r').forEach((p,i)=>p.setAttribute('d',segR(i,(R[DOMS[i].k]||0)*o.t)))})}
-  let drag=false;const pose=e=>{const r=svg.getBoundingClientRect(),k=380/r.width,x=(e.clientX-r.left)*k-190,y=(e.clientY-r.top)*k-190,dist=Math.hypot(x,y);if(dist<RW.r0-6||dist>RW.r1+30)return;
-    const i=Math.floor((((Math.atan2(y,x)*180/Math.PI)+90+360)%360)/45),v=Math.max(0,Math.min(10,Math.round((dist-RW.r0)/(RW.r1-RW.r0)*10)));V.roue[DOMS[i].k]=v;svg.querySelector(`.seg-r[data-i="${i}"]`).setAttribute('d',segR(i,v));
-    const m=Math.round(DOMS.reduce((a,d)=>a+(V.roue[d.k]||0),0)/DOMS.length*10);$('#roue .roue-c div').innerHTML=dots(String(m),{t:7,anim:false})+`<small>${L('SCORE DE VIE','LIFE SCORE')}</small>`};
-  svg.addEventListener('pointerdown',e=>{drag=true;svg.setPointerCapture(e.pointerId);pose(e);e.preventDefault()});svg.addEventListener('pointermove',e=>{if(drag)pose(e)});
-  const fin=()=>{if(!drag)return;drag=false;sauve();rendRoue()};svg.addEventListener('pointerup',fin);svg.addEventListener('pointercancel',fin)}
 
 /* ---------- FOND : couleurs et animations ---------- */
 const THEMES=[['rose',L('Rose poudré','Powder pink'),'#E9C9D3','#CDBFE3','#EADBC8','#F2A7C3','#9B7FD1','rgba(70,44,96,.40)'],
@@ -4151,6 +4243,161 @@ function rendFond(){const T=vieT();
 $('#d-fond').addEventListener('click',e=>{const T=vieT(),b=e.target.closest('[data-th],[data-an],[data-lc]');if(!b)return;if(b.dataset.th)T.c=b.dataset.th;if(b.dataset.an)T.a=b.dataset.an;if(b.dataset.lc)T.lc=b.dataset.lc;sauve();appliqueTheme();rendFond()});
 $('#d-fond').addEventListener('input',e=>{if(e.target.id==='fond-n'){vieT().n=+e.target.value;sauve();particules()}});
 $('#b-fond').onclick=ouvreFond;
+
+/* ---------- habitudes reliées aux domaines de la roue ---------- */
+let habDomDef=null;
+function humBonne(s){const H=D.humeurs,m=H?.log?.[s]?.m;if(!m)return false;const i=(H.defs||[]).findIndex(d=>d.id===m);return i>=0&&i<2}
+function vieMig(V){
+  const nomDom=n=>/sport|étir|stretch|cour|run|marche|walk|yoga|vélo|bike|nage|swim/i.test(n)?'corps':/lire|read|livre|book|appren|learn/i.test(n)?'evolution':'esprit';
+  V.habs.forEach(h=>{if(!h.dom)h.dom=h.auto==='lecture'?'evolution':h.auto?'corps':nomDom(h.nom)});
+  const N=[['hDodo','Bien dormir','Sleep well','moon','#9DB4F0','corps','sommeil'],
+   ['hSup','Prendre mes compléments','Take my supplements','pill','#F7B27A','corps','supps'],
+   ['hHum','Une journée de bonne humeur','A good-mood day','smiley','#F6D488','esprit','humeur'],
+   ['hMed','Méditer 5 minutes','Meditate 5 minutes','brain','#C9A7F0','esprit',''],
+   ['hDep','Noter mes dépenses','Write down my spending','money','#F6D488','argent',''],
+   ['hAmo','Un moment à deux','Time together','heart','#F2A7C3','amour',''],
+   ['hFam','Prendre des nouvelles de ma famille','Check in with my family','phone','#F7B27A','famille',''],
+   ['hTra','Finir une tâche importante','Finish one important task','briefcase','#9DB4F0','travail',''],
+   ['hApp','Apprendre une chose nouvelle','Learn one new thing','lightbulb','#A8DDB5','evolution',''],
+   ['hLoi','Du temps rien que pour moi','Time just for me','sparkle','#8EC5D6','loisirs','']];
+  const neufs=[];N.forEach(([id,f,e,i,c,dom,auto])=>{if(V.habs.some(h=>h.id===id||(auto&&h.auto===auto)))return;const h={id,nom:L(f,e),i,c,dom,auto};V.habs.push(h);if(!auto)neufs.push(h)});
+  const P={hMed:.45,hDep:.3,hAmo:.5,hFam:.35,hTra:.6,hApp:.4,hLoi:.55};
+  Object.values(V.log).forEach(l=>{if(!l.x)return;l.h=l.h||{};neufs.forEach(h=>{if(Math.random()<(P[h.id]||.4))l.h[h.id]=1})});
+  V.buts.forEach(g=>{if(g.ex)g.etapes.forEach(t=>{if(t.ok&&!t.okD)t.okD=iso(agAjJ(new Date(),-Math.round(10+Math.random()*120)))})});
+  V.v=2;sauve()}
+
+/* module « Mes habitudes » de Ma journée */
+function modHab(){const V=vieD(),s=iso(jRef),hs=DOMS.flatMap(d=>V.habs.filter(h=>(h.dom||'esprit')===d.k)),f=hs.filter(h=>habFait(h,s)).length;
+  return `<div class="mod-t"><h3><span class="t-ic"><i class="ph-fill ph-fire"></i></span>${L('Mes habitudes','My habits')}</h3><span class="esp"></span><span class="etat ${hs.length&&f>=hs.length?'ok':''}">${f} / ${hs.length}</span><button class="pilule" data-a="versRoue"><i class="ph ph-chart-pie-slice"></i>${L('Roue de la vie','Life wheel')}</button></div>
+  <div class="hj-l">${hs.map(h=>{const on=habFait(h,s),d=DOM[h.dom]||DOM.esprit;return `<button class="hj ${on?'on':''} ${h.auto?'auto':''}" data-a="habJ" data-id="${h.id}" aria-pressed="${on}" style="--c:${h.c};--dc:${d.c}" data-bulle="${esc(d.n)}${h.auto?' · '+L('se coche toute seule','ticks itself'):''}"><span class="hj-i"><i class="ph ph-${esc(h.i)}"></i></span><span class="hj-n">${esc(h.nom)}</span><span class="hj-c">${on?'<i class="ph-bold ph-check"></i>':h.auto?'<i class="ph ph-lightning"></i>':''}</span></button>`}).join('')}</div>
+  <p class="note">${L('Chaque habitude nourrit un domaine de ta roue de la vie (le point de couleur). Les habitudes avec un éclair se cochent toutes seules.','Each habit feeds one area of your life wheel (the coloured dot). Habits with a lightning bolt tick themselves.')}</p>`}
+function habJour(id,b){const V=vieD(),h=V.habs.find(x=>x.id===id);if(!h)return;
+  if(h.auto)return toast({eau:L('Elle se coche quand ton verre d’eau est plein','It ticks when your water goal is reached'),lecture:L('Elle se coche quand tu atteins tes pages','It ticks when you reach your pages'),supps:L('Elle se coche quand tous tes compléments sont pris','It ticks when all your supplements are taken'),sommeil:L('Elle se coche quand ta nuit est dans la zone idéale','It ticks when your night is in the ideal zone'),humeur:L('Elle se coche quand tu choisis une humeur « bien » ou « très bien »','It ticks when you pick a good or great mood')}[h.auto]||'');
+  habBascule(h,iso(jRef));const n=$(`#m-hab [data-id="${id}"]`);if(n&&n.classList.contains('on')&&!REDUIT&&window.gsap){gsap.fromTo(n,{scale:.92},{scale:1,duration:.55,ease:'back.out(3)'});gsap.fromTo(n.querySelector('.hj-c i'),{scale:0,rotate:-30},{scale:1,rotate:0,duration:.45,ease:'back.out(2.5)'})}}
+
+/* ---------- ROUE DE LA VIE : calculée à partir de ce que tu fais ---------- */
+let rwP='an',rwRef=new Date(),rwSel=null,rwAide=false,rwDern=null;
+const RWP=[['an',L('Année','Year'),'calendar'],['mois',L('Mois','Month'),'calendar-dots'],['sem',L('Semaine','Week'),'columns'],['jour',L('Jour','Day'),'sun']];
+function rwBornes(){const r=rwRef;let a,b;
+  if(rwP==='an'){a=new Date(r.getFullYear(),0,1);b=new Date(r.getFullYear(),11,31)}
+  else if(rwP==='mois'){a=new Date(r.getFullYear(),r.getMonth(),1);b=new Date(r.getFullYear(),r.getMonth()+1,0)}
+  else if(rwP==='sem'){a=agLun(r);b=agAjJ(a,6)}else{a=new Date(r.getFullYear(),r.getMonth(),r.getDate());b=a}
+  return [a,b]}
+function rwLib(){const [a,b]=rwBornes();if(rwP==='an')return String(a.getFullYear());if(rwP==='mois')return cap(a.toLocaleDateString(LOC,{month:'long',year:'numeric'}));
+  if(rwP==='sem'){const f=x=>x.toLocaleDateString(LOC,{day:'numeric',month:'short'});return `${f(a)} – ${f(b)}`}return cap(a.toLocaleDateString(LOC,{weekday:'long',day:'numeric',month:'long'}))}
+const fmtN=v=>(Math.round(v*10)/10).toLocaleString(LOC);
+function rwCalc(){const V=vieD(),[a,b]=rwBornes(),auj=new Date(),fin=b>auj?auj:b,jours=[],sa=iso(a),sb=iso(b);
+  for(let d=new Date(a);iso(d)<=iso(fin);d=agAjJ(d,1)){const s=iso(d);if(V.log[s]||D.humeurs?.log?.[s]?.m)jours.push(s)}
+  const res={};DOMS.forEach(dm=>{const hs=V.habs.filter(h=>(h.dom||'esprit')===dm.k),det=hs.map(h=>({h,n:jours.filter(s=>habFait(h,s)).length})),poss=hs.length*jours.length,fait=det.reduce((x,y)=>x+y.n,0);
+    const et=V.buts.filter(g=>g.cat===dm.k).flatMap(g=>g.etapes.filter(t=>t.ok&&t.okD&&t.okD>=sa&&t.okD<=sb).map(t=>({g,t})));
+    let v=poss?fait/poss*10:null;if(et.length)v=Math.min(10,(v||0)+et.length*.5);res[dm.k]={v,det,et}});
+  return {res,jours}}
+function rwMenu(b){ouvrePop(b,`<h4>${L('Voir ma roue sur','Show my wheel for')}</h4><div class="rw-menu">${RWP.map(([k,n,i])=>`<button class="${k===rwP?'act':''}" data-x="${k}"><i class="ph ph-${i}"></i>${n}${k===rwP?'<i class="ph-bold ph-check"></i>':''}</button>`).join('')}</div>`,
+  e=>{const x=e.target.closest('[data-x]');if(!x)return;rwP=x.dataset.x;rwRef=new Date();fermePop();rendRoue()})}
+function rwNav(n){const r=rwRef;if(rwP==='an')rwRef=new Date(r.getFullYear()+n,0,1);else if(rwP==='mois')rwRef=new Date(r.getFullYear(),r.getMonth()+n,1);else rwRef=agAjJ(r,n*(rwP==='sem'?7:1));
+  const [a]=rwBornes();if(a>new Date()){rwRef=new Date()}rendRoue()}
+function rendRoue(anim){const V=vieD(),C=rwCalc(),R=C.res,vals=DOMS.map(d=>R[d.k].v==null?0:R[d.k].v),av=DOMS.map(d=>R[d.k].v).filter(v=>v!=null),
+    moy=av.length?Math.round(av.reduce((a,b)=>a+b,0)/av.length*10):0,bas=DOMS.filter(d=>R[d.k].v!=null).sort((a,b)=>R[a.k].v-R[b.k].v)[0],
+    dernier=rwBornes()[1]>=new Date();
+  const defs=DOMS.map(d=>`<radialGradient id="rw-${d.k}" cx="0" cy="0" r="${RW.r1}" gradientUnits="userSpaceOnUse"><stop offset=".3" stop-color="${mixHex(d.c,'#ffffff',.35)}"/><stop offset="1" stop-color="${d.c}"/></radialGradient>`).join('');
+  const fonds=DOMS.map((d,i)=>`<path class="fd-r" data-i="${i}" d="${arcR(-90+i*45+1.5,-90+(i+1)*45-1.5,RW.r0,RW.r1)}" fill="${d.c}" fill-opacity="${rwSel===d.k?.28:.13}"/>`).join('');
+  const guides=[2,4,6,8].map(k=>`<circle r="${RW.r0+(RW.r1-RW.r0)*k/10}" fill="none" stroke="rgba(255,255,255,.12)" stroke-dasharray="2 4"/>`).join('');
+  const dep=anim?DOMS.map(()=>0):(rwDern||vals);
+  const segs=DOMS.map((d,i)=>`<path class="seg-r ${rwSel===d.k?'sel':''} ${rwSel&&rwSel!==d.k?'pale':''}" data-i="${i}" d="${segR(i,REDUIT?vals[i]:dep[i])}" fill="url(#rw-${d.k})" style="filter:drop-shadow(0 0 8px ${d.c}88)"><title>${esc(d.n)} · ${R[d.k].v==null?'–':fmtN(R[d.k].v)}/10</title></path>`).join('');
+  const ics=DOMS.map((d,i)=>{const [x,y]=pol(-90+i*45+22.5,RW.r1+22);return `<i class="ph ph-${d.i}" style="position:absolute;left:${50+x/380*100}%;top:${50+y/380*100}%;transform:translate(-50%,-50%);font-size:20px;color:#fff;filter:drop-shadow(0 0 6px ${d.c})"></i>`}).join('');
+  const nj=C.jours.length;
+  const aide=`<div class="rw-aide"><p><b>${L('La roue se remplit toute seule avec ce que tu fais.','The wheel fills itself with what you do.')}</b></p>
+    <ol><li>${L('Chaque habitude appartient à un domaine : l’eau, le sommeil, le sport et les compléments vont dans <b>Corps</b>, la méditation et l’humeur dans <b>Esprit</b>, noter tes dépenses dans <b>Argent</b>, la lecture dans <b>Évolution</b>, etc. Tu choisis le domaine quand tu crées ou modifies une habitude.','Each habit belongs to an area: water, sleep, sport and supplements go to <b>Body</b>, meditation and mood to <b>Mind</b>, writing down your spending to <b>Money</b>, reading to <b>Growth</b>, and so on. You pick the area when you create or edit a habit.')}</li>
+    <li>${L('La note sur 10 d’un domaine, c’est la part des jours où tu as fait ses habitudes. Exemple : 4 habitudes en Corps et 10 jours suivis, ça fait 40 cases ; tu en as coché 30, la note est 7,5.','An area’s score out of 10 is the share of days you did its habits. Example: 4 Body habits and 10 tracked days make 40 boxes; you ticked 30, so the score is 7.5.')}</li>
+    <li>${L('L’eau, le sommeil, la lecture, les compléments et l’humeur se comptent tout seuls depuis Ma journée. Les autres, tu les coches dans Ma journée ou dans Habitudes.','Water, sleep, reading, supplements and mood count themselves from My day. You tick the others in My day or in Habits.')}</li>
+    <li>${L('Chaque étape d’objectif cochée pendant la période ajoute 0,5 point à son domaine.','Each goal step ticked during the period adds 0.5 to its area.')}</li>
+    <li>${L('Avec le menu en haut, regarde ton année, un mois, une semaine ou un jour ; les flèches remontent le temps. Seuls les jours où tu as noté quelque chose comptent.','Use the menu at the top to see your year, a month, a week or a day; the arrows go back in time. Only days where you logged something count.')}</li>
+    <li>${L('Le score de vie au centre est la moyenne de tes domaines, sur 100.','The life score in the centre is the average of your areas, out of 100.')}</li></ol></div>`;
+  const ligne=d=>{const r=R[d.k],v=r.v,e=v==null?[L('Pas encore de données','No data yet'),'rgba(255,255,255,.35)']:etatD(Math.round(v)),o=rwSel===d.k;
+    const det=o?`<div class="dom-d"><p class="lib">${L('Ce que tu as fait','What you did')}${nj?` · ${nj} ${L(nj>1?'jours suivis':'jour suivi',nj>1?'days tracked':'day tracked')}`:''}</p>
+      ${r.det.length?r.det.map(({h,n})=>`<div class="dd-l"><i class="ph ph-${esc(h.i)}" style="color:${h.c}"></i><span>${esc(h.nom)}${h.auto?` <em><i class="ph ph-lightning"></i></em>`:''}</span><b>${n} / ${nj}</b><span class="mini"><i style="width:${nj?n/nj*100:0}%;background:${h.c}"></i></span></div>`).join(''):`<p class="note">${L('Aucune habitude dans ce domaine pour l’instant.','No habit in this area yet.')}</p>`}
+      ${r.et.length?`<p class="lib">${L('Étapes d’objectifs réussies','Goal steps done')}</p>${r.et.map(({g,t})=>`<div class="dd-l"><i class="ph ph-flag-checkered"></i><span>${esc(t.t)} <em>${esc(g.titre)}</em></span><b>+${fmtN(.5)}</b></div>`).join('')}`:''}
+      <div class="dom-a"><button class="pilule" data-a="habDom" data-k="${d.k}"><i class="ph ph-plus"></i>${L('Ajouter une habitude ici','Add a habit here')}</button><button class="pilule" data-a="butAdd" data-cat="${d.k}"><i class="ph ph-flag"></i>${L('Un objectif','A goal')}</button></div></div>`:'';
+    return `<div class="dom ${o?'ouvert':''}" style="--c:${d.c};--e:${e[1]}"><button class="dom-h" data-a="dom" data-k="${d.k}" aria-expanded="${o}"><span class="ic"><i class="ph ph-${d.i}"></i></span><span class="dom-t"><b>${esc(d.n)}</b><small>${e[0]}</small></span><span class="dom-v">${v==null?'–':fmtN(v)}<small>/10</small></span><i class="ph ph-caret-down car"></i></button><div class="dom-b"><i style="width:${(v||0)*10}%"></i></div>${det}</div>`};
+  $('#buts-z').innerHTML=`<div class="rw-barre"><button class="pilule rw-p" data-a="rwP" aria-haspopup="true"><i class="ph ph-${RWP.find(p=>p[0]===rwP)[2]}"></i>${RWP.find(p=>p[0]===rwP)[1]}<i class="ph ph-caret-down"></i></button>
+      <div class="rw-nav"><button class="pilule rond" data-a="rwNav" data-n="-1" aria-label="${L('Période précédente','Previous period')}"><i class="ph ph-caret-left"></i></button><b>${esc(rwLib())}</b><button class="pilule rond" data-a="rwNav" data-n="1" ${dernier?'disabled':''} aria-label="${L('Période suivante','Next period')}"><i class="ph ph-caret-right"></i></button></div>
+      <span class="esp"></span><span class="etat"><i class="ph ph-calendar-check"></i>${nj} ${L(nj>1?'jours suivis':'jour suivi',nj>1?'days tracked':'day tracked')}</span></div>
+    <div class="roue-z"><section class="mod verre"><div class="mod-t"><h3>${L('Ton équilibre','Your balance')}</h3><span class="esp"></span><button class="lien-s rw-q ${rwAide?'on':''}" data-a="rwAide"><i class="ph ph-question"></i>${L('Comment ça marche ?','How does it work?')}</button></div>
+      ${rwAide?aide:''}
+      <div class="roue" id="roue"><svg viewBox="-190 -190 380 380"><defs>${defs}</defs><circle r="${RW.r1+6}" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.25)"/>${fonds}${guides}${segs}<circle r="${RW.r0-4}" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.45)"/></svg>${ics}<div class="roue-c"><div>${dots(String(moy),{t:7,anim:!!anim})}<small>${L('SCORE DE VIE','LIFE SCORE')}</small></div></div></div>
+      <p class="note" style="text-align:center;margin:8px 0 0">${nj?L('Touche une part pour voir ce que tu as fait.','Tap a slice to see what you did.'):L('Rien de noté sur cette période : coche tes habitudes dans Ma journée.','Nothing logged in this period: tick your habits in My day.')}</p></section>
+      <div>${bas?`<div class="focus" style="--c:${bas.c}"><small>${L('À soigner en priorité','Needs the most care')}</small><h4>${esc(bas.n)}</h4><p>${L('C’est ton domaine le plus bas sur cette période. Un petit pas :','Your lowest area in this period. One small step:')} ${esc(bas.s)}</p><button class="pilule plein" data-a="butAdd" data-cat="${bas.k}"><i class="ph ph-plus"></i>${L('En faire un objectif','Make it a goal')}</button></div>`:''}
+      <div class="dom-l">${DOMS.map(ligne).join('')}</div></div></div>`;
+  const svg=$('#roue svg');
+  if(!REDUIT&&window.gsap){const o={t:0};gsap.to(o,{t:1,duration:anim?1.3:.8,ease:anim?'elastic.out(1,.7)':'power3.out',delay:anim?.2:0,onUpdate:()=>svg.querySelectorAll('.seg-r').forEach((p,i)=>p.setAttribute('d',segR(i,dep[i]+(vals[i]-dep[i])*o.t)))});
+    gsap.from('#buts-z .dom-b i',{width:0,duration:.9,ease:'power3.out',stagger:.04,delay:anim?.3:0});
+    const dd=$('#buts-z .dom.ouvert .dom-d');if(dd)gsap.from(dd.children,{opacity:0,y:8,duration:.4,stagger:.04,ease:'power2.out',clearProps:'all'});
+    const ai=$('#buts-z .rw-aide');if(ai)gsap.from(ai,{opacity:0,height:0,duration:.45,ease:'power3.out',clearProps:'all'})}
+  rwDern=vals;
+  svg.addEventListener('click',e=>{const r=svg.getBoundingClientRect(),k=380/r.width,x=(e.clientX-r.left)*k-190,y=(e.clientY-r.top)*k-190,dist=Math.hypot(x,y);if(dist<RW.r0-6||dist>RW.r1+30)return;
+    const i=Math.floor((((Math.atan2(y,x)*180/Math.PI)+90+360)%360)/45),dk=DOMS[i].k;rwSel=rwSel===dk?null:dk;rendRoue();
+    if(rwSel){const z=$(`#buts-z .dom-h[data-k="${dk}"]`);if(z&&innerWidth<1000)z.scrollIntoView({behavior:REDUIT?'auto':'smooth',block:'center'})}})}
+
+/* ---------- BIBLIOTHÈQUE ---------- */
+function livCarte(l){const V=vieD(),pc=l.pages?Math.round((l.page||0)/l.pages*100):0;return `<button class="livre" data-a="livre" data-id="${l.id}" style="--c:${l.c}"><div class="couv"><h4>${esc(l.titre)}</h4><small>${esc(l.auteur||'')}</small><span class="st">${l.id===V.enCours&&l.statut==='cours'?L('Je lis','Reading now'):STL[l.statut]}</span></div>
+    <div class="pg">${l.statut==='cours'?`<div class="barre-p" style="height:6px;margin-bottom:6px"><i style="width:${pc}%"></i></div>${L('page','page')} ${l.page||0} / ${l.pages||'?'} · ${pc} %`:l.statut==='lu'?`<span class="etoiles">${[1,2,3,4,5].map(k=>`<i class="ph${k<=l.note?'-fill':''} ph-star"></i>`).join('')}</span>`:`${l.pages?l.pages+' pages':''}`}</div></button>`}
+const hachL=s=>[...String(s)].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
+function rendLivres(partiel,nouveau){const V=vieD(),y=String(annee0()),auj=iso(new Date()),pj=(V.log[auj]?.pages)||0;
+  const lus=V.livres.filter(l=>l.statut==='lu'&&(l.fin||'').startsWith(y)).sort((a,b)=>(a.fin||'').localeCompare(b.fin||''));
+  const lv=V.livres.find(l=>l.id===V.enCours&&l.statut!=='lu'),aLire=V.livres.filter(l=>l.statut==='lire'||(l.statut==='cours'&&l.id!==V.enCours));
+  const pm=Array(12).fill(0);Object.entries(V.log).forEach(([s,l])=>{if(s.startsWith(y))pm[+s.slice(5,7)-1]+=l.pages||0});
+  const pagesAn=pm.reduce((a,b)=>a+b,0),nbJ=Math.max(1,Math.round((new Date()-new Date(+y,0,1))/864e5)+1),moyJ=Math.round(pagesAn/nbJ*10)/10;
+  const cnt=k=>k==='tous'?V.livres.length:V.livres.filter(l=>l.statut===k).length;
+  const L_=V.livres.filter(l=>livF==='tous'||l.statut===livF).sort((a,b)=>({cours:0,lire:1,lu:2}[a.statut]-{cours:0,lire:1,lu:2}[b.statut])||(b.fin||'').localeCompare(a.fin||''));
+  const pc=lv&&lv.pages?Math.round((lv.page||0)/lv.pages*100):0;
+  const heros=lv?`<section class="ec" style="--c:${lv.c}"><div class="ec-couv"><div class="couv"><h4>${esc(lv.titre)}</h4><small>${esc(lv.auteur||'')}</small></div></div>
+      <div class="ec-i"><p class="surt">${L('En ce moment','Right now')}</p><h2>${esc(lv.titre)}</h2><p class="ec-a">${esc(lv.auteur||'')}</p>
+      <div class="ec-n"><b id="ec-n">${lv.page||0}</b><span>${L('pages sur','pages of')} ${lv.pages||'?'}</span><em id="ec-pc">${pc} %</em></div>
+      <div class="barre-p ec-b"><i style="width:${pc}%"></i></div>
+      <div class="ec-act"><button class="pilule plein" data-a="livPg" data-n="10"><i class="ph ph-plus"></i>10 pages</button><button class="pilule" data-a="livFini"><i class="ph ph-check"></i>${L('J’ai fini','I finished')}</button><span class="esp"></span><button class="lien-s" data-a="livre" data-id="${lv.id}">${L('Modifier','Edit')}</button></div>
+      <p class="note" id="ec-j">${L('Aujourd’hui','Today')}${DP}${pj} ${L('pages','pages')} · ${L('objectif','goal')} ${V.pagesObj}</p></div></section>`
+    :`<section class="ec vide"><div class="ec-couv"><div class="couv fantome"><i class="ph ph-book-open"></i></div></div><div class="ec-i"><p class="surt">${L('En ce moment','Right now')}</p><h2>${L('Pas de livre en cours','No book on the go')}</h2><p class="ec-a">${L('Choisis ton prochain livre dans ta liste à lire, ou ajoutes-en un.','Pick your next book from your to-read list, or add one.')}</p><div class="ec-act"><button class="pilule plein" data-a="livreAdd"><i class="ph ph-plus"></i>${L('Ajouter un livre','Add a book')}</button></div></div></section>`;
+  const alire=`<section class="mod verre alire"><div class="mod-t"><h3><span class="t-ic"><i class="ph ph-bookmark-simple"></i></span>${L('À lire','To read')}</h3><span class="esp"></span><span class="etat">${aLire.length}</span></div>
+    <ol class="al-l">${aLire.slice(0,6).map((l,i)=>`<li style="--c:${l.c}"><span class="n">${i+1}</span><button class="al-t" data-a="livre" data-id="${l.id}"><b>${esc(l.titre)}</b><small>${esc(l.auteur||'')}${l.pages?` · ${l.pages} p.`:''}</small></button><button class="pilule petit" data-a="livCommence" data-id="${l.id}">${L('Commencer','Start')}</button></li>`).join('')||`<li class="vide-al">${L('Ta liste est vide. Ajoute les livres qui te font envie.','Your list is empty. Add the books you want to read.')}</li>`}</ol></section>`;
+  const dos=l=>{const h=hachL(l.id),w=Math.round(Math.max(30,Math.min(58,20+(l.pages||260)/16))),ht=150+h%46;return `<button class="dos ${l.id===nouveau?'neuf':''}" data-a="livre" data-id="${l.id}" style="--c:${l.c};width:${w}px;height:${ht}px" title="${esc(l.titre)}${l.auteur?' · '+esc(l.auteur):''}"><span>${esc(l.titre)}</span></button>`};
+  const reste=Math.max(0,Math.min(3,V.livresObj-lus.length));
+  const etag=`<section class="mod verre etag"><div class="mod-t"><h3><span class="t-ic"><i class="ph ph-books"></i></span>${L(`Lus en ${y}`,`Read in ${y}`)}</h3><span class="esp"></span><button class="lien-s" data-a="livreObj" data-bulle="${L('Changer l’objectif','Change the goal')}">${lus.length} ${L(lus.length>1?'livres sur':'livre sur',lus.length===1?'book of':'books of')} ${V.livresObj}</button></div>
+    <div class="etagere"><div class="dos-l">${lus.map(dos).join('')}${Array.from({length:reste},(_,i)=>`<span class="dos fant" style="height:${160+i*9}px"></span>`).join('')}</div><div class="planche"></div></div>
+    <div class="barre-p" style="height:6px;margin-top:14px"><i style="width:${Math.min(100,lus.length/V.livresObj*100)}%"></i></div></section>`;
+  const graph=`<section class="mod verre bib-gr"><div class="mod-t"><h3><span class="t-ic"><i class="ph ph-chart-bar"></i></span>${L('Pages lues par mois','Pages read per month')}</h3></div>
+    <div class="gr">${barres(pm,{h:200,etq:MC,unit:' pages'})}</div>
+    <div class="gr-l"><span>${L('Cette année','This year')} <b>${pagesAn}</b> pages</span><span>${L('Moyenne','Average')} <b>${fmtN(moyJ)}</b> ${L('par jour','a day')}</span><span>${L('Meilleur mois','Best month')} <b>${pagesAn?cap(MOIS[pm.indexOf(Math.max(...pm))]):'–'}</b></span></div></section>`;
+  $('#ap-in').innerHTML=`<div class="bib-z"><header class="ap-tete"><div><p class="surt">${L('Tes lectures','Your reading')}</p><h1>${L('Ma bibliothèque','My library')}</h1><p class="ap-sous"><button class="lien-s" data-a="pagesObj">${V.pagesObj} ${L('pages par jour','pages a day')}</button>, <button class="lien-s" data-a="livreObj">${V.livresObj} ${L('livres par an','books a year')}</button></p></div><span class="esp"></span><button class="pilule plein" data-a="livreAdd"><i class="ph ph-plus"></i>${L('Ajouter un livre','Add a book')}</button></header>
+    <div class="bib-haut">${heros}${alire}</div><div class="bib-bas">${etag}${graph}</div>
+    <h3 class="bib-t">${L('Tous mes livres','All my books')}</h3>
+    <div class="ap-onglets">${[['tous',L('Tous','All')],['cours',STL.cours],['lu',L('Lus','Read')],['lire',STL.lire]].map(([k,n])=>`<button class="${livF===k?'act':''}" data-a="livF" data-v="${k}">${n} · ${cnt(k)}</button>`).join('')}</div>
+    <div class="livres">${L_.map(livCarte).join('')||`<p class="vide-v">${L('Aucun livre ici pour l’instant.','No books here yet.')}</p>`}</div></div>`;
+  if(REDUIT||!window.gsap)return;const z=$('#ap-in');
+  if(partiel==='filtre'){gsap.from(z.querySelectorAll('.livre'),{opacity:0,y:24,duration:.5,ease:'power3.out',stagger:.04,clearProps:'transform,opacity'});return}
+  if(nouveau){const n=z.querySelector('.dos.neuf');if(n){gsap.fromTo(n,{y:-260,rotation:-18,opacity:0},{y:0,rotation:0,opacity:1,duration:1.1,ease:'bounce.out',delay:.15,clearProps:'transform',onComplete:()=>etincelles(n)})}return}
+  const d0=partiel?0:.15,tl=gsap.timeline({delay:d0});
+  tl.from(z.querySelector('.ec-couv'),{opacity:0,rotateY:-35,x:-30,duration:.9,ease:'power3.out',clearProps:'all'},0)
+    .from(z.querySelectorAll('.ec-i>*'),{opacity:0,y:16,duration:.6,ease:'power3.out',stagger:.06,clearProps:'all'},.1)
+    .from(z.querySelectorAll('.al-l li'),{opacity:0,x:24,duration:.5,ease:'power3.out',stagger:.06,clearProps:'all'},.2)
+    .fromTo(z.querySelectorAll('.dos:not(.fant)'),{y:-240,opacity:0,rotation:()=>gsap.utils.random(-22,22)},{y:0,opacity:1,rotation:0,duration:1.05,ease:'bounce.out',stagger:.09,clearProps:'transform'},.35)
+    .from(z.querySelectorAll('.dos.fant'),{opacity:0,duration:.6},.9)
+    .from(z.querySelectorAll('.bib-gr rect.bar'),{scaleY:0,transformOrigin:'50% 100%',duration:.9,ease:'power3.out',stagger:.04},.4)
+    .from(z.querySelectorAll('.etag .barre-p i, .ec-b i'),{width:0,duration:1.1,ease:'power3.out'},.4)
+    .from(z.querySelectorAll('.livre'),{opacity:0,y:30,rotateY:-25,duration:.7,ease:'power3.out',stagger:.05,clearProps:'transform,opacity'},.5);
+  const nb=$('#ec-n');if(nb){const o={v:0},f=+nb.textContent;tl.to(o,{v:f,duration:1.2,ease:'power2.out',onUpdate:()=>nb.textContent=Math.round(o.v)},.3)}}
+function livPages(n,b){const V=vieD(),lv=V.livres.find(l=>l.id===V.enCours&&l.statut!=='lu');if(!lv)return;const av=lv.page||0;
+  pgAjoute(n,false,iso(new Date()));if(lv.statut==='lu'){V.enCours=null;sauve();return rendLivres(true,lv.id)}
+  const pc=lv.pages?Math.round(lv.page/lv.pages*100):0,el=$('#ec-n'),pj=(V.log[iso(new Date())]?.pages)||0;
+  $('#ec-pc').textContent=pc+' %';$('#ec-j').textContent=`${L('Aujourd’hui','Today')}${DP}${pj} ${L('pages','pages')} · ${L('objectif','goal')} ${V.pagesObj}`;
+  if(REDUIT||!window.gsap){el.textContent=lv.page;$('.ec-b i').style.width=pc+'%';return}
+  const o={v:av};gsap.to(o,{v:lv.page,duration:.7,ease:'power2.out',onUpdate:()=>el.textContent=Math.round(o.v)});gsap.to('.ec-b i',{width:pc+'%',duration:.7,ease:'power3.out'});
+  gsap.fromTo(el,{scale:1.12},{scale:1,duration:.6,ease:'back.out(3)'});
+  const f=document.createElement('span');f.className='ec-plus';f.textContent='+'+n;b.appendChild(f);gsap.fromTo(f,{y:0,opacity:1},{y:-34,opacity:0,duration:.9,ease:'power2.out',onComplete:()=>f.remove()});
+  if(pj>=V.pagesObj&&pj-n<V.pagesObj){toast(L('Objectif de lecture atteint','Reading goal reached'));etincelles($('.ec-b'))}}
+function livFini(){const V=vieD(),lv=V.livres.find(l=>l.id===V.enCours);if(!lv)return;const avant=JSON.stringify(lv);
+  lv.statut='lu';if(lv.pages)lv.page=lv.pages;lv.fin=iso(new Date());delete lv.ex;V.enCours=null;sauve();rendLivres(true,lv.id);
+  annuler(L(`Bravo, « ${lv.titre} » rejoint ton étagère`,`Well done, “${lv.titre}” joins your shelf`),()=>{Object.assign(lv,JSON.parse(avant));delete lv.fin;if(JSON.parse(avant).fin)lv.fin=JSON.parse(avant).fin;V.enCours=lv.id;sauve();rendLivres(true)})}
+function livCommence(id){const V=vieD(),l=V.livres.find(x=>x.id===id);if(!l)return;l.statut='cours';V.enCours=l.id;sauve();rendLivres(true);toast(L(`Bonne lecture : « ${l.titre} »`,`Enjoy “${l.titre}”`))}
 
 /* =========================================================
    8. EXPORT / IMPORT

@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <!--
-  Planner
-  © 2026 Planner. Tous droits réservés.
+  Hesperia
+  © 2026 Hesperia. Tous droits réservés.
   Conception, design et contenu originaux. Toute reproduction, même partielle, est interdite sans autorisation.
-  Empreinte d’autrice (SHA-256) : 48f7055b6e3e07a2f2cb0a8adab06556a30f67d249d46c9d193b584933f2cbea
+  Empreinte d’autrice (SHA-256) : 717b9c8ae355356604f9ab8bb00a057b1109f77041d9bd7113dd3e6c5cb77367
 -->
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="author" content="Planner">
-<meta name="copyright" content="© 2026 Planner">
+<meta name="author" content="Hesperia">
+<meta name="copyright" content="© 2026 Hesperia">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mon tableau de vie</title>
 <meta name="claude:search" content="Un tableau de vie personnel en verre dépoli sur un décor rose poudré et lavande : trois horloges à aiguille, un tableau de l'année avec des activités en icônes, des répertoires de numéros, les humeurs du jour en pixels, une wishlist, des pages imbriquées et une carte mentale. Les panneaux arrivent en défilement horizontal 3D puis forment un grand tableau en trois colonnes. Ressemble à un agenda mural, un bullet journal ou un espace Notion.">
@@ -5642,7 +5642,7 @@ function rendGrat(){const G=graD(),ex=G.mots.some(m=>m.ex)||G.notes.some(n=>n.ex
     gsap.fromTo('#gr-svg .gi',{opacity:0,scale:.6},{opacity:1,scale:1,duration:1.2,ease:'power3.out',stagger:.03,transformOrigin:'50% 100%',clearProps:'opacity,transform'})}
   if(medS.run)majMed()}
 function motSVG(m){const f=fsMot(m.n),r=rDot(m.n);return `<div class="gm ${m.n<2?'pt':''}" data-id="${m.id}" tabindex="0" style="left:${(m.x/GW*100).toFixed(2)}%;top:${(m.y/GH*100).toFixed(2)}%"><div class="gi" style="--r:${r}px"><span class="gt" style="font-size:${f.toFixed(1)}px">${esc(upMot(m.t))}</span><i class="gd"></i></div></div>`}
-/* pl·2026 — œuvre originale signée · 48f7055b6e3e07a2f2cb0a8adab06556a30f67d249d46c9d193b584933f2cbea */
+/* hs·2026 — œuvre originale signée · 717b9c8ae355356604f9ab8bb00a057b1109f77041d9bd7113dd3e6c5cb77367 */
 function grDemarre(){cancelAnimationFrame(grBoucle);const z=$('#gr-svg');if(!z)return;const G=graD();
   /* dérive douce : trois ondes lentes superposées par axe, sans à-coups, sur la carte graphique */
   const P=new Map(G.mots.map(m=>{const h=hashN(m.id);return [m.id,[h%997/997*6.28,h%613/613*6.28,h%389/389*6.28,.55+h%7/14,.5+h%5/12]]}));

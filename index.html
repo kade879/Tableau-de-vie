@@ -1700,18 +1700,65 @@ html.app-ouverte #fin-entree{visibility:hidden}
 @media (max-width:900px){.gm-h{grid-template-columns:1fr}.gm-g{max-width:520px;width:100%;justify-self:center}}
 @media (max-width:560px){.gm-l{grid-template-columns:1fr}.fz{--lw:80px}}
 .fz-h span{white-space:nowrap}.fz-h span:first-child{transform:none}.fz-h span:last-child{transform:translateX(-100%)}
+/* aide + monde : recherche, pays, comparaison */
+.fin-plus i{transition:transform .25s}
+.fin-aide,.mh-ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:-4px 0 18px}
+.fin-aide[hidden],.mh-ex[hidden],.mh-r[hidden]{display:none}
+.fin-aide>div,.mh-ex>div{display:flex;gap:12px;padding:14px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.fin-aide b,.mh-ex b{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--fa);color:#0b0c10;font-size:13px}
+.fin-aide p,.mh-ex p{margin:0;font-size:13.5px;line-height:1.5;color:var(--fx)}.fin-aide em,.mh-ex em{font-style:normal;color:#fff;font-weight:600}
+.mh{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) auto;gap:12px;align-items:end;margin-bottom:16px}
+.mh .mh-ex{grid-column:1/-1;margin:2px 0 0}
+.mh label{display:block;font-size:12.5px;color:var(--fx);margin:0 0 6px 4px}
+.mh-sel,.mh-in{position:relative;display:flex;align-items:center;height:48px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);transition:border-color .2s,background .2s}
+.mh-sel:focus-within,.mh-in:focus-within{border-color:var(--fa);background:rgba(255,255,255,.09)}
+.mh-sel>i,.mh-in>i{position:absolute;left:14px;color:var(--fx);pointer-events:none;font-size:18px}.mh-sel>i+select+i{left:auto;right:14px;font-size:14px}
+.mh-sel select,.mh-in input{width:100%;height:100%;border:0;background:none;color:#fff;font:500 16px Inter,system-ui,sans-serif;padding:0 38px 0 42px;outline:none;appearance:none;-webkit-appearance:none}
+.mh-sel select option{background:#14161d;color:#fff}
+.mh-in input::placeholder{color:rgba(255,255,255,.4)}.mh-in input::-webkit-search-cancel-button{filter:invert(1)}
+.mh-r{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;border-radius:18px;background:rgba(20,22,29,.97);border:1px solid rgba(255,255,255,.12);box-shadow:0 24px 48px -16px rgba(0,0,0,.8);backdrop-filter:blur(16px)}
+.mh-r li{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;cursor:pointer}
+.mh-r li.on,.mh-r li:hover{background:rgba(255,255,255,.08)}.mh-r li i{color:var(--fa);font-size:18px}
+.mh-r li span{display:grid}.mh-r li small{color:var(--fx);font-size:12px}.mh-r li.vide{color:var(--fx);cursor:default}
+.mh-aide{height:48px}
+.mc-s{margin:16px 0}
+.mc-vide{display:flex;gap:16px;align-items:flex-start}.mc-vide>i{font-size:34px;color:var(--fa)}
+.mc-vide h3,.mc-t h3{margin:0;font-size:22px}.mc-vide p{margin:6px 0 12px;color:var(--fx);line-height:1.5}
+.mc-sug{display:flex;flex-wrap:wrap;gap:8px}
+.mc-t{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px}.mc-t small{color:var(--fx);font-size:12.5px}
+.mc-dev{padding:16px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.mc-dv{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.mc-dv small{color:var(--fx);font-size:12.5px;width:100%}.mc-dv b{font-size:19px}.mc-dv .chip{background:rgba(255,255,255,.1)}
+.mc-conv{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:14px 0 4px}.mc-conv>i{color:var(--fa);font-size:20px}
+.mc-in{display:flex;align-items:center;gap:8px;height:52px;padding:0 14px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.mc-in:focus-within{border-color:var(--fa)}.mc-in input{width:7ch;border:0;background:none;color:#fff;font:600 22px Inter,system-ui,sans-serif;outline:none}.mc-in span{color:var(--fx);font-size:13px}
+.mc-out{display:grid}.mc-out b{font:600 26px/1.1 Inter,system-ui,sans-serif;color:var(--fa)}.mc-out small{color:var(--fx);font-size:12px}
+.mc-p{margin:10px 0 0;font-size:14px;line-height:1.55;color:var(--fx)}.mc-p b,.mc-p em{color:#fff;font-style:normal;font-weight:600}
+.mc-c{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px}
+.mc-b{padding:16px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.mc-bt{margin:0 0 10px;font-size:13px;color:#fff;font-weight:600}
+.mc-r{display:grid;grid-template-columns:minmax(0,92px) minmax(0,1fr) auto;align-items:center;gap:10px;margin:6px 0;font-size:12.5px}
+.mc-r span{color:var(--fx);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mc-r b{font-variant-numeric:tabular-nums;font-size:13px}
+.mc-r div{height:10px;border-radius:5px;background:rgba(255,255,255,.06)}.mc-r i{display:block;height:100%;border-radius:5px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.mc-r i.lui{background:var(--fa)}.mc-r i.toi{background:rgba(255,255,255,.55)}
+.mc-pib,.mc-us{grid-column:1/-1;margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:760px){.mh{grid-template-columns:minmax(0,1fr)}.mh-aide{justify-self:start}.mc-vide{display:block}.mc-vide>i{display:none}}
+.gm-l{-webkit-mask-image:linear-gradient(#000 85%,transparent);mask-image:linear-gradient(#000 85%,transparent);padding-bottom:24px}
 
 /* ================= GRATITUDE ================= */
 .grat h2{margin:0;font:400 clamp(30px,3.4vw,42px)/1.05 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em}
 .gr-nuage{position:relative;height:clamp(400px,58vh,580px);margin:6px 0 34px}
-#gr-svg{position:absolute;left:0;right:0;top:0;bottom:70px;width:100%;height:calc(100% - 70px);touch-action:none;overflow:visible}
-.gm{cursor:grab;outline:none}
-.gm text{fill:currentColor;font-family:Inter,system-ui,sans-serif;font-weight:500;letter-spacing:.03em;user-select:none;-webkit-user-select:none}
-.gm circle{fill:currentColor;transition:filter .3s}
-.gm.pt text{opacity:.82}
-.gm:hover circle,.gm:focus-visible circle{filter:drop-shadow(0 0 6px currentColor)}
-.gm.tenu{cursor:grabbing}.gm.tenu circle{filter:drop-shadow(0 0 8px currentColor)}
-.gm.neuf circle{filter:drop-shadow(0 0 10px currentColor)}
+#gr-svg{position:absolute;left:30px;right:30px;top:20px;bottom:90px;touch-action:none}
+.gr-mots{position:absolute;inset:0}
+.gm{position:absolute;width:0;height:0;cursor:grab;outline:none;will-change:transform}
+.gi{position:absolute;left:0;top:0;display:flex;flex-direction:column;align-items:center;gap:6px;translate:-50% calc(-100% + var(--r));white-space:nowrap}
+.gt{font-family:Inter,system-ui,sans-serif;font-weight:500;letter-spacing:.03em;line-height:1;user-select:none;-webkit-user-select:none}
+.gd{display:block;width:calc(var(--r)*2);height:calc(var(--r)*2);border-radius:50%;background:currentColor;transition:box-shadow .3s}
+.gm.pt .gt{opacity:.82}
+.gm:hover .gd,.gm:focus-visible .gd{box-shadow:0 0 10px currentColor}
+.gm.tenu{cursor:grabbing;z-index:2}.gm.tenu .gd{box-shadow:0 0 14px currentColor}
+.gm.neuf .gd{box-shadow:0 0 16px currentColor}
+@media (max-width:600px){#gr-svg{left:10px;right:10px}.gt{font-size:.85em}}
 .gr-n{position:absolute;left:0;top:-4px;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;opacity:.8}
 .gr-n b{font-weight:600}
 .gr-vide{position:absolute;inset:0 0 70px;display:grid;place-items:center;margin:0;font-size:13px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;pointer-events:none}
@@ -1832,27 +1879,68 @@ html.gl-ouvert{overflow:hidden}
 @media (max-width:900px){.gr-calme{grid-template-columns:1fr}.gr-nuage{min-height:440px}}
 @media (max-width:560px){.gc-niv{left:14px;gap:9px}.gc-niv i{width:10px;height:10px}.gc-play{width:120px;height:50px}.gc-stop{height:50px;width:50px}.gc-tps{font-size:20px}.gc-st b{font-size:20px}}
 @media (prefers-reduced-motion:reduce){.bg-fl,.bg-halo,.gc-etoiles i,.gc-arc .t2{animation:none!important}.gl-img,.gl-txt,.gl-acts button{transition:none}}
-/* sommeil : estimation */
-.es{margin:12px 0 6px;padding:14px 16px;border-radius:20px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2)}
-.es-t{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.es-t span{font-size:13px;opacity:.85}.es-t b{font:500 24px/1 Inter,system-ui,sans-serif;margin-left:auto}
-.es-t em,.es-e{font-style:normal;font-size:12px;font-weight:600;padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.16)}
-.es-t em.up,.es-e.up{background:rgba(168,221,181,.28)}.es-t em.dn,.es-e.dn{background:rgba(242,140,140,.28)}
-.es-b{position:relative;height:12px;margin:16px 0 6px;border-radius:6px;background:rgba(255,255,255,.12)}
-.es-b i{position:absolute;top:0;bottom:0}
-.es-b i.court{background:rgba(242,140,140,.55);border-radius:6px 0 0 6px}.es-b i.juste{background:rgba(246,212,136,.6)}.es-b i.ideal{background:rgba(168,221,181,.75)}.es-b i.long{background:rgba(157,180,240,.6);border-radius:0 6px 6px 0}
-.es-m{position:absolute;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.25),0 0 16px rgba(255,255,255,.8);transition:left 1s cubic-bezier(.2,.8,.2,1)}
-.es-z{position:relative;height:16px;font-size:11.5px;opacity:.85}.es-z span{position:absolute;transform:translateX(-50%);white-space:nowrap}
-.es .note{margin:8px 0 0;font-size:12.5px;line-height:1.45}.es .note b{font-weight:600}
-.es-tt{margin:16px 0 0;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75}
-.es-e{flex:none;border:0;color:inherit;cursor:pointer;margin-left:auto}
-.es-l li span{flex:1}
+/* sommeil : effets et curseur */
+.es-e{flex:none;border:0;background:none;color:inherit;opacity:.6;font:500 12px Inter,system-ui,sans-serif;padding:4px 6px;border-radius:8px;cursor:pointer;margin-left:auto;white-space:nowrap}
+.es-e:hover{opacity:1;background:rgba(255,255,255,.12)}
+.chk li span{flex:1}
+.dd-ef{display:block;font-style:normal;font-size:12.5px;opacity:.85;margin-top:2px}
+.dd-st{width:34px;height:34px;flex:none}
+.dodo-j[data-st="bulle"] .ai{opacity:0}.dodo-j[data-st="bulle"] .poignee{r:15px;fill:rgba(255,255,255,.85)}.dodo-j[data-st="bulle"] .pc{opacity:0}
+.dodo-j[data-st="fine"] .ai{stroke-width:1.4px}.dodo-j[data-st="fine"] .poignee{r:7px}
+.dd-f{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:8px}
+.dd-f button{display:grid;justify-items:center;gap:4px;padding:8px 4px;border-radius:14px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:inherit;font:inherit;font-size:12.5px}
+.dd-f button svg{width:40px;height:40px}
+.dd-f button[aria-pressed=true],.dd-c button[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.3)}
+.dd-c{display:flex;gap:10px}.dd-c button{width:34px;height:34px;border-radius:50%;border:2px solid transparent}
+/* halo irisé de la bougie */
+.bg-w{position:relative;display:inline-block;width:100%;isolation:isolate}
+.gb-ap .bg-w{width:auto}
+.bg-ir{position:absolute;left:50%;top:var(--hy);width:118%;aspect-ratio:1;translate:-50% -50%;pointer-events:none;z-index:-1}
+.bg-ir i{position:absolute;inset:0;border-radius:50%}
+.bg-ir i:nth-child(1){background:radial-gradient(closest-side,color-mix(in oklab,var(--h) 55%,#fff) 0,color-mix(in oklab,var(--h) 70%,transparent) 14%,color-mix(in oklab,var(--h) 22%,transparent) 42%,transparent 72%);animation:ir-souffle 5s ease-in-out infinite}
+.bg-ir i:nth-child(2){background:conic-gradient(from 20deg,color-mix(in oklab,var(--h) 45%,#ff7a7a),color-mix(in oklab,var(--h) 45%,#ffd27a),color-mix(in oklab,var(--h) 40%,#9dffb8),color-mix(in oklab,var(--h) 40%,#7ad7ff),color-mix(in oklab,var(--h) 45%,#b69bff),color-mix(in oklab,var(--h) 45%,#ff8fd8),color-mix(in oklab,var(--h) 45%,#ff7a7a));
+  -webkit-mask:radial-gradient(closest-side,transparent 40%,#000 47%,#000 52%,transparent 66%);mask:radial-gradient(closest-side,transparent 40%,#000 47%,#000 52%,transparent 66%);filter:blur(2.5px) saturate(1.3);opacity:.85;animation:ir-tour 26s linear infinite}
+.bg-ir i:nth-child(3){background:repeating-conic-gradient(from 0deg,transparent 0 2.2deg,rgba(255,255,255,.55) 2.6deg,transparent 3.4deg 5.1deg,color-mix(in oklab,var(--h) 60%,#7ad7ff) 5.6deg,transparent 6.6deg 8deg,color-mix(in oklab,var(--h) 60%,#ff9a7a) 8.4deg,transparent 9.2deg 11deg);
+  -webkit-mask:radial-gradient(closest-side,transparent 34%,#000 46%,rgba(0,0,0,.5) 62%,transparent 92%);mask:radial-gradient(closest-side,transparent 34%,#000 46%,rgba(0,0,0,.5) 62%,transparent 92%);filter:blur(.7px);opacity:.55;animation:ir-tour 70s linear infinite reverse}
+.bg-ir i:nth-child(4){background:conic-gradient(from 200deg,transparent 0 12%,rgba(255,255,255,.9) 18%,transparent 26% 58%,rgba(255,255,255,.6) 63%,transparent 70%);
+  -webkit-mask:radial-gradient(closest-side,transparent 43%,#000 47%,transparent 51%);mask:radial-gradient(closest-side,transparent 43%,#000 47%,transparent 51%);filter:blur(1px);opacity:.75;animation:ir-tour 14s linear infinite}
+.bg-halo{opacity:.35}
+@keyframes ir-tour{to{rotate:360deg}}
+@keyframes ir-souffle{50%{scale:1.06;opacity:.85}}
+@media (prefers-reduced-motion:reduce){.bg-ir i{animation:none!important}}
+/* Ma journée : colonne eau + humeur, frise de la semaine */
+.jr-col{display:grid;gap:18px;align-content:start}
+.jr-sem button{padding:7px 0 8px;gap:3px;text-transform:none;letter-spacing:0;font-size:12px}
+.jr-sem button span{opacity:.85}
+.jr-p{display:block;width:22px;height:3px;border-radius:2px;background:rgba(255,255,255,.18);overflow:hidden;margin-top:1px}
+.jr-p i{display:block;height:100%;border-radius:2px;background:rgba(255,255,255,.85)}
+.jr-sem button.act .jr-p{background:rgba(58,37,80,.15)}.jr-sem button.act .jr-p i{background:var(--encre)}
+/* sommeil : heure, réglage de l'effet */
+.es-h{display:block;font-size:12px;opacity:.7;margin-top:1px}
+.es-e .ph{font-size:12px;margin-right:3px;vertical-align:-1px}
+.es-s .ph-clock{font-size:12px;opacity:.75}
+.es-plus{border-style:solid!important;opacity:.85}
+.es-pl{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0 6px;font-size:13px}
+.es-pl small{opacity:.65}
+.es-pl input[type=time]{font:500 16px Inter,system-ui,sans-serif;padding:6px 10px;border-radius:10px;border:1px solid rgba(0,0,0,.15);background:rgba(255,255,255,.6);color:inherit}
+.es-pn{margin:0 0 6px;font-size:12.5px;line-height:1.45;opacity:.85}
+.es-v{display:flex;align-items:center;justify-content:center;gap:12px;margin:4px 0 8px}
+.es-in{display:flex;align-items:baseline;gap:4px}
+.es-in input{width:4.2ch;border:0;background:none;color:inherit;font:400 30px Inter,system-ui,sans-serif;text-align:center;outline:none;-moz-appearance:textfield}
+.es-in input::-webkit-inner-spin-button{-webkit-appearance:none}
+.es-in span{font-size:13px;opacity:.7}
+.es-q{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:8px}
+.es-q button{padding:5px 10px;border-radius:999px;border:1px solid rgba(0,0,0,.14);background:rgba(255,255,255,.4);color:inherit;font:500 12.5px Inter,system-ui,sans-serif}
+.es-auto{margin:0 auto 6px;display:flex}
+.bg-ir{width:132%}
+.bg-ir i:nth-child(2){filter:blur(1.4px) saturate(1.5) brightness(1.08);opacity:1;mix-blend-mode:plus-lighter}
+.bg-ir i:nth-child(3){mix-blend-mode:plus-lighter;opacity:.7}
+.bg-ir i:nth-child(4){mix-blend-mode:plus-lighter;opacity:.95}
+/* sommeil : idées */
 .es-s{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 2px}
 .es-s>span{font-size:12px;opacity:.75;margin-right:2px}
 .es-s button{display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;border:1px dashed rgba(255,255,255,.45);background:none;color:inherit;font:inherit;font-size:12.5px;transition:background .2s}
-.es-s button:hover{background:rgba(255,255,255,.12)}.es-s b{font-weight:600;opacity:.85}
-@media (prefers-reduced-motion:reduce){.es-m{transition:none}}
-.es-l li.fait span{text-decoration:none;color:inherit}
+.es-s button:hover{background:rgba(255,255,255,.12)}
 </style>
 </head>
 <body>
@@ -4250,18 +4338,17 @@ const TL_W=88,TL_L=62,TL_T=30;let tlScroll=null,eauPile={},supEd=false,crsEd=fal
 function rendJour(){const d=jRef,s=iso(d),auj=iso(new Date()),est=s===auj,l0=agLun(d);
   const titre=cap(d.toLocaleDateString(LOC,{weekday:'long',day:'numeric',month:'long'}));
   const sem=Array.from({length:7},(_,i)=>{const x=agAjJ(l0,i),k=iso(x),sc=scoreJour(k)||0,C=2*Math.PI*18;
-    return `<button data-a="jour" data-d="${k}" class="${k===s?'act':''} ${k===auj?'auj':''}" aria-label="${esc(x.toLocaleDateString(LOC,{weekday:'long',day:'numeric',month:'long'}))}">${JC[i].slice(0,LG==='fr'?3:3)}<b>${x.getDate()}</b>${sc?`<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="none" stroke="${k===s?'rgba(58,37,80,.5)':'rgba(255,255,255,.55)'}" stroke-width="1.6" stroke-dasharray="${C*sc} ${C}" stroke-linecap="round" transform="rotate(-90 20 20)"/></svg>`:''}</button>`}).join('');
+    return `<button data-a="jour" data-d="${k}" class="${k===s?'act':''} ${k===auj?'auj':''}" aria-label="${esc(x.toLocaleDateString(LOC,{weekday:'long',day:'numeric',month:'long'}))}"><span>${JC[i].slice(0,3)}</span><b>${x.getDate()}</b><i class="jr-p" aria-hidden="true"><i style="width:${Math.round(sc*100)}%"></i></i></button>`}).join('');
   $('#ap-in').innerHTML=`<header class="ap-tete"><div><p class="surt">${est?L('Ma journée','My day'):s<auj?L('Journée passée','Past day'):L('Journée à venir','Coming up')}</p><h1>${esc(titre)}</h1></div><span class="esp"></span>
     <div class="jr-nav"><button class="pilule rond" data-a="jdec" data-n="-7" aria-label="${L('Semaine précédente','Previous week')}"><i class="ph ph-caret-left"></i></button><div class="jr-sem">${sem}</div><button class="pilule rond" data-a="jdec" data-n="7" aria-label="${L('Semaine suivante','Next week')}"><i class="ph ph-caret-right"></i></button>${est?'':`<button class="pilule" data-a="jauj">${L('Aujourd’hui','Today')}</button>`}</div></header>
   <div class="ap-g">
     <section class="mod verre c12" id="m-tl"></section>
-    <section class="mod verre c4" id="m-eau"></section>
+    <div class="c4 jr-col"><section class="mod verre" id="m-eau"></section><section class="mod verre" id="m-hum"></section></div>
     <section class="mod verre c4" id="m-dodo"></section>
     <section class="mod verre c4" id="m-lec"></section>
-    <section class="mod verre c8" id="m-sup"></section>
-    <section class="mod verre c4" id="m-hum"></section>
-    <section class="mod verre c7" id="m-crs"></section>
+    <section class="mod verre c7" id="m-sup"></section>
     <section class="mod verre c5" id="m-prog"></section>
+    <section class="mod verre c12" id="m-crs"></section>
     <section class="mod verre c12" id="m-hab"></section>
   </div>`;
   eauNiv=null;dodoAng=null;['tl','eau','dodo','lec','sup','hum','crs','prog'].forEach(k=>majMod(k))}
@@ -4349,35 +4436,31 @@ const dPt=(a,r)=>[DG.cx+r*Math.cos(a*Math.PI/180),DG.cy-r*Math.sin(a*Math.PI/180
 function arcAnn(a1,a2,r1,r2){const [x1,y1]=dPt(a1,r2),[x2,y2]=dPt(a2,r2),[x3,y3]=dPt(a2,r1),[x4,y4]=dPt(a1,r1),g=Math.abs(a1-a2)>180?1:0;
   return `M${x1} ${y1}A${r2} ${r2} 0 ${g} 1 ${x2} ${y2}L${x3} ${y3}A${r1} ${r1} 0 ${g} 0 ${x4} ${y4}Z`}
 const qualD=h=>h<5?L('court','short'):h<7?L('un peu juste','a bit short'):h<=9?L('idéal','ideal'):L('long','long');
-function modDodo(){const V=vieD(),s=iso(jRef),l=logL(s)||{},dd=l.dodo,min=dd?dureeDodo(dd):0,h=min/60,[o1,o2]=V.dodoObj;
+function modDodo(){const V=vieD(),s=iso(jRef),l=logL(s)||{},dd=l.dodo,A=dodoAff(s),h=A.hv,min=Math.round(h*60),[o1,o2]=V.dodoObj,st=V.dodoSt||{};
   let ticks='';for(let m=DG.h0*60;m<=DG.h1*60;m+=10){const a=dAng(m/60),hr=m%60===0,dans=m/60>=o1&&m/60<=o2,[x1,y1]=dPt(a,DG.R-(hr?18:11)),[x2,y2]=dPt(a,DG.R);ticks+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="rgba(255,255,255,${dans?.95:.5})" stroke-width="${hr?2.4:1.6}" stroke-linecap="round"/>`}
   const zl=[[4,L('Court','Short')],[6,L('Juste','A bit short')],[8,L('Idéal','Ideal')],[10,L('Long','Long')]].map(([x,t])=>{const a=dAng(x),[px,py]=dPt(a,DG.R+18);return `<text x="${px}" y="${py}" text-anchor="middle" dominant-baseline="middle" transform="rotate(${90-a} ${px} ${py})">${t}</text>`}).join('');
   const sem=[];for(let i=1;i<=7;i++){const x=logL(iso(agAjJ(jRef,-i)));if(x?.dodo)sem.push(dureeDodo(x.dodo)/60)}const moy=sem.length?sem.reduce((a,b)=>a+b,0)/sem.length:null;
   const et=moy==null?null:moy>=o1&&moy<=o2?[L('En bonne voie','On track'),'check-circle','ok']:h&&h>moy?[L('Ça s’améliore','Getting better'),'trend-up','']:[L('Ça vient','Getting there'),'trend-up',''];
-  const r=V.regles,ES=esDodo(s);
-  const li=x=>`<li class="${l.r&&l.r[x.id]?'fait':''}"><button class="rc ${l.r&&l.r[x.id]?'on':''}" data-a="regle" data-id="${x.id}" aria-label="${esc(x.t)}"><i class="ph-bold ph-check"></i></button><span>${esc(x.t)}</span><button class="es-e ${(x.e||0)>0?'up':(x.e||0)<0?'dn':''}" data-a="regleE" data-id="${x.id}" aria-label="${L('Changer l’effet estimé','Change the estimated effect')}">${esFmt(x.e||0)}</button><button class="x" data-a="regleX" data-id="${x.id}" aria-label="${L('Supprimer','Delete')}"><i class="ph ph-x"></i></button></li>`;
-  return `<div class="mod-t"><h3>${ILL.lune}${L('Sommeil','Sleep')}</h3><span class="esp"></span>${et?`<span class="etat ${et[2]}"><i class="ph ph-${et[1]}"></i>${et[0]}</span>`:''}</div>
+  const r=V.regles,fait=r.filter(x=>l.r&&l.r[x.id]),af=r.filter(x=>!(l.r&&l.r[x.id]));
+  const li=x=>esLi(x,l,s);
+  return `<div class="mod-t"><h3>${ILL.lune}${L('Sommeil','Sleep')}</h3><span class="esp"></span>${et?`<span class="etat ${et[2]}"><i class="ph ph-${et[1]}"></i>${et[0]}</span>`:''}<button class="rnd dd-st" data-a="dodoSt" aria-label="${L('Personnaliser le curseur','Customise the dial')}"><i class="ph ph-sliders-horizontal"></i></button></div>
   <div class="note" style="margin:-6px 0 4px">${L('Objectif','Goal')}${DP}${o1} ${L('à','to')} ${o2} ${L('heures','hours')}</div>
-  ${esBarre(ES,o1,o2)}
-  <p class="es-tt">${L('Ce qui peut jouer sur ta nuit','What can affect your night')}</p><ul class="chk es-l">${r.map(li).join('')}</ul>
-  <form class="chk-add" data-f="regle"><input class="champ" maxlength="60" placeholder="${L('Ajouter une activité…','Add an activity…')}"><button class="pilule rond" aria-label="${L('Ajouter','Add')}"><i class="ph ph-plus"></i></button></form>
-  ${esSugg(r)}
-  <p class="es-tt">${L('Ta dernière nuit','Your last night')}</p>
-  <div class="dodo-j" id="dodo-j"><svg viewBox="0 0 300 190"><defs><linearGradient id="dg-w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--accent-2)" stop-opacity=".25"/><stop offset="1" stop-color="#cdb8ff" stop-opacity=".75"/></linearGradient></defs>
+  <div class="dodo-j" id="dodo-j" data-st="${st.c||'aiguille'}" style="${dodoCoul(st.col)}"><svg viewBox="0 0 300 190"><defs><linearGradient id="dg-w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--dg1,var(--accent-2))" stop-opacity=".25"/><stop offset="1" style="stop-color:var(--dg2,#cdb8ff)" stop-opacity=".75"/></linearGradient></defs>
     <path class="coin" fill="url(#dg-w)" d=""/>${ticks}${zl}<g class="aig"><line class="ai" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle class="poignee" r="12" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="2"/><circle class="pc" r="3.4" fill="#fff"/></g></svg>
-    <div class="dodo-c">${dd?dots(`${Math.floor(min/60)}:${pad(min%60)}`,{t:8}):dots('-:--',{t:8,anim:false})}<span>h</span></div></div>
-  <div class="dodo-l"><span>${dd?`${dd.c} ${L('à','to')} ${dd.l} · ${qualD(h)}`:L('Glisse l’aiguille pour noter ta nuit','Drag the needle to log your night')}</span><button class="lien-s" data-a="dodoH">${L('Heures exactes','Exact times')}</button></div>
+    <div class="dodo-c">${h?dots(`${Math.floor(min/60)}:${pad(min%60)}`,{t:8}):dots('-:--',{t:8,anim:false})}<span>h</span></div></div>
+  <div class="dodo-l"><span>${dd?`${dd.c} ${L('à','to')} ${dd.l} · ${qualD(h)}`:A.eff?L('Estimation','Estimate')+` · ${qualD(h)}`:L('Glisse l’aiguille pour noter ta nuit','Drag the needle to log your night')}${A.eff?`<em class="dd-ef ${A.eff>0?'up':'dn'}">${esFmt(A.eff)} ${L('grâce à ce que tu as coché','from what you ticked')}</em>`:''}</span><button class="lien-s" data-a="dodoH">${L('Heures exactes','Exact times')}</button></div>
   ${dodoHeures?`<div class="dodo-h"><div><label class="lib" for="dd-c">${L('Couché à','Went to bed')}</label><input class="champ" type="time" id="dd-c" value="${dd?.c||'23:00'}"></div><div><label class="lib" for="dd-l">${L('Réveillé à','Woke up')}</label><input class="champ" type="time" id="dd-l" value="${dd?.l||'07:00'}"></div></div>`:''}
-`}
+  <ul class="chk">${af.map(li).join('')}</ul>${fait.length?`<details class="chk-done"><summary><i class="ph ph-caret-right"></i>${L('Fait','Done')} (${fait.length})</summary><ul class="chk">${fait.map(li).join('')}</ul></details>`:''}
+  <form class="chk-add" data-f="regle"><input class="champ" maxlength="60" placeholder="${L('Ajouter une habitude du soir…','Add an evening habit…')}"><button class="pilule rond" aria-label="${L('Ajouter','Add')}"><i class="ph ph-plus"></i></button></form>${esSugg(r)}`}
 function dessineDodo(z,h){const a=h?dAng(h):DG.a0,coin=z.querySelector('.coin');coin.setAttribute('d',h?arcAnn(DG.a0,a,DG.R-46,DG.R+6):'');
   const [x1,y1]=dPt(a,30),[x2,y2]=dPt(a,DG.R-6),[x3,y3]=dPt(a,DG.R-30),ai=z.querySelector('.ai');ai.setAttribute('x1',x1);ai.setAttribute('y1',y1);ai.setAttribute('x2',x2);ai.setAttribute('y2',y2);
   const p=z.querySelector('.poignee');p.setAttribute('cx',x3);p.setAttribute('cy',y3);const c=z.querySelector('.pc');c.setAttribute('cx',x1);c.setAttribute('cy',y1)}
-function apresDodo(z){esAnime(z);const l=logL(iso(jRef))||{},h=l.dodo?dureeDodo(l.dodo)/60:0,depart=dodoAng==null?(REDUIT?h:DG.h0):dodoAng;
+function apresDodo(z){const A=dodoAff(iso(jRef)),h=A.hv,depart=dodoAng==null?(REDUIT?h:DG.h0):dodoAng;
   if(REDUIT||!window.gsap)dessineDodo(z,h);else{const o={h:depart||0};gsap.to(o,{h,duration:dodoAng==null?1.4:.6,ease:dodoAng==null?'elastic.out(1,.6)':'power3.out',onUpdate:()=>dessineDodo(z,o.h||(h?DG.h0:0))})}
   dodoAng=h;
   const j=z.querySelector('#dodo-j');let drag=false;
   const angH=e=>{const r=j.querySelector('svg').getBoundingClientRect(),sx=300/r.width,x=(e.clientX-r.left)*sx-DG.cx,y=DG.cy-(e.clientY-r.top)*sx;let a=Math.atan2(y,x)*180/Math.PI;if(a<-90)a+=360;a=Math.max(DG.a1,Math.min(DG.a0,a));return Math.round((DG.h0+(DG.a0-a)/(DG.a0-DG.a1)*(DG.h1-DG.h0))*4)/4};
-  const pose=e=>{const V=vieD(),h=angH(e),l=logJ(),lv=l.dodo?.l||V.dernLever||'07:30';l.dodo={c:mh((hm(lv)-h*60+2880)%1440),l:lv};const min=Math.round(h*60);dessineDodo(z,h);z.querySelector('.dodo-c').innerHTML=dots(`${Math.floor(min/60)}:${pad(min%60)}`,{t:8,anim:false})+'<span>h</span>';dodoAng=h};
+  const pose=e=>{const V=vieD(),h=angH(e),l=logJ(),lv=l.dodo?.l||V.dernLever||'07:30',nuit=Math.max(1,h-dodoAff(iso(jRef)).eff/60);l.dodo={c:mh((hm(lv)-Math.round(nuit*60)+2880)%1440),l:lv};const min=Math.round(h*60);dessineDodo(z,h);z.querySelector('.dodo-c').innerHTML=dots(`${Math.floor(min/60)}:${pad(min%60)}`,{t:8,anim:false})+'<span>h</span>';dodoAng=h};
   j.addEventListener('pointerdown',e=>{drag=true;j.setPointerCapture(e.pointerId);pose(e);e.preventDefault()});
   j.addEventListener('pointermove',e=>{if(drag)pose(e)});
   const fin=()=>{if(!drag)return;drag=false;sauve();majMod('dodo')};j.addEventListener('pointerup',fin);j.addEventListener('pointercancel',fin)}
@@ -4524,7 +4607,7 @@ $('#appli').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if
   case 'livCommence':return livCommence(id);
   }});
 $('#appli').addEventListener('submit',e=>{const f=e.target.closest('form[data-f]');if(!f)return;e.preventDefault();const t=f.querySelector('input').value.trim();if(!t)return;const V=vieD();
-  if(f.dataset.f==='regle'){V.regles.push({id:uid('r'),t,e:esDevine(t)});sauve();majMod('dodo');$('#m-dodo .chk-add input')?.focus()}
+  if(f.dataset.f==='regle'){V.regles.push(esNouv(t));sauve();majMod('dodo');$('#m-dodo .chk-add input')?.focus()}
   if(f.dataset.f==='achat'){V.courses.achat.push({id:uid('a'),nom:t,i:'shopping-bag',ok:false});sauve();majMod('crs');$('#m-crs .chk-add input')?.focus()}
   if(f.dataset.f==='etape'){const g=V.buts.find(x=>x.id===f.dataset.id);if(!g)return;g.etapes.push({id:uid('t'),t,ok:false});sauve();majBut(g);$(`[data-but-c="${g.id}"] .chk-add input`)?.focus()}});
 $('#appli').addEventListener('change',e=>{if(e.target.id==='dd-c'||e.target.id==='dd-l'){const V=vieD(),l=logJ(),c=$('#dd-c').value,lv=$('#dd-l').value;if(!c||!lv)return;l.dodo={c,l:lv};V.dernLever=lv;sauve();majMod('dodo')}});
@@ -4896,7 +4979,7 @@ const debMois=d=>new Date(d.getFullYear(),d.getMonth(),1),finMois=d=>new Date(d.
 const RAIL_N=$('#rail').innerHTML;
 function railFin(){$('#rail').innerHTML=`<button data-fx="retour" class="r-ret"><i class="ph ph-arrow-left"></i><span>${L('Accueil','Home')}</span></button><span class="r-sep"></span><button data-fx="hub" class="r-hub" data-bulle="${L('Maintiens pour voir les onglets','Hold to see the tabs')}"><i class="ph-fill ph-wallet"></i><span>${L('Finances','Finance')}</span></button>${FIN_ONG.map(([k,i,n])=>`<button data-fv="${k}" class="${k===finV?'act':''}"><i class="ph ph-${i}"></i><span>${n}</span></button>`).join('')}<span class="r-sep"></span><button data-fx="style"><i class="ph ph-palette"></i><span>${L('Style','Style')}</span></button>`;document.body.classList.add('rail-on')}
 function railNormal(){$('#rail').innerHTML=RAIL_N;majRail()}
-function finAvant(){const nouveau=!finMode;finMode=true;finD();finTheme();document.documentElement.classList.add('fin-mode');if(nouveau){railFin();requestAnimationFrame(()=>finBulles(railLong))}else $$('#rail [data-fv]').forEach(b=>b.classList.toggle('act',b.dataset.fv===finV))}
+function finAvant(){const nouveau=!finMode;finMode=true;finD();finTheme();document.documentElement.classList.add('fin-mode');if(nouveau){railFin();if(railLong)requestAnimationFrame(()=>finBulles(true))}else $$('#rail [data-fv]').forEach(b=>b.classList.toggle('act',b.dataset.fv===finV))}
 function sortFin(){finMode=false;fermeBulles(true);document.documentElement.classList.remove('fin-mode');railNormal()}
 function finAller(v){finV=v;$$('#rail [data-fv]').forEach(b=>b.classList.toggle('act',b.dataset.fv===v));if(vueA!=='finance')return ouvreVue('finance');
   if(REDUIT||!window.gsap){rendFin();$('#appli').scrollTop=0;return}
@@ -4917,7 +5000,7 @@ function finBulles(fixe){fermeBulles(true);const hub=$('#rail [data-fx="hub"]');
   if(!fixe){const plan=()=>{clearTimeout(finTimer);finTimer=setTimeout(()=>{if(finBul===z&&!z.matches(':hover'))fermeBulles();else if(finBul===z)plan()},1900)};plan()}}
 $('#rail').addEventListener('click',e=>{if(railLong){railLong=false;e.stopPropagation();e.preventDefault()}},true);
 $('#rail').addEventListener('click',e=>{const f=e.target.closest('[data-fv]'),x=e.target.closest('[data-fx]');if(f)return finAller(f.dataset.fv);if(!x)return;const a=x.dataset.fx;
-  if(a==='retour')return ouvreVue('tableau');if(a==='hub')return finBulles(true);if(a==='style')return finStyle(x)});
+  if(a==='retour')return ouvreVue('tableau');if(a==='hub')return finAller(finV||'depenses');if(a==='style')return finStyle(x)});
 let tLong=null;$('#rail').addEventListener('pointerdown',e=>{const b=e.target.closest('[data-rv="finance"],[data-fx="hub"]');if(!b)return;clearTimeout(tLong);
   tLong=setTimeout(()=>{railLong=true;if(navigator.vibrate)navigator.vibrate(8);if(!finMode){finV=finV||'depenses';ouvreVue('finance')}else finBulles(true)},460)});
 ['pointerup','pointerleave','pointercancel'].forEach(t=>$('#rail').addEventListener(t,()=>clearTimeout(tLong)));
@@ -4966,7 +5049,7 @@ function compte(el,v,fmt=eur0,d=1.2){if(!el)return;if(REDUIT||!window.gsap){el.t
 /* ---------- pages ---------- */
 const RENDF={depenses:rendDep,transactions:rendTx,budget:rendBud,epargne:rendEpa,patrimoine:rendPat,monde:rendMonde};
 function rendFin(){finD();(RENDF[finV]||rendDep)()}
-function finTete(titre,actions='',sansDemo){return `<header class="ap-tete fin-tete"><div><p class="surt">${L('Espace finances','Finance space')}</p><h1>${titre}</h1></div><span class="esp"></span>${actions}</header>${finEx()&&!sansDemo?`<div class="demo-b fin-demo"><i class="ph ph-info"></i><span>${L('Ce sont des exemples pour voir à quoi ça ressemble. Ajoute tes vraies dépenses, puis efface-les.','These are examples so you can see what it looks like. Add your real spending, then clear them.')}</span><button class="pilule" data-fa="finX"><i class="ph ph-eraser"></i>${L('Effacer les exemples','Clear the examples')}</button></div>`:''}`}
+function finTete(titre,actions='',sansDemo){return `<header class="ap-tete fin-tete"><div><p class="surt">${L('Espace finances','Finance space')}</p><h1>${titre}</h1></div><span class="esp"></span>${actions}</header>${finEx()&&!sansDemo?`<div class="demo-b fin-demo"><i class="ph ph-info"></i><span>${L('Ce sont des exemples pour voir à quoi ça ressemble. Ajoute tes vraies dépenses, puis efface-les.','These are examples so you can see what it looks like. Add your real spending, then clear them.')}</span><button class="pilule fin-plus" data-fa="finAide" aria-expanded="false"><i class="ph ph-plus"></i>${L('Comment ça marche','How it works')}</button><button class="pilule" data-fa="finX"><i class="ph ph-eraser"></i>${L('Effacer les exemples','Clear the examples')}</button></div>${finAide()}`:''}`}
 const btnAjout=`<button class="pilule fin-p" data-fa="txAdd" data-t="dep"><i class="ph ph-minus-circle"></i>${L('Dépense','Expense')}</button><button class="pilule" data-fa="txAdd" data-t="rev"><i class="ph ph-plus-circle"></i>${L('Revenu','Income')}</button>`;
 function bornesPer(){const r=finRef;if(finPer==='jour'){const a=new Date(r.getFullYear(),r.getMonth(),r.getDate());return [a,a,agAjJ(a,-1),agAjJ(a,-1)]}
   if(finPer==='mois'){const a=debMois(r),b=finMois(r),pa=new Date(r.getFullYear(),r.getMonth()-1,1);return [a,b,pa,finMois(pa)]}
@@ -5168,7 +5251,7 @@ const BOURSES=[['paris','Paris','Euronext Paris','Europe/Paris',[2.35,48.86],'EU
   ['hongkong','Hong Kong','HKEX','Asia/Hong_Kong',[114.17,22.32],'HKD','09:30','16:00',['12:00','13:00']],['mumbai','Mumbai','NSE India','Asia/Kolkata',[72.88,19.08],'INR','09:15','15:30'],
   ['sydney','Sydney','ASX','Australia/Sydney',[151.21,-33.87],'AUD','10:00','16:00'],['johannesburg','Johannesburg','JSE','Africa/Johannesburg',[28.05,-26.2],'ZAR','09:00','17:00'],
   ['dubai',L('Dubaï','Dubai'),L('Bourse de Dubaï','Dubai Financial Market'),'Asia/Dubai',[55.27,25.2],'AED','10:00','15:00']];
-let glRot=[-10,-25],glSel=null,glAnim=null,glDrag=null;
+let glRot=[-10,-25],glSel=null,glPays=null,glAnim=null,glDrag=null;
 function heureLoc(tz,d=new Date()){const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:tz,weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d).map(x=>[x.type,x.value]));return {j:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(p.weekday),m:+p.hour*60+ +p.minute}}
 const hm2=s=>{const [h,m]=s.split(':');return +h*60+ +m};
 function etatB(b,d=new Date()){const {j,m}=heureLoc(b[3],d),o=hm2(b[6]),f=hm2(b[7]),p=b[8]&&[hm2(b[8][0]),hm2(b[8][1])];
@@ -5181,14 +5264,15 @@ function rendMonde(){const etats=BOURSES.map(b=>[b,etatB(b)]),ouv=etats.filter((
   const proch=etats.filter(([,e])=>e.k==='ferme').map(([b])=>{let best=null;for(let k=1;k<=7*24*4;k++){const d=new Date(Date.now()+k*15*60000);if(etatB(b,d).k==='ouvert'){best=k*15;for(let mn=1;mn<=15;mn++){if(etatB(b,new Date(Date.now()+(k*15-15+mn)*60000)).k==='ouvert'){best=k*15-15+mn;break}}break}}return [b,best]}).filter(x=>x[1]!=null).sort((a,b)=>a[1]-b[1])[0];
   const sel=glSel&&BOURSES.find(b=>b[0]===glSel);
   $('#ap-in').innerHTML=`<div class="fin">${finTete(L('Économie mondiale','World economy'),'',true)}
-    <section class="fc gm-h fc-a"><div class="gm-g"><canvas id="gl-c" aria-label="${L('Globe des places boursières','Globe of stock exchanges')}"></canvas><p class="gm-astuce">${L('Fais tourner la planète, touche un point','Spin the planet, tap a dot')}</p></div>
+    ${mondeHaut()}<section class="fc gm-h fc-a"><div class="gm-g"><canvas id="gl-c" aria-label="${L('Globe des places boursières','Globe of stock exchanges')}"></canvas><p class="gm-astuce">${L('Fais tourner la planète, touche un point','Spin the planet, tap a dot')}</p></div>
       <div class="gm-d"><p class="lib">${L('En ce moment','Right now')}</p><div class="fh-m"><b data-cu="${ouv}">${ouv}</b><span class="fb-sur">${L(`place${ouv>1?'s':''} ouverte${ouv>1?'s':''} sur ${BOURSES.length}`,`of ${BOURSES.length} exchanges open`)}</span></div>
         ${proch?`<p class="gm-pr"><i class="ph ph-clock"></i>${L(`Prochaine ouverture : <b>${esc(proch[0][1])}</b> dans ${dureeT(proch[1])}`,`Next to open: <b>${esc(proch[0][1])}</b> in ${dureeT(proch[1])}`)}</p>`:''}
         <div id="gm-sel">${sel?carteB(sel):`<p class="note">${L('Touche une ville pour voir son heure, ses horaires et sa monnaie.','Tap a city to see its time, trading hours and currency.')}</p>`}</div>
         <div class="gm-l">${etats.map(([b,e])=>`<button class="gm-i ${e.k} ${glSel===b[0]?'on':''}" data-fa="glVa" data-k="${b[0]}"><i></i><span><b>${esc(b[1])}</b><small>${esc(e.t)}</small></span><em>${hLoc(e.m)}</em></button>`).join('')}</div></div></section>
+    <section class="fc mc-s" id="mc-s">${mondeFiche()}</section>
     <section class="fc fg"><div class="fg-t"><div><h3>${L('Les séances de la journée','Today’s trading sessions')}</h3><small>${L('À ton heure, de minuit à minuit','In your time, from midnight to midnight')}</small></div></div>${frise()}</section>
-    <p class="note">${L('Les horaires sont les horaires habituels, hors jours fériés. Rien ici n’est en direct : pas de cours de Bourse ni de taux de change, car le site n’est relié à aucune source de données.','These are the usual trading hours, excluding public holidays. Nothing here is live: no share prices or exchange rates, because the site isn’t connected to any data source.')}</p></div>`;
-  globe();finAnim()}
+    <p class="note" id="mc-src">${mondeSrc()}</p></div>`;
+  globe();finAnim();mondeBranche()}
 function carteB(b){const e=etatB(b);return `<div class="gm-c ${e.k}"><div><small>${esc(b[2])}</small><b>${esc(b[1])}</b></div><div class="gm-cg"><span><small>${L('Heure locale','Local time')}</small><b>${hLoc(e.m)}</b></span><span><small>${L('Horaires','Hours')}</small><b>${b[6].replace(':','h')}–${b[7].replace(':','h')}</b></span><span><small>${L('Monnaie','Currency')}</small><b>${b[5]}</b></span></div><p class="chip ${e.k==='ouvert'?'ok':e.k==='pause'?'att':''}">${esc(e.t)}</p></div>`}
 function frise(){const now=new Date(),mn=now.getHours()*60+now.getMinutes();return `<div class="fz"><div class="fz-h">${[0,6,12,18,24].map(h=>`<span style="left:${h/24*100}%">${hLoc(h*60)}</span>`).join('')}</div>${BOURSES.map(b=>{const dc=decalTZ(b[3]),seg=(a,z)=>{const x=hm2(a)-dc,y=hm2(z)-dc,out=[];for(const k of [-1440,0,1440]){const s=Math.max(0,x+k),f=Math.min(1440,y+k);if(f>s)out.push([s,f])}return out};
     const segs=b[8]?[...seg(b[6],b[8][0]),...seg(b[8][1],b[7])]:seg(b[6],b[7]),e=etatB(b);return `<div class="fz-r ${e.k}"><span>${esc(b[1])}</span><div class="fz-p">${segs.map(([s,f])=>`<i style="left:${s/14.4}%;width:${(f-s)/14.4}%"></i>`).join('')}</div></div>`}).join('')}<div class="fz-n" style="--k:${(mn/1440).toFixed(4)}"><b>${hLoc(mn)}</b></div></div>`}
@@ -5198,7 +5282,7 @@ function globe(){cancelAnimationFrame(glAnim);const c=$('#gl-c');if(!c||!window.
   let t0=performance.now(),cible=null;
   const dess=t=>{if(!c.isConnected||vueA!=='finance'||finV!=='monde')return;if(c.width!==Math.round(c.getBoundingClientRect().width*dpr))taille();
     const W=c.width,H=c.height,R=Math.min(W,H)*.43;proj.scale(R).translate([W/2,H/2]);
-    if(cible){glRot[0]+=(cible[0]-glRot[0])*.08;glRot[1]+=(cible[1]-glRot[1])*.08;if(Math.abs(cible[0]-glRot[0])<.05&&Math.abs(cible[1]-glRot[1])<.05)cible=null}else if(!glDrag&&!REDUIT&&!glSel)glRot[0]+=.05;
+    if(cible){glRot[0]+=(cible[0]-glRot[0])*.08;glRot[1]+=(cible[1]-glRot[1])*.08;if(Math.abs(cible[0]-glRot[0])<.05&&Math.abs(cible[1]-glRot[1])<.05)cible=null}else if(!glDrag&&!REDUIT&&!glSel&&!glPays)glRot[0]+=.05;
     proj.rotate(glRot);ctx.clearRect(0,0,W,H);
     const g=ctx.createRadialGradient(W/2-R*.3,H/2-R*.35,R*.1,W/2,H/2,R*1.05);g.addColorStop(0,'rgba(255,255,255,.08)');g.addColorStop(1,'rgba(255,255,255,.01)');
     ctx.save();ctx.shadowColor=acc;ctx.shadowBlur=40*dpr;ctx.beginPath();path({type:'Sphere'});ctx.fillStyle='rgba(10,12,16,.9)';ctx.fill();ctx.restore();ctx.beginPath();path({type:'Sphere'});ctx.fillStyle=g;ctx.fill();ctx.strokeStyle='rgba(255,255,255,.14)';ctx.lineWidth=dpr;ctx.stroke();
@@ -5208,16 +5292,111 @@ function globe(){cancelAnimationFrame(glAnim);const c=$('#gl-c');if(!c||!window.
       if(on||s){ctx.beginPath();ctx.arc(x,y,(8+pul*10)*dpr,0,7);ctx.fillStyle=col;ctx.globalAlpha=.18*(1-pul)+.05;ctx.fill();ctx.globalAlpha=1}
       ctx.beginPath();ctx.arc(x,y,(s?6:4.2)*dpr,0,7);ctx.fillStyle=col;ctx.shadowColor=col;ctx.shadowBlur=(on?14:4)*dpr;ctx.fill();ctx.shadowBlur=0;ctx.lineWidth=2*dpr;ctx.strokeStyle='#0b0c10';ctx.stroke();
       if(s||R>160*dpr){ctx.font=`${s?600:500} ${(s?13:11)*dpr}px Inter,system-ui,sans-serif`;ctx.fillStyle=s?'#fff':'rgba(255,255,255,.75)';ctx.fillText(b[1],x+9*dpr,y+4*dpr)}});
-    glAnim=requestAnimationFrame(dess)};
+    mondeDess(ctx,proj,ctr,dpr,acc,R);glAnim=requestAnimationFrame(dess)};
   c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);glDrag={x:e.clientX,y:e.clientY,r:[...glRot],b:false};cible=null};
   c.onpointermove=e=>{if(!glDrag)return;const dx=e.clientX-glDrag.x,dy=e.clientY-glDrag.y;if(Math.hypot(dx,dy)>4)glDrag.b=true;glRot[0]=glDrag.r[0]+dx*.35;glRot[1]=Math.max(-70,Math.min(70,glDrag.r[1]-dy*.35))};
   c.onpointerup=e=>{const b=glDrag?.b;glDrag=null;if(b)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)*dpr,y=(e.clientY-r.top)*dpr,ctr=[-glRot[0],-glRot[1]];
-    let best=null,bd=22*dpr;BOURSES.forEach(bo=>{if(d3.geoDistance(bo[4],ctr)>1.5)return;const [px,py]=proj(bo[4]),d=Math.hypot(px-x,py-y);if(d<bd){bd=d;best=bo}});if(best)choisirB(best[0]);else{glSel=null;majSelB()}};
-  globe.vers=k=>{const b=BOURSES.find(x=>x[0]===k);if(!b)return;let l=-b[4][0];while(l-glRot[0]>180)l-=360;while(glRot[0]-l>180)l+=360;cible=[l,-b[4][1]*.8]};
+    let best=null,bd=22*dpr;BOURSES.forEach(bo=>{if(d3.geoDistance(bo[4],ctr)>1.5)return;const [px,py]=proj(bo[4]),d=Math.hypot(px-x,py-y);if(d<bd){bd=d;best=bo}});if(best)choisirB(best[0]);else{const pp=paysPres(proj,x,y,ctr,dpr);if(pp)choisirP(pp);else{glSel=null;majSelB()}}};
+  globe.versLL=(la,lo)=>{let l=-lo;while(l-glRot[0]>180)l-=360;while(glRot[0]-l>180)l+=360;cible=[l,-la*.8]};globe.vers=k=>{const b=BOURSES.find(x=>x[0]===k);if(!b)return;let l=-b[4][0];while(l-glRot[0]>180)l-=360;while(glRot[0]-l>180)l+=360;cible=[l,-b[4][1]*.8]};
   glAnim=requestAnimationFrame(dess)}
 function choisirB(k){glSel=k;globe.vers?.(k);majSelB()}
 function majSelB(){const z=$('#gm-sel'),b=glSel&&BOURSES.find(x=>x[0]===glSel);if(z)z.innerHTML=b?carteB(b):`<p class="note">${L('Touche une ville pour voir son heure, ses horaires et sa monnaie.','Tap a city to see its time, trading hours and currency.')}</p>`;$$('.gm-i').forEach(x=>x.classList.toggle('on',x.dataset.k===glSel));if(b&&!REDUIT&&window.gsap)gsap.fromTo('#gm-sel .gm-c',{opacity:0,y:10},{opacity:1,y:0,duration:.45,ease:'power3.out'})}
 $('#appli').addEventListener('click',e=>{const b=e.target.closest('[data-fa="glVa"]');if(b&&finMode)choisirB(b.dataset.k)});
+
+/* ---------- Monde : pays, États, monnaies ---------- */
+const PAYS=[["AF","Afghanistan","Afghanistan","Kabul",[33,65],"AFN",[2024,17.8],[2025,43844111],[2024,-6.6]],["AO","Angola","Angola","Luanda",[-12.5,18.5],"AOA",[2025,121.3],[2025,39040039],[2025,20.2]],["AL","Albania","Albanie","Tirana",[41,20],"ALL",[2025,30.5],[2025,2349580],[2025,2.1]],["AD","Andorra","Andorre","Andorra la Vella",[42.5,1.5],"EUR",[2025,4.6],[2025,82904],null],["AE","United Arab Emirates","Émirats arabes unis","Abu Dhabi",[24,54],"AED",[2025,614.4],[2025,11513149],[2025,1.3]],["AR","Argentina","Argentine","Buenos Aires",[-34,-64],"ARS",[2025,685.2],[2025,45851378],[2024,219.9]],["AM","Armenia","Arménie","Yerevan",[40,45],"AMD",[2025,29.3],[2025,3086700],[2025,3.3]],["AG","Antigua and Barbuda","Antigua-et-Barbuda","Saint John's",[17.1,-61.8],"XCD",[2025,2.2],[2025,94209],[2025,1.4]],["AU","Australia","Australie","Canberra",[-27,133],"AUD",[2025,1804.9],[2025,27614411],[2025,2.9]],["AT","Austria","Autriche","Vienna",[47.3,13.3],"EUR",[2025,585.6],[2025,9208163],[2025,3.5]],["AZ","Azerbaijan","Azerbaïdjan","Baku",[40.5,47.5],"AZN",[2025,75.9],[2025,10246996],[2025,5.6]],["BI","Burundi","Burundi","Gitega",[-3.5,30],"BIF",[2025,3.7],[2025,14390003],[2025,34.1]],["BE","Belgium","Belgique","Brussels",[50.8,4],"EUR",[2025,725.5],[2025,11941781],[2025,2.5]],["BJ","Benin","Bénin","Porto-Novo",[9.5,2.2],"XOF",[2025,29.1],[2025,14814460],[2025,1.1]],["BF","Burkina Faso","Burkina Faso","Ouagadougou",[13,-2],"XOF",[2025,27.6],[2025,24074580],[2025,-0.6]],["BD","Bangladesh","Bangladesh","Dhaka",[24,90],"BDT",[2025,456.3],[2025,175686899],[2025,8.8]],["BG","Bulgaria","Bulgarie","Sofia",[43,25],"BGN",[2025,131.4],[2025,6433302],[2025,4.6]],["BH","Bahrain","Bahreïn","Manama",[26,50.5],"BHD",[2025,49.0],[2025,1600366],[2025,-0.1]],["BS","Bahamas","Bahamas","Nassau",[24.2,-76],"BSD",[2025,17.2],[2025,403033],[2025,1.1]],["BA","Bosnia and Herzegovina","Bosnie-Herzégovine","Sarajevo",[44,18],"BAM",[2025,33.5],[2025,3140095],[2025,4.0]],["BY","Belarus","Biélorussie","Minsk",[53,28],"BYN",[2025,93.4],[2025,9085991],[2025,6.6]],["BZ","Belize","Belize","Belmopan",[17.2,-88.8],"BZD",[2025,3.3],[2025,422924],[2025,1.1]],["BO","Bolivia","Bolivie","Sucre",[-17,-65],"BOB",[2025,64.8],[2025,12581843],[2025,19.5]],["BR","Brazil","Brésil","Brasília",[-10,-55],"BRL",[2025,2279.9],[2025,212812405],[2025,5.0]],["BB","Barbados","Barbade","Bridgetown",[13.2,-59.5],"BBD",[2025,8.0],[2025,282623],[2025,0.8]],["BN","Brunei","Brunei","Bandar Seri Begawan",[4.5,114.7],"BND",[2025,15.0],[2025,466330],[2025,-0.3]],["BT","Bhutan","Bhoutan","Thimphu",[27.5,90.5],"BTN",[2025,3.7],[2025,796682],[2025,3.6]],["BW","Botswana","Botswana","Gaborone",[-22,24],"BWP",[2025,19.9],[2025,2562122],[2025,2.7]],["CF","Central African Republic","République centrafricaine","Bangui",[7,21],"XAF",[2025,4.8],[2025,5513282],[2025,1.0]],["CA","Canada","Canada","Ottawa",[60,-95],"CAD",[2025,2321.2],[2025,41651653],[2025,2.1]],["CH","Switzerland","Suisse","Bern",[47,8],"CHF",[2025,1043.5],[2025,9092436],[2025,0.2]],["CL","Chile","Chili","Santiago",[-30,-71],"CLP",[2025,357.4],[2025,19859921],[2025,4.2]],["CN","China","Chine","Beijing",[35,105],"CNY",[2025,19498.0],[2025,1406585000],[2025,0.1]],["CI","Ivory Coast","Côte d'Ivoire","Yamoussoukro",[8,-5],"XOF",[2025,99.8],[2025,32711547],[2025,0.1]],["CM","Cameroon","Cameroun","Yaoundé",[6,12],"XAF",[2025,59.2],[2025,29879337],[2025,3.4]],["CD","DR Congo","Congo (Rép. dém.)","Kinshasa",[0,25],"CDF",[2025,92.8],[2025,112832473],[2016,2.9]],["CG","Republic of the Congo","Congo","Brazzaville",[-1,15],"XAF",[2025,16.3],[2025,6484437],[2025,2.4]],["CO","Colombia","Colombie","Bogotá",[4,-72],"COP",[2025,457.1],[2025,53425635],[2025,5.1]],["KM","Comoros","Comores","Moroni",[-12.2,44.2],"KMF",[2025,1.8],[2025,882847],[2025,3.2]],["CV","Cape Verde","Îles du Cap-Vert","Praia",[16,-24],"CVE",[2025,3.1],[2025,527326],[2025,2.3]],["CR","Costa Rica","Costa Rica","San José",[10,-84],"CRC",[2025,102.9],[2025,5152950],[2025,-0.1]],["CU","Cuba","Cuba","Havana",[21.5,-80],"CUC",[2020,107.4],[2025,10937203],null],["CY","Cyprus","Chypre","Nicosia",[35,33],"EUR",[2025,43.3],[2025,1370754],[2025,0.1]],["CZ","Czechia","Tchéquie","Prague",[49.8,15.5],"CZK",[2025,391.0],[2025,10886878],[2025,2.5]],["DE","Germany","Allemagne","Berlin",[51,9],"EUR",[2025,5118.5],[2025,83491249],[2025,2.2]],["DJ","Djibouti","Djibouti","Djibouti",[11.5,43],"DJF",[2025,4.5],[2025,1184076],[2025,-0.3]],["DM","Dominica","Dominique","Roseau",[15.4,-61.3],"XCD",[2025,0.7],[2025,65871],[2025,2.5]],["DK","Denmark","Danemark","Copenhagen",[56,10],"DKK",[2025,470.9],[2025,6009169],[2025,1.9]],["DO","Dominican Republic","République dominicaine","Santo Domingo",[19,-70.7],"DOP",[2025,127.4],[2025,11520487],[2025,3.9]],["DZ","Algeria","Algérie","Algiers",[28,3],"DZD",[2025,287.0],[2025,47435312],[2025,1.4]],["EC","Ecuador","Équateur","Quito",[-2,-77.5],"USD",[2025,130.3],[2025,18289896],[2025,0.7]],["EG","Egypt","Égypte","Cairo",[27,30],"EGP",[2025,365.3],[2025,118365995],[2025,14.1]],["ER","Eritrea","Érythrée","Asmara",[15,39],"ERN",[2011,2.1],[2025,3607003],null],["ES","Spain","Espagne","Madrid",[40,-4],"EUR",[2025,1909.7],[2025,49355143],[2025,2.7]],["EE","Estonia","Estonie","Tallinn",[59,26],"EUR",[2025,47.3],[2025,1366475],[2025,4.8]],["ET","Ethiopia","Éthiopie","Addis Ababa",[8,38],"ETB",[2025,126.4],[2025,135472051],[2025,13.2]],["FI","Finland","Finlande","Helsinki",[64,26],"EUR",[2025,318.4],[2025,5646436],[2025,0.3]],["FJ","Fiji","Fidji","Suva",[-18,175],"FJD",[2025,6.2],[2025,933154],[2025,-1.4]],["FR","France","France","Paris",[46,2],"EUR",[2025,3379.8],[2025,68720337],[2025,0.9]],["FM","Micronesia","Micronésie","Palikir",[6.9,158.2],"",[2025,0.5],[2025,113683],[2022,5.4]],["GA","Gabon","Gabon","Libreville",[-1,11.8],"XAF",[2025,23.8],[2025,2593130],[2025,1.8]],["GB","United Kingdom","Royaume-Uni","London",[54,-2],"GBP",[2025,4008.8],[2025,69487000],[2025,3.9]],["GE","Georgia","Géorgie","Tbilisi",[42,43.5],"GEL",[2025,39.5],[2025,3935766],[2025,3.9]],["GH","Ghana","Ghana","Accra",[8,-2],"GHS",[2025,114.2],[2025,35064272],[2025,14.2]],["GN","Guinea","Guinée","Conakry",[11,-10],"GNF",[2025,42.5],[2025,15099727],[2025,3.6]],["GM","Gambia","Gambie","Banjul",[13.5,-16.6],"GMD",[2025,2.8],[2025,2822093],[2024,11.6]],["GW","Guinea-Bissau","Guinée-Bissau","Bissau",[12,-15],"XOF",[2025,2.5],[2025,2249515],[2025,0.9]],["GQ","Equatorial Guinea","Guinée équatoriale","Malabo",[2,10],"XAF",[2025,12.8],[2025,1938431],[2025,2.4]],["GR","Greece","Grèce","Athens",[39,22],"EUR",[2025,280.6],[2025,10413962],[2025,2.5]],["GD","Grenada","Grenade","St. George's",[12.1,-61.7],"XCD",[2025,1.5],[2025,117303],[2025,0.6]],["GT","Guatemala","Guatemala","Guatemala City",[15.5,-90.2],"GTQ",[2025,123.3],[2025,18687881],[2025,1.5]],["GY","Guyana","Guyana","Georgetown",[5,-59],"GYD",[2025,26.8],[2025,835986],[2025,3.3]],["HK","Hong Kong","Hong Kong","City of Victoria",[22.3,114.2],"HKD",[2025,427.1],[2025,7498900],[2025,1.4]],["HN","Honduras","Honduras","Tegucigalpa",[15,-86.5],"HNL",[2025,39.6],[2025,11005850],[2025,4.6]],["HR","Croatia","Croatie","Zagreb",[45.2,15.5],"EUR",[2025,106.2],[2025,3876200],[2025,3.7]],["HT","Haiti","Haïti","Port-au-Prince",[19,-72.4],"HTG",[2025,32.1],[2025,11906095],[2025,28.6]],["HU","Hungary","Hongrie","Budapest",[47,20],"HUF",[2025,246.5],[2025,9514251],[2025,4.4]],["ID","Indonesia","Indonésie","Jakarta",[-5,120],"IDR",[2025,1445.6],[2025,285721236],[2025,1.9]],["IN","India","Inde","New Delhi",[20,77],"INR",[2025,3909.0],[2025,1463865525],[2025,2.4]],["IE","Ireland","Irlande","Dublin",[53,-8],"EUR",[2025,680.7],[2025,5484367],[2025,2.2]],["IR","Iran","Iran","Tehran",[32,53],"IRR",[2025,443.2],[2025,92417681],[2025,42.2]],["IQ","Iraq","Irak","Baghdad",[33,44],"IQD",[2025,229.2],[2025,47020774],[2025,0.3]],["IS","Iceland","Islande","Reykjavik",[65,-18],"ISK",[2025,38.5],[2025,392404],[2025,4.1]],["IL","Israel","Israël","Jerusalem",[31.5,35.1],"ILS",[2025,616.6],[2025,10122800],[2025,3.0]],["IT","Italy","Italie","Rome",[42.8,12.8],"EUR",[2025,2559.4],[2025,58915656],[2025,1.5]],["JM","Jamaica","Jamaïque","Kingston",[18.2,-77.5],"JMD",[2025,22.7],[2025,2837077],[2025,4.0]],["JO","Jordan","Jordanie","Amman",[31,36],"JOD",[2025,61.6],[2025,11520684],[2025,1.8]],["JP","Japan","Japon","Tokyo",[36,138],"JPY",[2025,4435.2],[2025,123366734],[2025,3.2]],["KZ","Kazakhstan","Kazakhstan","Astana",[48,68],"KZT",[2025,306.3],[2025,20843754],[2025,11.4]],["KE","Kenya","Kenya","Nairobi",[1,38],"KES",[2025,135.9],[2025,57532493],[2025,4.1]],["KG","Kyrgyzstan","Kirghizistan","Bishkek",[41,75],"KGS",[2025,22.6],[2025,7343064],[2025,8.2]],["KH","Cambodia","Cambodge","Phnom Penh",[13,105],"KHR",[2025,51.3],[2025,17847982],[2025,2.4]],["KI","Kiribati","Kiribati","South Tarawa",[1.4,173],"AUD",[2025,0.4],[2025,136488],[2025,6.5]],["KN","Saint Kitts and Nevis","Saint-Christophe-et-Niévès","Basseterre",[17.3,-62.8],"XCD",[2025,1.2],[2025,46922],[2023,3.6]],["KR","South Korea","Corée du Sud","Seoul",[37,127.5],"KRW",[2025,1881.7],[2025,51684564],[2025,2.1]],["KW","Kuwait","Koweït","Kuwait City",[29.5,45.8],"KWD",[2025,157.2],[2025,4865298],[2025,2.4]],["LA","Laos","Laos","Vientiane",[18,105],"LAK",[2025,18.3],[2025,7873046],[2025,7.7]],["LB","Lebanon","Liban","Beirut",[33.8,35.8],"LBP",[2025,36.9],[2025,5849421],[2025,14.6]],["LR","Liberia","Liberia","Monrovia",[6.5,-9.5],"LRD",[2025,5.2],[2025,5731206],[2025,8.3]],["LY","Libya","Libye","Tripoli",[25,17],"LYD",[2025,44.6],[2025,7458555],[2024,2.1]],["LC","Saint Lucia","Sainte-Lucie","Castries",[13.9,-61.0],"XCD",[2025,2.7],[2025,180149],[2025,2.0]],["LI","Liechtenstein","Liechtenstein","Vaduz",[47.3,9.5],"CHF",[2024,8.9],[2025,41024],null],["LK","Sri Lanka","Sri Lanka","Colombo",[7,81],"LKR",[2025,108.8],[2025,21756000],[2025,-4.8]],["LS","Lesotho","Lesotho","Maseru",[-29.5,28.5],"LSL",[2025,2.5],[2025,2363325],[2025,4.3]],["LT","Lithuania","Lituanie","Vilnius",[56,24],"EUR",[2025,96.2],[2025,2888774],[2025,3.8]],["LU","Luxembourg","Luxembourg","Luxembourg",[49.8,6.2],"EUR",[2025,101.2],[2025,686970],[2025,2.3]],["LV","Latvia","Lettonie","Riga",[57,25],"EUR",[2025,49.3],[2025,1847785],[2025,3.7]],["MO","Macau","Macao","",[22.2,113.5],"MOP",[2025,51.6],[2025,685900],[2025,0.3]],["MA","Morocco","Maroc","Rabat",[32,-5],"MAD",[2025,184.0],[2025,38430770],[2025,0.7]],["MC","Monaco","Monaco","Monaco",[43.7,7.4],"EUR",[2025,12.0],[2025,38341],null],["MD","Moldova","Moldavie","Chișinău",[47,29],"MDL",[2025,20.4],[2025,2360527],[2025,7.8]],["MG","Madagascar","Madagascar","Antananarivo",[-20,47],"MGA",[2025,19.5],[2025,32740678],[2025,8.1]],["MV","Maldives","Maldives","Malé",[3.2,73],"MVR",[2025,7.7],[2025,529676],[2025,4.0]],["MX","Mexico","Mexique","Mexico City",[23,-102],"MXN",[2025,1835.0],[2025,131946900],[2025,3.8]],["MH","Marshall Islands","Îles Marshall","Majuro",[9,168],"USD",[2025,0.3],[2025,36282],null],["MK","North Macedonia","Macédoine du Nord","Skopje",[41.8,22],"MKD",[2025,20.2],[2025,1820909],[2025,4.1]],["ML","Mali","Mali","Bamako",[17,-4],"XOF",[2025,30.1],[2025,25198821],[2025,3.3]],["MT","Malta","Malte","Valletta",[35.8,14.6],"EUR",[2025,27.9],[2025,579704],[2025,2.4]],["MM","Myanmar","Birmanie","Naypyidaw",[22,98],"MMK",[2025,84.5],[2025,54850648],[2019,8.8]],["ME","Montenegro","Monténégro","Podgorica",[42.5,19.3],"EUR",[2025,9.3],[2025,623129],[2025,3.9]],["MN","Mongolia","Mongolie","Ulan Bator",[46,105],"MNT",[2025,25.4],[2025,3568978],[2025,8.6]],["MZ","Mozambique","Mozambique","Maputo",[-18.2,35],"MZN",[2025,23.5],[2025,35631653],[2025,4.4]],["MR","Mauritania","Mauritanie","Nouakchott",[20,-12],"MRU",[2025,12.4],[2025,5315065],[2025,1.5]],["MU","Mauritius","Île Maurice","Port Louis",[-20.3,57.5],"MUR",[2025,17.6],[2025,1243741],[2025,3.7]],["MW","Malawi","Malawi","Lilongwe",[-13.5,34],"MWK",[2025,14.1],[2025,22216120],[2025,28.4]],["MY","Malaysia","Malaisie","Kuala Lumpur",[2.5,112.5],"MYR",[2025,472.7],[2025,35977838],[2025,1.4]],["NA","Namibia","Namibie","Windhoek",[-22,17],"NAD",[2025,15.1],[2025,3092816],[2025,3.5]],["NE","Niger","Niger","Niamey",[16,8],"XOF",[2025,21.2],[2025,27917831],[2025,-4.5]],["NG","Nigeria","Nigéria","Abuja",[10,8],"NGN",[2025,290.8],[2025,237527782],[2025,23.0]],["NI","Nicaragua","Nicaragua","Managua",[13,-85],"NIO",[2025,22.2],[2025,7007502],[2025,2.1]],["NL","Netherlands","Pays-Bas","Amsterdam",[52.5,5.8],"EUR",[2025,1322.7],[2025,18087633],[2025,3.2]],["NO","Norway","Norvège","Oslo",[62,10],"NOK",[2025,530.8],[2025,5610870],[2025,3.0]],["NP","Nepal","Népal","Kathmandu",[28,84],"NPR",[2025,45.5],[2025,29618118],[2016,8.8]],["NR","Nauru","Nauru","Yaren",[-0.5,166.9],"AUD",[2025,0.2],[2025,12025],[2012,-0.1]],["NZ","New Zealand","Nouvelle-Zélande","Wellington",[-41,174],"NZD",[2025,264.1],[2025,5324700],[2025,2.8]],["OM","Oman","Oman","Muscat",[21,57],"OMR",[2025,109.7],[2025,5494691],[2025,1.0]],["PK","Pakistan","Pakistan","Islamabad",[30,70],"PKR",[2025,408.6],[2025,255219554],[2025,3.5]],["PA","Panama","Panama","Panama City",[9,-80],"PAB",[2025,90.7],[2025,4571189],[2025,-0.2]],["PE","Peru","Pérou","Lima",[-10,-76],"PEN",[2025,334.9],[2025,34576665],[2025,1.5]],["PH","Philippines","Philippines","Manila",[13,122],"PHP",[2025,487.1],[2025,116786962],[2025,1.7]],["PW","Palau","Palaos (Palau)","Ngerulmud",[7.5,134.5],"USD",[2025,0.4],[2025,17663],[2025,-0.4]],["PG","Papua New Guinea","Papouasie-Nouvelle-Guinée","Port Moresby",[-6,147],"PGK",[2025,33.1],[2025,10762817],[2025,4.4]],["PL","Poland","Pologne","Warsaw",[52,20],"PLN",[2025,1041.2],[2025,36435861],[2025,3.8]],["KP","North Korea","Corée du Nord","Pyongyang",[40,127],"KPW",null,[2025,26571036],null],["PT","Portugal","Portugal","Lisbon",[39.5,-8],"EUR",[2025,348.6],[2025,10804871],[2025,2.3]],["PY","Paraguay","Paraguay","Asunción",[-23,-58],"PYG",[2025,49.3],[2025,7013078],[2025,4.0]],["PS","Palestine","Palestine","Ramallah",[31.9,35.2],"EGP",[2025,17.2],[2025,5413596],[2025,9.8]],["QA","Qatar","Qatar","Doha",[25.5,51.2],"QAR",[2025,215.6],[2025,2972215],[2024,1.3]],["RO","Romania","Roumanie","Bucharest",[46,25],"RON",[2025,431.7],[2025,19020271],[2025,7.2]],["RU","Russia","Russie","Moscow",[60,100],"RUB",[2025,2561.3],[2025,143513328],[2025,8.7]],["RW","Rwanda","Rwanda","Kigali",[-2,30],"RWF",[2025,16.4],[2025,14569341],[2025,5.9]],["SA","Saudi Arabia","Arabie Saoudite","Riyadh",[25,45],"SAR",[2025,1273.6],[2025,36973555],[2025,2.0]],["SD","Sudan","Soudan","Khartoum",[15,30],"SDG",[2025,60.2],[2025,51662147],[2022,138.8]],["SN","Senegal","Sénégal","Dakar",[14,-14],"XOF",[2025,42.5],[2025,18931966],[2025,1.5]],["SG","Singapore","Singapour","Singapore",[1.4,103.8],"SGD",[2025,603.9],[2025,6111175],[2025,0.9]],["SB","Solomon Islands","Îles Salomon","Honiara",[-8,159],"SBD",[2025,1.7],[2025,838645],[2025,3.4]],["SL","Sierra Leone","Sierra Leone","Freetown",[8.5,-11.5],"SLL",[2025,7.5],[2025,8819794],[2025,7.5]],["SV","El Salvador","Salvador","San Salvador",[13.8,-88.9],"USD",[2025,36.7],[2025,6365503],[2025,0.3]],["SM","San Marino","Saint-Marin","City of San Marino",[43.8,12.4],"EUR",[2023,2.0],[2025,34109],[2025,2.3]],["SO","Somalia","Somalie","Mogadishu",[10,49],"SOS",[2025,13.2],[2025,19654739],null],["RS","Serbia","Serbie","Belgrade",[44,21],"RSD",[2025,101.5],[2025,6549143],[2025,3.9]],["SS","South Sudan","Soudan du Sud","Juba",[7,30],"SSP",[2015,12.0],[2025,12188788],[2024,91.4]],["ST","São Tomé and Príncipe","São Tomé et Príncipe","São Tomé",[1,7],"STN",[2025,1.0],[2025,240254],[2025,11.0]],["SR","Suriname","Surinam","Paramaribo",[4,-56],"SRD",[2025,4.7],[2025,639850],[2025,9.2]],["SK","Slovakia","Slovaquie","Bratislava",[48.7,19.5],"EUR",[2025,154.5],[2025,5413813],[2025,4.0]],["SI","Slovenia","Slovénie","Ljubljana",[46.1,14.8],"EUR",[2025,80.4],[2025,2130986],[2025,2.4]],["SE","Sweden","Suède","Stockholm",[62,15],"SEK",[2025,676.5],[2025,10596620],[2025,0.7]],["SZ","Eswatini","Swaziland","Lobamba",[-26.5,31.5],"SZL",[2025,5.4],[2025,1256174],[2019,2.6]],["SC","Seychelles","Seychelles","Victoria",[-4.6,55.7],"SCR",[2025,2.4],[2025,122730],[2025,0.3]],["SY","Syria","Syrie","Damascus",[35,38],"SYP",[2022,23.7],[2025,25620427],[2019,13.4]],["TD","Chad","Tchad","N'Djamena",[15,19],"XAF",[2025,21.5],[2025,21003705],[2025,-3.9]],["TG","Togo","Togo","Lomé",[8,1.2],"XOF",[2025,11.9],[2025,8591626],[2025,0.4]],["TH","Thailand","Thaïlande","Bangkok",[15,100],"THB",[2025,576.9],[2025,71619863],[2025,-0.1]],["TJ","Tajikistan","Tadjikistan","Dushanbe",[39,71],"TJS",[2025,17.7],[2025,10786734],[2025,3.4]],["TM","Turkmenistan","Turkménistan","Ashgabat",[40,60],"TMT",[2025,49.8],[2025,7618847],null],["TL","Timor-Leste","Timor oriental","Dili",[-8.8,125.9],"USD",[2025,2.0],[2025,1418517],[2025,0.4]],["TO","Tonga","Tonga","Nuku'alofa",[-20,-175],"TOP",[2025,0.7],[2025,103742],[2025,5.6]],["TT","Trinidad and Tobago","Trinité-et-Tobago","Port of Spain",[11,-61],"TTD",[2025,25.9],[2025,1367764],[2025,1.0]],["TN","Tunisia","Tunisie","Tunis",[34,9],"TND",[2025,57.3],[2025,12348573],[2025,5.2]],["TR","Türkiye","Turquie","Ankara",[39,35],"TRY",[2025,1602.9],[2025,85878556],[2025,34.9]],["TV","Tuvalu","Tuvalu","Funafuti",[-8,178],"AUD",[2025,0.1],[2025,9492],[2011,0.5]],["TW","Taiwan","Taïwan","Taipei",[23.5,121],"TWD",null,null,null],["TZ","Tanzania","Tanzanie","Dodoma",[-6,35],"TZS",[2025,95.9],[2025,70545865],[2025,3.3]],["UG","Uganda","Ouganda","Kampala",[1,32],"UGX",[2025,62.0],[2025,51384894],[2025,3.6]],["UA","Ukraine","Ukraine","Kyiv",[49,32],"UAH",[2025,214.2],[2025,38980376],[2025,12.7]],["UY","Uruguay","Uruguay","Montevideo",[-33,-56],"UYU",[2025,85.3],[2025,3384688],[2025,4.7]],["US","United States","États-Unis","Washington D.C.",[38,-97],"USD",[2025,30769.7],[2025,341784857],[2024,2.9]],["UZ","Uzbekistan","Ouzbékistan","Tashkent",[41,64],"UZS",[2025,169.1],[2025,37053428],[2025,8.8]],["VA","Vatican City","Cité du Vatican","Vatican City",[41.9,12.4],"EUR",null,null,null],["VC","Saint Vincent and the Grenadines","Saint-Vincent-et-les-Grenadines","Kingstown",[13.2,-61.2],"XCD",[2025,1.2],[2025,99924],[2025,0.8]],["VE","Venezuela","Venezuela","Caracas",[8,-66],"VES",[2025,99.7],[2025,28516896],[2025,252.0]],["VN","Vietnam","Viêt Nam","Hanoi",[16.2,107.8],"VND",[2025,514.7],[2025,101598527],[2025,3.3]],["VU","Vanuatu","Vanuatu","Port Vila",[-16,167],"VUV",[2025,1.3],[2025,335169],[2025,0.7]],["WS","Samoa","Samoa","Apia",[-13.6,-172.3],"WST",[2025,1.3],[2025,219306],[2025,2.2]],["YE","Yemen","Yémen","Sana'a",[15,48],"YER",[2018,21.6],[2025,41773878],[2014,8.1]],["ZA","South Africa","Afrique du Sud","Pretoria",[-29,24],"ZAR",[2025,449.7],[2025,64747319],[2025,3.2]],["ZM","Zambia","Zambie","Lusaka",[-15,30],"ZMW",[2025,31.3],[2025,21913874],[2025,13.9]],["ZW","Zimbabwe","Zimbabwe","Harare",[-20,30],"BWP",[2025,48.8],[2025,16950795],[2022,104.7]]];
+const ETATS=[["AL","Alabama","Montgomery",[31.8,-86.7],[2018,4887871]],["AK","Alaska","Juneau",[60.3,-151.5],[2018,737438]],["AZ","Arizona","Phoenix",[34.5,-113.7],[2018,7171646]],["AR","Arkansas","Little Rock",[34.6,-91.3],[2018,3013825]],["CA","California","Sacramento",[36.7,-120.3],[2018,39557045]],["CO","Colorado","Denver",[38.9,-105.7],[2018,5695564]],["CT","Connecticut","Hartford",[41.4,-72.8],[2018,3572665]],["DE","Delaware","Dover",[39.3,-75.5],[2018,967171]],["FL","Florida","Tallahassee",[28.3,-82.8],[2018,21299325]],["GA","Georgia","Atlanta",[32.4,-82.7],[2018,10519475]],["HI","Hawaii","Honolulu",[19.6,-155.5],[2018,1420491]],["ID","Idaho","Boise",[45.4,-114.6],[2018,1754208]],["IL","Illinois","Springfield",[39.3,-89.5],[2018,12741080]],["IN","Indiana","Indianapolis",[38.8,-86.7],[2018,6691878]],["IA","Iowa","Des Moines",[41.9,-93.6],[2018,3156145]],["KS","Kansas","Topeka",[39,-96.5],[2018,2911505]],["KY","Kentucky","Frankfort",[37.8,-85.7],[2018,4468402]],["LA","Louisiana","Baton Rouge",[30.5,-91.1],[2018,4659978]],["ME","Maine","Augusta",[44.8,-69],[2018,1338404]],["MD","Maryland","Ann\u0061polis",[38.9,-76.7],[2018,6042718]],["MA","Massachusetts","Boston",[42,-70.9],[2018,6902149]],["MI","Michigan","Lansing",[46.3,-86.8],[2018,9995915]],["MN","Minnesota","Saint Paul",[46.9,-93.4],[2018,5611179]],["MS","Mississippi","Jackson",[32.6,-90.6],[2018,2986530]],["MO","Missouri","Jefferson City",[38.4,-91.7],[2018,6126452]],["MT","Montana","Helena",[46,-112.8],[2018,1062305]],["NE","Nebraska","Lincoln",[41.7,-97.2],[2018,1929268]],["NV","Nevada","Carson City",[37.9,-115.9],[2018,3034392]],["NH","New Hampshire","Concord",[43.9,-71.7],[2018,1356458]],["NJ","New Jersey","Trenton",[40.1,-74.8],[2018,8908520]],["NM","New Mexico","Santa Fe",[34.3,-106],[2018,2095428]],["NY","New York","Albany",[42.6,-75.1],[2018,19542209]],["NC","North Carolina","Raleigh",[35.6,-78.2],[2018,10383620]],["ND","North Dakota","Bismarck",[47.5,-98.4],[2018,760077]],["OH","Ohio","Columbus",[39.8,-82.4],[2018,11689442]],["OK","Oklahoma","Oklahoma City",[34.5,-97.4],[2018,3943079]],["OR","Oregon","Salem",[44.7,-121],[2018,4190713]],["PA","Pennsylvania","Harrisburg",[41,-76.2],[2018,12807060]],["RI","Rhode Island","Providence",[41.6,-71.5],[2018,1057315]],["SC","South Carolina","Columbia",[33.5,-81.1],[2018,5084127]],["SD","South Dakota","Pierre",[43.7,-98.2],[2018,882235]],["TN","Tennessee","Nashville",[35.9,-86.5],[2018,6770010]],["TX","Texas","Austin",[30.1,-98.5],[2018,28701845]],["UT","Utah","Salt Lake City",[39.5,-111.6],[2018,3161105]],["VT","Vermont","Montpelier",[44,-72.6],[2018,626299]],["VA","Virginia","Richmond",[37.7,-78.6],[2018,8517685]],["WA","Washington","Olympia",[47.3,-122.4],[2018,7535591]],["WV","West Virginia","Charleston",[38.8,-80.4],[2018,1805832]],["WI","Wisconsin","Madison",[45,-89.7],[2018,5813568]],["WY","Wyoming","Cheyenne",[43.4,-108.4],[2018,577737]]];
+const FX0={"d":"2026-12-30","r":{"AED":3.902922,"AFN":70.71,"ALL":89.15,"AMD":379.63,"AOA":977.4,"ARS":1731.72,"AUD":1.636422,"AZN":1.806768,"BAM":1.95583,"BBD":2.125485,"BDT":133.45,"BGN":1.95583,"BHD":0.399591,"BIF":3205.01,"BND":1.382321,"BOB":12.42,"BRL":6.030153,"BSD":1.062743,"BTN":99.51,"BWP":15.43,"BYN":3.210024,"BZD":2.138741,"CAD":1.532193,"CDF":2462.25,"CHF":0.921589,"CLP":1090.26,"CNY":7.0824,"COP":3635.46,"CRC":472.76,"CUC":1.062722,"CVE":110.27,"CZK":24.49,"DJF":189.59,"DKK":7.475535,"DOP":65.02,"DZD":149.17,"EGP":57.17,"ERN":15.94,"ETB":172.22,"EUR":1,"FJD":2.469319,"GBP":0.834762,"GEL":2.742744,"GHS":12.58,"GMD":79.13,"GNF":9548.86,"GTQ":8.14303,"GYD":223.7,"HKD":8.333019,"HNL":28.57,"HTG":139.98,"HUF":364.74,"IDR":19654.5,"ILS":3.525106,"INR":99.51,"IQD":1618.08,"IRR":2159805.88,"ISK":135.2,"JMD":168.86,"JOD":0.753484,"JPY":172.73,"KES":138.17,"KGS":92.95,"KHR":4346.9,"KMF":491.97,"KPW":956.45,"KRW":1417.73,"KWD":0.331326,"KZT":480.24,"LAK":24146.78,"LBP":95843.45,"LKR":355.16,"LRD":171.87,"LSL":19.0,"LYD":6.993314,"MAD":10.94,"MDL":19.97,"MGA":4922.87,"MKD":61.5,"MMK":2231.31,"MNT":3856.25,"MOP":8.58301,"MRU":43.68,"MUR":50.73,"MVR":16.41,"MWK":1848.57,"MXN":21.16,"MYR":4.418495,"MZN":67.9,"NAD":19.0,"NGN":1478.79,"NIO":39.18,"NOK":10.63,"NPR":159.3,"NZD":1.978137,"OMR":0.408997,"PAB":1.062743,"PEN":3.726798,"PGK":4.830578,"PHP":68.31,"PKR":294.97,"PLN":4.431666,"PYG":6577.76,"QAR":3.868383,"RON":5.349586,"RSD":117.47,"RUB":87.14,"RWF":1574.73,"SAR":3.985285,"SBD":8.719968,"SCR":15.29,"SDG":637.84,"SEK":11.23,"SGD":1.382321,"SLL":25171.14,"SOS":609.73,"SRD":39.81,"SSP":6433.01,"STN":24.63,"SYP":13817.51,"SZL":19.0,"THB":36.06,"TJS":9.79746,"TMT":3.726223,"TND":3.309515,"TOP":2.569805,"TRY":54.95,"TTD":7.22593,"TWD":35.13,"TZS":2987.62,"UAH":47.99,"UGX":4593.77,"USD":1.062743,"UYU":44.11,"UZS":13033.15,"VES":1007.04,"VND":27685.36,"VUV":131.15,"WST":3.0197,"XAF":655.96,"XCD":2.875687,"XOF":655.96,"YER":251.37,"ZAR":19.0,"ZMW":24.28}};
+const DEV_EN={"AED":"United Arab Emirates dirham","AFN":"Afghan afghani","ALL":"Albanian lek","AMD":"Armenian dram","ANG":"Netherlands Antillean guilder","AOA":"Angolan kwanza","ARS":"Argentine peso","AUD":"Australian dollar","AWG":"Aruban florin","AZN":"Azerbaijani manat","BAM":"Bosnia and Herzegovina convertible mark","BBD":"Barbadian dollar","BDT":"Bangladeshi taka","BGN":"Bulgarian lev","BHD":"Bahraini dinar","BIF":"Burundian franc","BMD":"Bermudian dollar","BND":"Brunei dollar","BOB":"Bolivian boliviano","BRL":"Brazilian real","BSD":"Bahamian dollar","BTN":"Bhutanese ngultrum","BWP":"Botswana pula","BYN":"Belarusian ruble","BZD":"Belize dollar","CAD":"Canadian dollar","CDF":"Congolese franc","CHF":"Swiss franc","CKD":"Cook Islands dollar","CLP":"Chilean peso","CNY":"Chinese yuan","COP":"Colombian peso","CRC":"Costa Rican colón","CUC":"Cuban convertible peso","CUP":"Cuban peso","CVE":"Cape Verdean escudo","CZK":"Czech koruna","DJF":"Djiboutian franc","DKK":"Danish krone","DOP":"Dominican peso","DZD":"Algerian dinar","EGP":"Egyptian pound","ERN":"Eritrean nakfa","ETB":"Ethiopian birr","EUR":"Euro","FJD":"Fijian dollar","FKP":"Falkland Islands pound","FOK":"Faroese króna","GBP":"Pound sterling","GEL":"lari","GGP":"Guernsey pound","GHS":"Ghanaian cedi","GIP":"Gibraltar pound","GMD":"dalasi","GNF":"Guinean franc","GTQ":"Guatemalan quetzal","GYD":"Guyanese dollar","HKD":"Hong Kong dollar","HNL":"Honduran lempira","HTG":"Haitian gourde","HUF":"Hungarian forint","IDR":"Indonesian rupiah","ILS":"Israeli new shekel","IMP":"Manx pound","INR":"Indian rupee","IQD":"Iraqi dinar","IRR":"Iranian rial","ISK":"Icelandic króna","JEP":"Jersey pound","JMD":"Jamaican dollar","JOD":"Jordanian dinar","JPY":"Japanese yen","KES":"Kenyan shilling","KGS":"Kyrgyzstani som","KHR":"Cambodian riel","KID":"Kiribati dollar","KMF":"Comorian franc","KPW":"North Korean won","KRW":"South Korean won","KWD":"Kuwaiti dinar","KYD":"Cayman Islands dollar","KZT":"Kazakhstani tenge","LAK":"Lao kip","LBP":"Lebanese pound","LKR":"Sri Lankan rupee","LRD":"Liberian dollar","LSL":"Lesotho loti","LYD":"Libyan dinar","MAD":"Moroccan dirham","MDL":"Moldovan leu","MGA":"Malagasy ariary","MKD":"denar","MMK":"Burmese kyat","MNT":"Mongolian tögrög","MOP":"Macanese pataca","MRU":"Mauritanian ouguiya","MUR":"Mauritian rupee","MVR":"Maldivian rufiyaa","MWK":"Malawian kwacha","MXN":"Mexican peso","MYR":"Malaysian ringgit","MZN":"Mozambican metical","NAD":"Namibian dollar","NGN":"Nigerian naira","NIO":"Nicaraguan córdoba","NOK":"Norwegian krone","NPR":"Nepalese rupee","NZD":"New Zealand dollar","OMR":"Omani rial","PAB":"Panamanian balboa","PEN":"Peruvian sol","PGK":"Papua New Guinean kina","PHP":"Philippine peso","PKR":"Pakistani rupee","PLN":"Polish złoty","PYG":"Paraguayan guaraní","QAR":"Qatari riyal","RON":"Romanian leu","RSD":"Serbian dinar","RUB":"Russian ruble","RWF":"Rwandan franc","SAR":"Saudi riyal","SBD":"Solomon Islands dollar","SCR":"Seychellois rupee","SDG":"Sudanese pound","SEK":"Swedish krona","SGD":"Singapore dollar","SHP":"Saint Helena pound","SLL":"Sierra Leonean leone","SOS":"Somali shilling","SRD":"Surinamese dollar","SSP":"South Sudanese pound","STN":"São Tomé and Príncipe dobra","SYP":"Syrian pound","SZL":"Swazi lilangeni","THB":"Thai baht","TJS":"Tajikistani somoni","TMT":"Turkmenistan manat","TND":"Tunisian dinar","TOP":"Tongan paʻanga","TRY":"Turkish lira","TTD":"Trinidad and Tobago dollar","TVD":"Tuvaluan dollar","TWD":"New Taiwan dollar","TZS":"Tanzanian shilling","UAH":"Ukrainian hryvnia","UGX":"Ugandan shilling","USD":"United States dollar","UYU":"Uruguayan peso","UZS":"Uzbekistani soʻm","VES":"Venezuelan bolívar soberano","VND":"Vietnamese đồng","VUV":"Vanuatu vatu","WST":"Samoan tālā","XAF":"Central African CFA franc","XCD":"Eastern Caribbean dollar","XOF":"West African CFA franc","XPF":"CFP franc","YER":"Yemeni rial","ZAR":"South African rand","ZMW":"Zambian kwacha","ZWB":"Zimbabwean bonds"};
+let FXV=null,fxEtat='ref';
+const pNom=p=>LG==='fr'?p[2]:p[1];
+const eNom=e=>e[1];
+function fxTaux(){const F=FXV||finD().fx||FX0;return F}
+function fxConv(v,de,vers){const r=fxTaux().r,a=de==='EUR'?1:r[de],b=vers==='EUR'?1:r[vers];return a&&b?v/a*b:null}
+function fxCharge(){if(FXV||fxEtat==='essai')return;fxEtat='essai';
+  fetch('https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/eur.min.json').then(r=>r.ok?r.json():Promise.reject()).then(j=>{const r={};for(const k in FX0.r){const v=j.eur?.[k.toLowerCase()];if(typeof v==='number'&&v>0)r[k]=v}
+    if(Object.keys(r).length<50)throw 0;FXV={d:j.date,r,live:true};fxEtat='live';const f=finD();f.fx={d:j.date,r};sauve();if(vueA==='finance'&&finV==='monde'){majFiche();const n=$('#mc-src');if(n)n.innerHTML=mondeSrc()}})
+   .catch(()=>{fxEtat='ref'})}
+const devNom=c=>{try{return cap(new Intl.DisplayNames([LOC],{type:'currency'}).of(c))}catch(e){return DEV_EN[c]||c}};
+const fmtDev=(v,c,max)=>{if(v==null||!isFinite(v))return '–';const m=max??(Math.abs(v)<10?2:Math.abs(v)<1000?1:0);try{return new Intl.NumberFormat(LOC,{style:'currency',currency:c,maximumFractionDigits:m,minimumFractionDigits:0}).format(v)}catch(e){return v.toLocaleString(LOC,{maximumFractionDigits:m})+' '+c}};
+const mN=(v,m=0)=>v.toLocaleString(LOC,{maximumFractionDigits:m});
+const grandN=v=>v>=1e9?L(`${mN(v/1e9,1)} milliard${v>=2e9?'s':''}`,`${mN(v/1e9,1)} billion`):v>=1e6?L(`${mN(v/1e6,1)} million${v>=2e6?'s':''}`,`${mN(v/1e6,1)} million`):mN(v);
+const dateFx=d=>{try{return deIso(d).toLocaleDateString(LOC,{day:'numeric',month:'long',year:'numeric'})}catch(e){return d}};
+function mMoi(){const f=finD();if(f.moi&&PAYS.some(p=>p[0]===f.moi))return PAYS.find(p=>p[0]===f.moi);
+  const reg=(navigator.language||'').split('-')[1]?.toUpperCase(),def=reg&&PAYS.find(p=>p[0]===reg);return (LG==='fr'?null:def)||PAYS.find(p=>p[0]===(LG==='fr'?'FR':'US'))}
+const pibH=p=>p&&p[6]&&p[7]?p[6][1]*1e9/p[7][1]:null;
+function mTrouve(k){if(!k)return null;if(k.startsWith('US-')){const e=ETATS.find(x=>'US-'+x[0]===k);return e?{t:'etat',e,p:PAYS.find(x=>x[0]==='US')}:null}const p=PAYS.find(x=>x[0]===k);return p?{t:'pays',p}:null}
+function mCherche(q){const n=norm(q).trim();if(n.length<1)return [];const res=[];
+  for(const p of PAYS){const noms=[p[1],p[2],p[3],p[5]].map(norm);const sc=noms.some(x=>x.startsWith(n))?0:noms.some(x=>x.includes(n))?1:9;if(sc<9)res.push([sc,{k:p[0],n:pNom(p),s:`${p[3]?esc(p[3])+' · ':''}${p[5]}`,t:'pays'}])}
+  for(const e of ETATS){const noms=[e[1],e[2],e[0]].map(norm);const sc=noms.some(x=>x.startsWith(n))?0.5:noms.some(x=>x.includes(n))?1.5:9;if(sc<9)res.push([sc,{k:'US-'+e[0],n:e[1],s:L('État des États-Unis','US state')+' · '+esc(e[2]),t:'etat'}])}
+  return res.sort((a,b)=>a[0]-b[0]||a[1].n.localeCompare(b[1].n,LOC)).slice(0,7).map(x=>x[1])}
+function mondeHaut(){const m=mMoi(),f=finD();return `<section class="mh">
+  <div class="mh-moi"><label for="mh-moi">${L('Ton pays','Your country')}</label><div class="mh-sel"><i class="ph ph-map-pin"></i><select id="mh-moi">${[...PAYS].sort((a,b)=>pNom(a).localeCompare(pNom(b),LOC)).map(p=>`<option value="${p[0]}" ${p[0]===m[0]?'selected':''}>${esc(pNom(p))}</option>`).join('')}</select><i class="ph ph-caret-down"></i></div></div>
+  <div class="mh-q"><label for="mh-q">${L('Chercher un pays ou un État','Search a country or a state')}</label><div class="mh-in"><i class="ph ph-magnifying-glass"></i><input id="mh-q" type="search" autocomplete="off" placeholder="${L('Japon, Brésil, Californie, yen…','Japan, Brazil, California, yen…')}" role="combobox" aria-expanded="false" aria-controls="mh-r"><ul id="mh-r" class="mh-r" role="listbox" hidden></ul></div></div>
+  <button class="pilule fin-plus mh-aide" data-fa="mAide" aria-expanded="${f.mAide?'true':'false'}"><i class="ph ph-${f.mAide?'minus':'plus'}"></i>${L('Comment ça marche','How it works')}</button>
+  <div class="mh-ex" ${f.mAide?'':'hidden'}>
+    <div><b>1</b><p>${L('<em>Choisis ton pays.</em> Tout sera comparé à chez toi, dans ta monnaie.','<em>Pick your country.</em> Everything is compared with home, in your currency.')}</p></div>
+    <div><b>2</b><p>${L('<em>Cherche un pays ou un État</em>, ou touche la planète. Elle tourne vers lui.','<em>Search a country or a state</em>, or tap the planet. It turns to face it.')}</p></div>
+    <div><b>3</b><p>${L('<em>Lis la fiche.</em> Sa monnaie, ce que vaut ton argent là-bas, et des comparaisons en phrases simples.','<em>Read the card.</em> Its currency, what your money is worth there, and comparisons in plain words.')}</p></div>
+    <div><b>4</b><p>${L('<em>Les points verts</em> sont les Bourses ouvertes en ce moment. La frise en bas montre leurs horaires à ton heure.','<em>Green dots</em> are the stock exchanges open right now. The timeline below shows their hours in your time.')}</p></div>
+  </div></section>`}
+function mondeFiche(){const m=mMoi(),x=mTrouve(glPays);
+  if(!x)return `<div class="mc-vide"><i class="ph ph-globe-hemisphere-west"></i><div><h3>${L('Compare un pays avec chez toi','Compare a country with home')}</h3><p>${L(`Cherche un pays ou touche la planète. Tu verras sa monnaie, ce que valent ${fmtDev(100,m[5],0)} là-bas, et en quoi il diffère de ${esc(pNom(m))}.`,`Search a country or tap the planet. You will see its currency, what ${fmtDev(100,m[5],0)} is worth there, and how it differs from ${esc(pNom(m))}.`)}</p>
+    <div class="mc-sug">${['JP','US','GB','BR','CN','CH'].filter(k=>k!==m[0]).slice(0,5).map(k=>{const p=PAYS.find(y=>y[0]===k);return `<button class="pilule" data-fa="mVa" data-k="${k}">${esc(pNom(p))}</button>`}).join('')}<button class="pilule" data-fa="mVa" data-k="US-CA">${L('Californie','California')}</button></div></div></div>`;
+  const p=x.p,est=x.t==='etat',nom=est?eNom(x.e):pNom(p),cur=p[5],mc=m[5],f=finD(),mt=f.mt||100,meme=!est&&p[0]===m[0];
+  const tx=fxConv(1,mc,cur),conv=fxConv(mt,mc,cur);
+  const tete=`<div class="mc-t"><div><small>${est?L('État des États-Unis','US state'):L('Pays','Country')}${(est?x.e[2]:p[3])?' · '+L('capitale','capital')+' '+esc(est?x.e[2]:p[3]):''}</small><h3>${esc(nom)}</h3></div><button class="rnd" data-fa="mFerme" aria-label="${L('Fermer','Close')}"><i class="ph ph-x"></i></button></div>`;
+  const dev=`<div class="mc-dev"><div class="mc-dv"><small>${L('Monnaie','Currency')}</small><b>${esc(devNom(cur))}</b><span class="chip">${cur}</span></div>
+    ${cur===mc?`<p class="mc-p">${L(`C’est la même monnaie que chez toi : ton argent vaut pareil là-bas, pas besoin de changer.`,`It’s the same currency as at home: your money is worth the same there, no need to exchange.`)}</p>`:`<div class="mc-conv"><label for="mc-mt" class="sr">${L('Montant','Amount')}</label><div class="mc-in"><input id="mc-mt" inputmode="decimal" value="${mN(mt,2)}"><span>${esc(devNom(mc))}</span></div><i class="ph ph-arrow-right"></i><div class="mc-out"><b id="mc-out">${fmtDev(conv,cur)}</b><small>${L('là-bas','over there')}</small></div></div>
+    <p class="mc-p">${L(`1 ${mc} = <b>${fmtDev(tx,cur,tx<10?3:1)}</b>. ${tx>1?`Ton argent se change en <em>plus de billets</em>, mais ça ne veut pas dire que tu es plus riche là-bas : les prix sont aussi écrits avec de plus grands nombres.`:`Il faut <em>plus de ton argent</em> pour avoir 1 ${cur} : chaque billet de là-bas vaut plus que chez toi.`}`,`1 ${mc} = <b>${fmtDev(tx,cur,tx<10?3:1)}</b>. ${tx>1?`Your money turns into <em>more notes</em>, but that doesn’t make you richer there: prices are written with bigger numbers too.`:`You need <em>more of your money</em> to get 1 ${cur}: each of their notes is worth more than yours.`}`)}</p>`}</div>`;
+  let cmp='';
+  if(est){const pop=x.e[4][1],pm=m[7]?.[1];cmp=`<div class="mc-c">${barreC(L('Habitants','People'),pop,pm,nom,pNom(m),v=>grandN(v),L(`${esc(nom)} compte environ <b>${grandN(pop)}</b> d’habitants (${x.e[4][0]})${pm?`, ${phraseX(pop,pm,L('d’habitants','people'))} ${L('que','than')} ${esc(pNom(m))}`:''}.`,`${esc(nom)} has about <b>${grandN(pop)}</b> people (${x.e[4][0]})${pm?`, ${phraseX(pop,pm,'people')} than ${esc(pNom(m))}`:''}.`))}
+     <p class="mc-p mc-us">${L(`Comme tous les États américains, il utilise le dollar. Pour l’économie, voici le pays entier :`,`Like every US state, it uses the dollar. For the economy, here is the whole country:`)} <button class="lien-s" data-fa="mVa" data-k="US">${L('voir les États-Unis','see the United States')}</button></p></div>`}
+  else if(!meme){const ph=pibH(p),pm=pibH(m),phC=ph&&fxConv(ph,'USD',mc),pmC=pm&&fxConv(pm,'USD',mc),i1=p[8],i2=m[8],po=p[7]?.[1],pmo=m[7]?.[1];
+    cmp=`<div class="mc-c">
+     ${ph&&pm?barreC(L('Richesse produite par habitant, par an','Wealth produced per person, per year'),phC,pmC,nom,pNom(m),v=>fmtDev(v,mc,0),
+       L(`En moyenne, un habitant y produit <b>${fmtDev(phC,mc,0)}</b> par an, ${phraseX(ph,pm,'')} ${L('qu’en','than in')} ${esc(pNom(m))}. ${ph>pm*1.15?'Les salaires et les prix y sont souvent plus élevés.':ph<pm/1.15?'Les salaires et les prix y sont souvent plus bas.':'Le niveau de vie moyen est proche.'}`,
+         `On average, a person there produces <b>${fmtDev(phC,mc,0)}</b> a year, ${phraseX(ph,pm,'')} than in ${esc(pNom(m))}. ${ph>pm*1.15?'Wages and prices there are often higher.':ph<pm/1.15?'Wages and prices there are often lower.':'The average standard of living is close.'}`)):''}
+     ${i1&&i2?barreC(L(`Hausse des prix sur un an (${i1[0]})`,`Price rise over a year (${i1[0]})`),i1[1],i2[1],nom,pNom(m),v=>mN(v,1)+' %',
+       L(`Là-bas, les prix ont augmenté de <b>${mN(i1[1],1)} %</b> en un an, contre ${mN(i2[1],1)} % chez toi. ${i1[1]>i2[1]+1?'L’argent y perd sa valeur plus vite : ce qui coûtait 100 en coûte '+mN(100+i1[1],0)+' un an plus tard.':i1[1]<i2[1]-1?'Les prix y montent moins vite que chez toi.':'Les prix y montent à peu près au même rythme.'}`,
+         `There, prices rose <b>${mN(i1[1],1)}%</b> in a year, against ${mN(i2[1],1)}% at home. ${i1[1]>i2[1]+1?'Money loses value faster there: what cost 100 costs '+mN(100+i1[1],0)+' a year later.':i1[1]<i2[1]-1?'Prices there rise more slowly than at home.':'Prices there rise at about the same pace.'}`),true):''}
+     ${po&&pmo?barreC(L('Habitants','People'),po,pmo,nom,pNom(m),v=>grandN(v),L(`${grandN(po)} d’habitants, ${phraseX(po,pmo,'')} ${L('qu’en','than in')} ${esc(pNom(m))}.`,`${grandN(po)} people, ${phraseX(po,pmo,'')} than in ${esc(pNom(m))}.`)):''}
+     ${p[6]?`<p class="mc-p mc-pib">${L(`Richesse produite par tout le pays en ${p[6][0]} : <b>${fmtDev(fxConv(p[6][1]*1e9,'USD',mc),mc,0)}</b>, soit environ ${grandN(fxConv(p[6][1]*1e9,'USD',mc))} ${mc}. C’est ce qu’on appelle le PIB.`,`Wealth produced by the whole country in ${p[6][0]}: <b>${fmtDev(fxConv(p[6][1]*1e9,'USD',mc),mc,0)}</b>. This is called GDP.`)}</p>`:''}</div>`}
+  else cmp=`<p class="mc-p">${L('C’est ton pays. Choisis-en un autre pour comparer.','This is your country. Pick another one to compare.')}</p>`;
+  return tete+dev+cmp}
+function phraseX(a,b,unit){const r=a/b;if(r>=1.15)return L(`${mN(r,r<10?1:0)} fois plus${unit?' '+unit:''}`,`${mN(r,r<10?1:0)} times more${unit?' '+unit:''}`);if(r<=1/1.15)return L(`${mN(1/r,1/r<10?1:0)} fois moins${unit?' '+unit:''}`,`${mN(1/r,1/r<10?1:0)} times less${unit?' '+unit:''}`);return L(`à peu près autant${unit?' '+unit:''}`,`about as much${unit?' '+unit:''}`)}
+function barreC(t,a,b,na,nb,fmt,txt,inv){const mx=Math.max(Math.abs(a),Math.abs(b))||1,w=v=>Math.max(2,Math.abs(v)/mx*100);
+  return `<div class="mc-b"><p class="mc-bt">${t}</p><div class="mc-r"><span>${esc(na)}</span><div><i class="lui" style="width:${w(a)}%"></i></div><b>${fmt(a)}</b></div><div class="mc-r"><span>${L('Chez toi','Home')}</span><div><i class="toi" style="width:${w(b)}%"></i></div><b>${fmt(b)}</b></div><p class="mc-p">${txt}</p></div>`}
+function mondeSrc(){const F=fxTaux();return L(`Taux de change ${FXV?.live?'<b>en direct</b>, mis à jour le':'du'} ${dateFx(F.d)}${FXV?.live?'':' (ils se mettent à jour tout seuls quand le site est ouvert depuis GitHub)'}. Richesse, habitants et hausse des prix : Banque mondiale, dernière année connue. Habitants des États américains : 2018. Horaires de Bourse habituels, hors jours fériés. Ce sont des repères, pas des conseils financiers.`,
+  `Exchange rates ${FXV?.live?'<b>live</b>, updated':'from'} ${dateFx(F.d)}${FXV?.live?'':' (they update on their own when the site is opened from GitHub)'}. Wealth, population and price rises: World Bank, latest year available. US state populations: 2018. Usual trading hours, excluding public holidays. These are reference points, not financial advice.`)}
+function majFiche(){const z=$('#mc-s');if(z){z.innerHTML=mondeFiche();brancheMt()}}
+function brancheMt(){const i=$('#mc-mt');if(!i)return;i.addEventListener('input',()=>{const v=parseFloat(i.value.replace(/\s/g,'').replace(',','.'));if(!(v>=0))return;const f=finD();f.mt=v;sauve();const x=mTrouve(glPays),o=$('#mc-out');if(x&&o)o.textContent=fmtDev(fxConv(v,mMoi()[5],x.p[5]),x.p[5])})}
+function choisirP(k){const x=mTrouve(k);if(!x)return;glPays=k;glSel=null;majSelB();const ll=x.t==='etat'?x.e[3]:x.p[4];globe.versLL?.(ll[0],ll[1]);majFiche();
+  const z=$('#mc-s');if(z&&!REDUIT&&window.gsap)gsap.fromTo(z,{opacity:.4,y:8},{opacity:1,y:0,duration:.45,ease:'power2.out',clearProps:'transform,opacity'})}
+function paysPres(proj,x,y,ctr,dpr){let best=null,bd=26*dpr;for(const p of PAYS){const ll=[p[4][1],p[4][0]];if(d3.geoDistance(ll,ctr)>1.45)continue;const [px,py]=proj(ll),d=Math.hypot(px-x,py-y);if(d<bd){bd=d;best=p[0]}}return best}
+function mondeDess(ctx,proj,ctr,dpr,acc,R){const m=mMoi(),x=mTrouve(glPays),pt=(ll,col,lab,big)=>{const g=[ll[1],ll[0]];if(d3.geoDistance(g,ctr)>1.5)return;const [px,py]=proj(g);
+    ctx.beginPath();ctx.arc(px,py,(big?7:4)*dpr,0,7);ctx.strokeStyle=col;ctx.lineWidth=2*dpr;ctx.stroke();if(big){ctx.beginPath();ctx.arc(px,py,2.5*dpr,0,7);ctx.fillStyle=col;ctx.fill()}
+    ctx.font=`${big?600:500} ${(big?13:11)*dpr}px Inter,system-ui,sans-serif`;ctx.fillStyle=col;ctx.fillText(lab,px+10*dpr,py-6*dpr)};
+  if(m)pt(m[4],'rgba(255,255,255,.8)',L('Toi','You'),false);if(x)pt(x.t==='etat'?x.e[3]:x.p[4],acc,x.t==='etat'?eNom(x.e):pNom(x.p),true)}
+function mondeBranche(){fxCharge();brancheMt();const q=$('#mh-q'),r=$('#mh-r'),s=$('#mh-moi');if(!q)return;let act=-1,liste=[];
+  const montre=()=>{liste=mCherche(q.value);act=liste.length?0:-1;r.innerHTML=liste.length?liste.map((x,i)=>`<li role="option" id="mh-o${i}" data-k="${x.k}" class="${i===act?'on':''}"><i class="ph ph-${x.t==='etat'?'map-trifold':'flag'}"></i><span><b>${esc(x.n)}</b><small>${x.s}</small></span></li>`).join(''):(q.value.trim()?`<li class="vide">${L('Aucun résultat','No results')}</li>`:'');r.hidden=!r.innerHTML;q.setAttribute('aria-expanded',String(!r.hidden))};
+  const va=k=>{q.value='';r.hidden=true;q.setAttribute('aria-expanded','false');choisirP(k);q.blur()};
+  q.addEventListener('input',montre);q.addEventListener('focus',()=>q.value&&montre());
+  q.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(!liste.length)return;e.preventDefault();act=(act+(e.key==='ArrowDown'?1:-1)+liste.length)%liste.length;[...r.children].forEach((li,i)=>li.classList.toggle('on',i===act));q.setAttribute('aria-activedescendant','mh-o'+act)}
+    else if(e.key==='Enter'){e.preventDefault();if(liste[act])va(liste[act].k)}else if(e.key==='Escape'&&!r.hidden){e.stopPropagation();r.hidden=true}});
+  r.addEventListener('pointerdown',e=>{const li=e.target.closest('[data-k]');if(li){e.preventDefault();va(li.dataset.k)}});
+  q.addEventListener('blur',()=>setTimeout(()=>{r.hidden=true},150));
+  s.addEventListener('change',()=>{const f=finD();f.moi=s.value;sauve();majFiche()})}
+function finAide(){return `<div class="fin-aide" hidden><div><b>1</b><p>${L('<em>Note ce qui entre et sort</em> avec les boutons Dépense et Revenu. Chaque ligne va dans Transactions.','<em>Log money in and out</em> with the Expense and Income buttons. Each line goes into Transactions.')}</p></div>
+  <div><b>2</b><p>${L('<em>Fixe un budget</em> par catégorie. La jauge se remplit au fil du mois et prévient avant que tu dépasses.','<em>Set a budget</em> per category. The gauge fills up during the month and warns you before you go over.')}</p></div>
+  <div><b>3</b><p>${L('<em>Crée des objectifs d’épargne</em> et ajoute de l’argent quand tu peux. Patrimoine additionne tes comptes.','<em>Create savings goals</em> and add money when you can. Wealth adds up your accounts.')}</p></div>
+  <div><b>4</b><p>${L('<em>Tout reste sur ton appareil.</em> Le site n’est relié à aucune banque : rien n’est envoyé.','<em>Everything stays on your device.</em> The site isn’t linked to any bank: nothing is sent.')}</p></div></div>`}
+$('#appli').addEventListener('click',e=>{const b=e.target.closest('[data-fa="finAide"],[data-fa="mAide"],[data-fa="mVa"],[data-fa="mFerme"]');if(!b||!finMode)return;const a=b.dataset.fa;
+  if(a==='finAide'){const z=b.closest('.fin-demo')?.nextElementSibling;if(!z)return;const o=z.hidden;z.hidden=!o;b.setAttribute('aria-expanded',String(o));b.querySelector('i').className='ph ph-'+(o?'minus':'plus')}
+  else if(a==='mAide'){const f=finD(),z=$('.mh-ex');f.mAide=!f.mAide;sauve();if(z)z.hidden=!f.mAide;b.setAttribute('aria-expanded',String(!!f.mAide));b.querySelector('i').className='ph ph-'+(f.mAide?'minus':'plus')}
+  else if(a==='mVa')choisirP(b.dataset.k);
+  else if(a==='mFerme'){glPays=null;majFiche()}});
+document.addEventListener('pointerup',()=>{if(railLong)setTimeout(()=>{railLong=false},80)},true);
 
 /* =========================================================
    GRATITUDE : nuage de mots, moments, temps de calme
@@ -5225,7 +5404,7 @@ $('#appli').addEventListener('click',e=>{const b=e.target.closest('[data-fa="glV
 const GW=1000,GH=640,GEL=new Map();let grBoucle=null,grDrag=null,grLect=null,medS={run:false,el:0,t0:0,iv:null},grAudio=null;
 const GR_PAL=[['crepuscule',L('Crépuscule','Dusk')],['lavande',L('Lavande','Lavender')],['braise',L('Braise','Embers')]];
 const B_FORMES=[['tige',L('Pilier','Pillar')],['fine',L('Fine','Taper')],['pot',L('Pot','Jar')],['etoile',L('Étoilée','Starry')],['bulle',L('Bulles','Bubbles')],['basse',L('Large','Wide')]];
-const B_CIRE=['#F7E4EA','#FFF6EC','#F4C9D6','#E8D5F5','#CFE7F2','#D9C4A8','#2B2730'],B_HALO=['#FFB37A','#FFD58A','#FF9EC4','#C9A7FF','#9FE3FF','#FFFFFF'];
+const B_CIRE=['#F7E4EA','#FFF6EC','#F4C9D6','#E8D5F5','#CFE7F2','#D9C4A8','#2B2730'],B_HALO=['#FFB37A','#FFD58A','#FFC9A8','#FF9EC4','#E7B8FF','#C9A7FF','#9FE3FF','#B8F5DE','#FFFFFF'];
 const NIV=[0,10,30,60,120,240,420,700,1000];
 function graD(){if(D.grat&&D.grat.v===1){const G=D.grat;if(G.lay!==2){G.mots.forEach(m=>m.x=null);G.mots.forEach(m=>placeMot(G,m));G.lay=2;sauve()}return G}
   const auj=new Date(),j=n=>iso(agAjJ(auj,-n)),G=D.grat={v:1,lay:2,pal:'crepuscule',mots:[],notes:[],bougie:{forme:'tige',cire:'#F7E4EA',halo:'#FFB37A'},med:{dur:5,ses:[]}};
@@ -5263,20 +5442,24 @@ function bougieSVG(b,id){const c=b.cire,h=b.halo,u='b'+(id||uid('')).replace(/\W
   if(b.forme==='tige'){fy=112;corps=dess('M62 122 Q60 110 72 111 L128 106 Q140 106 139 117 L134 124 V258 H68 V124 Z')+`<path d="M70 118 Q100 124 132 114" stroke="#fff" stroke-opacity=".5" stroke-width="2" fill="none"/>`}
   else if(b.forme==='fine'){fy=96;corps=dess('M90 102 Q100 96 110 102 L113 258 H87 Z')}
   else if(b.forme==='basse'){fy=160;corps=dess('M46 172 Q46 160 100 160 Q154 160 154 172 V250 Q154 260 100 260 Q46 260 46 250 Z')+`<ellipse cx="100" cy="170" rx="50" ry="9" fill="#fff" opacity=".28"/>`}
-  else if(b.forme==='bulle'){fy=132;const R=[[0,0],[1,0],[2,0],[.5,.87],[1.5,.87],[0,1.74],[1,1.74],[2,1.74]].map(([x,y])=>[64+x*36,250-y*36]);
-    corps=R.concat([[100,154]]).map(([x,y])=>`<circle cx="${x}" cy="${y}" r="21" fill="${c}"/><circle cx="${x}" cy="${y}" r="21" fill="url(#${u}r)"/>`).join('');fy=140}
+  else if(b.forme==='bulle'){/* bougie bulles : un cube de 3 × 3 sphères, avec le dessus en perspective */
+    const sph=(x,y,r,o=1)=>`<g opacity="${o}"><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x}" cy="${y}" r="${r}" fill="url(#${u}r)"/><circle cx="${x}" cy="${y}" r="${r}" fill="#000" filter="url(#${u}g)" opacity=".12"/><ellipse cx="${x-r*.35}" cy="${y-r*.42}" rx="${r*.32}" ry="${r*.2}" fill="#fff" opacity=".55"/></g>`;
+    const fond=`<path d="M50 144 L72 126 H150 L150 236 L128 254 H50 Z" fill="${c}"/><path d="M50 144 L72 126 H150 L128 144 Z" fill="#fff" opacity=".22"/><path d="M128 144 L150 126 V236 L128 254 Z" fill="#000" opacity=".16"/>`;
+    const haut=[[83,135],[111,135],[139,135]].map(([x,y])=>sph(x,y,11.5,.92)).join('');
+    const face=[0,1,2].flatMap(r=>[0,1,2].map(k=>sph(63+k*26,157+r*32+(k===1?0:0),15))).join('');
+    corps=fond+haut+face+`<rect x="48" y="252" width="82" height="4" rx="2" fill="#000" opacity=".12"/>`;fy=134}
   else{fy=142;const verre=b.forme==='etoile';
     corps=`<rect x="50" y="118" width="100" height="140" rx="16" fill="${verre?`url(#${u}m)`:'rgba(255,255,255,.18)'}" stroke="rgba(255,255,255,.55)" stroke-width="2"/><ellipse cx="100" cy="146" rx="44" ry="7" fill="${c}"/><rect x="56" y="146" width="88" height="106" rx="10" fill="${c}" opacity="${verre?.25:.85}"/>
     ${verre?[[68,190],[122,170],[110,228],[78,236],[132,214]].map(([x,y],i)=>`<path transform="translate(${x} ${y}) scale(${i%2?.8:1})" d="M0-7 L2-2 7-2 3 1 5 7 0 3-5 7-3 1-7-2-2-2Z" fill="#fff" opacity=".9"/>`).join('')+`<rect x="58" y="124" width="8" height="128" rx="4" fill="#fff" opacity=".45"/>`
       :`<rect x="66" y="176" width="68" height="50" rx="4" fill="#FFF8F0" opacity=".92"/><rect x="78" y="190" width="44" height="3" rx="1.5" fill="#B9A39A"/><rect x="84" y="200" width="32" height="2" rx="1" fill="#CDBAB2"/><rect x="88" y="208" width="24" height="2" rx="1" fill="#CDBAB2"/><rect x="58" y="124" width="7" height="128" rx="3.5" fill="#fff" opacity=".35"/>`}`}
-  return `<svg class="bg-svg" viewBox="0 0 200 270" aria-hidden="true"><defs>${grain}${ombre}
+  return `<div class="bg-w" style="--h:${h};--hy:${((fy-30)/270*100).toFixed(1)}%"><div class="bg-ir" aria-hidden="true"><i></i><i></i><i></i><i></i></div><svg class="bg-svg" viewBox="0 0 200 270" aria-hidden="true"><defs>${grain}${ombre}
     <radialGradient id="${u}h"><stop offset="0" stop-color="${h}" stop-opacity=".75"/><stop offset=".45" stop-color="${h}" stop-opacity=".22"/><stop offset="1" stop-color="${h}" stop-opacity="0"/></radialGradient>
     <radialGradient id="${u}r" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></radialGradient>
     <linearGradient id="${u}m" x1="0" x2="1"><stop offset="0" stop-color="#8e8e96"/><stop offset=".25" stop-color="#f1f1f4"/><stop offset=".5" stop-color="#77777f"/><stop offset=".78" stop-color="#e2e2e8"/><stop offset="1" stop-color="#6c6c74"/></linearGradient>
     <linearGradient id="${u}f" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="${h}"/><stop offset="1" stop-color="${h}" stop-opacity=".2"/></linearGradient></defs>
     <circle class="bg-halo" cx="100" cy="${fy-34}" r="96" fill="url(#${u}h)"/>${corps}
     <line x1="100" y1="${fy+4}" x2="100" y2="${fy-8}" stroke="#2a2226" stroke-width="2.4" stroke-linecap="round"/>
-    <g class="bg-fl" style="transform-origin:100px ${fy-6}px"><path d="M100 ${fy-66} C116 ${fy-38} 118 ${fy-20} 100 ${fy-4} C82 ${fy-20} 84 ${fy-38} 100 ${fy-66}Z" fill="url(#${u}f)"/><path d="M100 ${fy-36} C106 ${fy-24} 106 ${fy-14} 100 ${fy-7} C94 ${fy-14} 94 ${fy-24} 100 ${fy-36}Z" fill="#fff"/></g></svg>`}
+    <g class="bg-fl" style="transform-origin:100px ${fy-6}px"><path d="M100 ${fy-66} C116 ${fy-38} 118 ${fy-20} 100 ${fy-4} C82 ${fy-20} 84 ${fy-38} 100 ${fy-66}Z" fill="url(#${u}f)"/><path d="M100 ${fy-36} C106 ${fy-24} 106 ${fy-14} 100 ${fy-7} C94 ${fy-14} 94 ${fy-24} 100 ${fy-36}Z" fill="#fff"/></g></svg></div>`}
 
 /* ---------- page ---------- */
 function niveau(tot){let n=1;NIV.forEach((s,i)=>{if(tot>=s)n=i+1});return n}
@@ -5285,7 +5468,7 @@ function rendGrat(){const G=graD(),ex=G.mots.some(m=>m.ex)||G.notes.some(n=>n.ex
   $('#ap-in').innerHTML=`<div class="grat">
     <header class="ap-tete"><div><p class="surt">${L('Gratitude','Gratitude')}</p><h1>${L('Ce qui te fait du bien','What makes you feel good')}</h1></div></header>
     ${ex?`<div class="demo-b"><i class="ph ph-info"></i><span>${L('Ce sont des exemples. Ajoute tes propres mots et moments, puis efface-les.','These are examples. Add your own words and moments, then clear them.')}</span><button class="pilule" data-ga="grX"><i class="ph ph-eraser"></i>${L('Effacer les exemples','Clear the examples')}</button></div>`:''}
-    <section class="gr-nuage" id="gr-nuage"><svg id="gr-svg" viewBox="0 0 ${GW} ${GH}" preserveAspectRatio="xMidYMid meet"><g class="gr-mots">${G.mots.map(motSVG).join('')}</g></svg>
+    <section class="gr-nuage" id="gr-nuage"><div id="gr-svg"><div class="gr-mots">${G.mots.map(motSVG).join('')}</div></div>
       <div class="gr-n"><b>${G.mots.length}</b> ${L(G.mots.length>1?'mots':'mot',G.mots.length>1?'words':'word')} · <b>${nb}</b> ${L(nb>1?'mercis':'merci',nb>1?'thanks':'thank')}</div>
       ${G.mots.length?'':`<p class="gr-vide">${L('Ton nuage est vide. Écris un premier mot en bas.','Your cloud is empty. Write a first word below.')}</p>`}
       <form class="gr-ajout" id="gr-ajout"><i class="ph ph-hand-heart"></i><input name="t" maxlength="28" autocomplete="off" placeholder="${L('Pour quoi dis-tu merci aujourd’hui ?','What are you thankful for today?')}" aria-label="${L('Ajouter un mot','Add a word')}"><button class="pilule rond plein" aria-label="${L('Ajouter','Add')}"><i class="ph ph-plus"></i></button></form>
@@ -5307,31 +5490,36 @@ function rendGrat(){const G=graD(),ex=G.mots.some(m=>m.ex)||G.notes.some(n=>n.ex
         <div class="gc-st"><div><small>${L('Niveau','Level')}</small><b>${niv}<span>/9</span></b></div><div><small>${L('Cette semaine','This week')}</small><b>${minSem}<span> min</span></b></div><div><small>${L('Au total','In total')}</small><b>${tot}<span> min</span></b></div></div>
         <p class="note">${prochain?L(`Encore ${prochain-tot} min pour passer au niveau ${niv+1}.`,`${prochain-tot} more min to reach level ${niv+1}.`):L('Tu as atteint le dernier niveau. Bravo.','You reached the last level. Well done.')}</p></div></section></div>`;
   arcMed();grDemarre();if(!REDUIT&&window.gsap){gsap.fromTo('#ap-in .gn,#ap-in .gr-calme',{opacity:0,y:30},{opacity:1,y:0,duration:.7,ease:'power3.out',stagger:.06,delay:.2,clearProps:'transform,opacity'});
-    gsap.fromTo('#gr-svg .gi',{opacity:0,scale:.6},{opacity:1,scale:1,duration:1,ease:'power3.out',stagger:.025,transformOrigin:'50% 50%',clearProps:'opacity,transform'})}
+    gsap.fromTo('#gr-svg .gi',{opacity:0,scale:.6},{opacity:1,scale:1,duration:1.2,ease:'power3.out',stagger:.03,transformOrigin:'50% 100%',clearProps:'opacity,transform'})}
   if(medS.run)majMed()}
-function motSVG(m){const f=fsMot(m.n);return `<g class="gm ${m.n<2?'pt':''}" data-id="${m.id}" transform="translate(${m.x} ${m.y})" tabindex="0"><g class="gi"><text y="${-(rDot(m.n)+9)}" font-size="${f.toFixed(1)}" text-anchor="middle">${esc(upMot(m.t))}</text><circle r="${rDot(m.n)}"/></g></g>`}
-function grDemarre(){cancelAnimationFrame(grBoucle);const svg=$('#gr-svg');if(!svg)return;const G=graD();
-  const pos=t=>G.mots.map(m=>{const h=hashN(m.id),a=REDUIT||grDrag?.m===m?0:1;return [m,m.x+Math.sin(t*.00018*(1+h%5/10)+h)*18*a,m.y+Math.cos(t*.00015*(1+h%7/10)+h/3)*12*a]});
-  const tour=t=>{if(!document.body.contains(svg)||vueA!=='gratitude')return;pos(t).forEach(([m,x,y])=>{let el=GEL.get(m.id);if(!el||!el.isConnected){el=svg.querySelector(`[data-id="${m.id}"]`);if(el)GEL.set(m.id,el)}if(el)el.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`)});
-    if(!REDUIT)grBoucle=requestAnimationFrame(tour)};
-  GEL.clear();tour(performance.now())}
+function motSVG(m){const f=fsMot(m.n),r=rDot(m.n);return `<div class="gm ${m.n<2?'pt':''}" data-id="${m.id}" tabindex="0" style="left:${(m.x/GW*100).toFixed(2)}%;top:${(m.y/GH*100).toFixed(2)}%"><div class="gi" style="--r:${r}px"><span class="gt" style="font-size:${f.toFixed(1)}px">${esc(upMot(m.t))}</span><i class="gd"></i></div></div>`}
+function grDemarre(){cancelAnimationFrame(grBoucle);const z=$('#gr-svg');if(!z)return;const G=graD();
+  /* dérive douce : trois ondes lentes superposées par axe, sans à-coups, sur la carte graphique */
+  const P=new Map(G.mots.map(m=>{const h=hashN(m.id);return [m.id,[h%997/997*6.28,h%613/613*6.28,h%389/389*6.28,.55+h%7/14,.5+h%5/12]]}));
+  const tour=t=>{if(!document.body.contains(z)||vueA!=='gratitude')return;const s=t/1000;
+    for(const m of G.mots){let el=GEL.get(m.id);if(!el||!el.isConnected){el=z.querySelector(`[data-id="${m.id}"]`);if(!el)continue;GEL.set(m.id,el)}
+      if(grDrag?.m===m)continue;const p=P.get(m.id)||(P.set(m.id,[1,2,3,.6,.6]),P.get(m.id)),v=p[3]*.16,w=p[4]*.16;
+      const dx=Math.sin(s*v+p[0])*14+Math.sin(s*v*2.3+p[1])*5+Math.sin(s*v*.41+p[2])*9,dy=Math.cos(s*w+p[1])*9+Math.sin(s*w*1.9+p[2])*4+Math.cos(s*w*.37+p[0])*7;
+      el.style.transform=`translate3d(${dx.toFixed(2)}px,${dy.toFixed(2)}px,0)`}
+    grBoucle=requestAnimationFrame(tour)};
+  GEL.clear();if(REDUIT){z.querySelectorAll('.gm').forEach(e=>e.style.transform='');return}grBoucle=requestAnimationFrame(tour)}
 /* glisser un mot */
-$('#appli').addEventListener('pointerdown',e=>{const t=e.target.closest('#gr-svg .gm');if(!t)return;const G=graD(),m=G.mots.find(x=>x.id===t.dataset.id);if(!m)return;const svg=$('#gr-svg'),inv=svg.getScreenCTM().inverse(),pt=(ev)=>{const p=new DOMPoint(ev.clientX,ev.clientY).matrixTransform(inv);return [p.x,p.y]};
+$('#appli').addEventListener('pointerdown',e=>{const t=e.target.closest('#gr-svg .gm');if(!t)return;const G=graD(),m=G.mots.find(x=>x.id===t.dataset.id);if(!m)return;const zr=$('#gr-svg').getBoundingClientRect(),pt=(ev)=>[(ev.clientX-zr.left)/zr.width*GW,(ev.clientY-zr.top)/zr.height*GH];
   const [sx,sy]=pt(e),ox=m.x,oy=m.y;grDrag={m,bouge:false};t.setPointerCapture(e.pointerId);t.classList.add('tenu');
-  const mv=ev=>{const [x,y]=pt(ev);if(Math.hypot(x-sx,y-sy)>5)grDrag.bouge=true;if(grDrag.bouge){m.x=Math.max(40,Math.min(GW-40,ox+x-sx));m.y=Math.max(30,Math.min(GH-60,oy+y-sy));if(REDUIT)t.setAttribute('transform',`translate(${m.x} ${m.y})`)}};
+  const mv=ev=>{const [x,y]=pt(ev);if(Math.hypot(x-sx,y-sy)>5)grDrag.bouge=true;if(grDrag.bouge){m.x=Math.max(40,Math.min(GW-40,ox+x-sx));m.y=Math.max(30,Math.min(GH-60,oy+y-sy));t.style.left=(m.x/GW*100).toFixed(2)+'%';t.style.top=(m.y/GH*100).toFixed(2)+'%'}};
   const up=()=>{t.removeEventListener('pointermove',mv);t.classList.remove('tenu');const b=grDrag.bouge;grDrag=null;m.x=Math.round(m.x);m.y=Math.round(m.y);if(b){sauve();if(REDUIT)grDemarre()}else popMot(t,m)};
   t.addEventListener('pointermove',mv);t.addEventListener('pointerup',up,{once:true});t.addEventListener('pointercancel',up,{once:true})});
 function popMot(el,m){const G=graD(),h=()=>`<h4>${esc(m.t)}</h4><p>${L(`Tu as dit merci pour ça <b>${m.n} fois</b>.`,`You said thanks for this <b>${m.n} time${m.n>1?'s':''}</b>.`)}${m.d?.length?' '+L('Dernière fois','Last time')+DP+deIso(m.d[m.d.length-1]).toLocaleDateString(LOC,{day:'numeric',month:'long'})+'.':''}</p><div class="pop-a"><button class="pilule plein" data-x="plus"><i class="ph ph-plus"></i>${L('Merci encore','Thanks again')}</button><button class="pilule" data-x="moins" ${m.n<2?'disabled':''}><i class="ph ph-minus"></i></button><button class="pilule" data-x="suppr"><i class="ph ph-trash-simple"></i>${L('Retirer','Remove')}</button></div>`;
   ouvrePop(el,h(),e=>{const b=e.target.closest('[data-x]');if(!b)return;const x=b.dataset.x;
     if(x==='suppr'){fermePop();const i=G.mots.indexOf(m);G.mots.splice(i,1);sauve();rendGrat();annuler(L('Mot retiré','Word removed'),()=>{G.mots.splice(i,0,m);sauve();rendGrat()});return}
     if(x==='plus'){m.n++;(m.d=m.d||[]).push(iso(new Date()));delete m.ex;cocheHab('hGra')}else{m.n--;m.d?.pop()}sauve();majMot(m);pop.innerHTML=h()})}
-function majMot(m){const el=$(`#gr-svg [data-id="${m.id}"]`);if(!el)return;const tx=el.querySelector('text'),ci=el.querySelector('circle');tx.setAttribute('font-size',fsMot(m.n).toFixed(1));tx.setAttribute('y',-(rDot(m.n)+9));ci.setAttribute('r',rDot(m.n));el.classList.toggle('pt',m.n<2);if(!REDUIT&&window.gsap)gsap.fromTo(el.querySelector('.gi'),{scale:1.35},{scale:1,duration:.8,ease:'elastic.out(1,.5)',transformOrigin:'50% 50%',transformBox:'fill-box'});
+function majMot(m){const el=$(`#gr-svg [data-id="${m.id}"]`);if(!el)return;el.querySelector('.gt').style.fontSize=fsMot(m.n).toFixed(1)+'px';el.querySelector('.gi').style.setProperty('--r',rDot(m.n)+'px');el.classList.toggle('pt',m.n<2);if(!REDUIT&&window.gsap)gsap.fromTo(el.querySelector('.gi'),{scale:1.35},{scale:1,duration:.8,ease:'elastic.out(1,.5)',transformOrigin:'50% 100%'});
   const G=graD(),nb=G.mots.reduce((s,x)=>s+x.n,0),z=$('.gr-n');if(z)z.innerHTML=`<b>${G.mots.length}</b> ${L(G.mots.length>1?'mots':'mot',G.mots.length>1?'words':'word')} · <b>${nb}</b> ${L(nb>1?'mercis':'merci',nb>1?'thanks':'thank')}`}
 $('#appli').addEventListener('submit',e=>{const f=e.target.closest('#gr-ajout');if(!f)return;e.preventDefault();const t=f.t.value.trim().replace(/\s+/g,' ');if(!t)return f.t.focus();const G=graD(),k=norm(t);
   let m=G.mots.find(x=>norm(x.t)===k);cocheHab('hGra');f.t.value='';
   if(m){m.n++;(m.d=m.d||[]).push(iso(new Date()));delete m.ex;sauve();majMot(m);toast(L(`« ${m.t} » grandit`,`“${m.t}” grows`))}
   else{m={id:uid('m'),t,n:1,d:[iso(new Date())]};placeMot(G,m);G.mots.push(m);sauve();const g=$('#gr-svg .gr-mots');g.insertAdjacentHTML('beforeend',motSVG(m));$('.gr-vide')?.remove();majMot(m);
-    const el=g.lastElementChild;if(!REDUIT&&window.gsap)gsap.fromTo(el.querySelector('.gi'),{opacity:0,scale:2.4},{opacity:1,scale:1,duration:1.2,ease:'power3.out',transformOrigin:'50% 50%',transformBox:'fill-box'});el.classList.add('neuf');setTimeout(()=>el.classList.remove('neuf'),2600);if(REDUIT)grDemarre()}
+    const el=g.lastElementChild;if(!REDUIT&&window.gsap)gsap.fromTo(el.querySelector('.gi'),{opacity:0,scale:2.4},{opacity:1,scale:1,duration:1.2,ease:'power3.out',transformOrigin:'50% 100%'});el.classList.add('neuf');setTimeout(()=>el.classList.remove('neuf'),2600);if(REDUIT)grDemarre()}
   etincelles(f.querySelector('button'));setTimeout(()=>f.t.focus(),30)});
 
 /* ---------- lecture d'un moment ---------- */
@@ -5406,32 +5594,87 @@ function formBougie(){const G=graD(),v={...G.bougie},sw=(n,l,cur)=>`<input type=
     ok:f=>{G.bougie={forme:f.forme.value,cire:f.cire.value,halo:f.halo.value};sauve();const z=$('#gc-b');if(z){z.innerHTML=bougieSVG(G.bougie,'carte');if(!REDUIT&&window.gsap)gsap.fromTo(z,{scale:.85,opacity:.4},{scale:1,opacity:1,duration:.7,ease:'back.out(1.6)'})}toast(L('Bougie allumée','Candle lit'))}})}
 
 /* ---------- sommeil : estimation selon ce qu'on a fait ---------- */
-let esDer=null;
-function somCat(){return [['caf','Pas de café après 14 h','No caffeine after 2 pm',25],['reveil','Même heure de réveil','Same wake-up time',15],['ecran','Pas d’écran 30 min avant de dormir','No screens 30 min before bed',10],
-  ['sport','Du sport dans la journée','Exercise during the day',15],['jour','Lumière du jour le matin','Morning daylight',10],['lire','Lecture avant de dormir','Reading before bed',10],['chambre','Chambre fraîche et sombre','Cool, dark bedroom',10],
-  ['cafsoir','Café ou thé après 16 h','Coffee or tea after 4 pm',-30],['alcool','Alcool le soir','Alcohol in the evening',-20],['sieste','Sieste de plus de 30 min','Nap longer than 30 min',-15],
-  ['repas','Gros repas tard le soir','Big late dinner',-15],['tel','Téléphone au lit','Phone in bed',-15],['stress','Journée très stressante','Very stressful day',-15]]}
-function esDevine(t){const n=norm(t),c=somCat().find(x=>norm(x[1])===n||norm(x[2])===n);if(c)return c[3];
-  const neg=/alcool|alcohol|vin\b|wine|biere|beer|sieste|nap|ecran|screen|telephone|phone|cafe|coffee|caffeine|the\b|tea\b|energy|sucre|sugar|repas|dinner|meal|stress|tard|late|nuit blanche/,pos=/sport|exercice|exercise|marche|walk|yoga|lecture|lire|read|meditation|respir|breath|bain|bath|douche|shower|lumiere|light|soleil|sun|reveil|wake|chambre|bedroom|routine|tisane|herbal/,non=/\b(pas|no|sans|without|avoid|evit|eviter|zero|aucun)\b/;
-  if(neg.test(n))return non.test(n)?15:-15;if(pos.test(n))return 10;return 0}
-const esFmt=e=>e>0?`+${e} min`:e<0?`−${-e} min`:'±0';
+let esDer=null,esTout=false;
+/* [clé, fr, en, effet en minutes, type horaire, heure par défaut] — effets moyens tirés d'études sur le sommeil */
+function somCat(){return [
+  ['caf','Pas de café après 14 h','No caffeine after 2 pm',25],['reveil','Même heure de réveil','Same wake-up time',15],['couche','Même heure de coucher','Same bedtime',15],
+  ['ecran','Pas d’écran 30 min avant de dormir','No screens 30 min before bed',10],['sport','Sport','Exercise',15,'sport','18:00'],['jour','Lumière du jour le matin','Morning daylight',10,'lum','08:30'],
+  ['lire','Lecture avant de dormir','Reading before bed',10],['chambre','Chambre fraîche et sombre','Cool, dark bedroom',10],['respi','Méditation ou respiration','Meditation or breathing',10],
+  ['bain','Bain ou douche chaude','Warm bath or shower',10,'bain','21:30'],['marche','Marche dehors','Walk outside',10,'lum','12:30'],['tisane','Tisane le soir','Herbal tea in the evening',5],
+  ['cafe','Café ou thé','Coffee or tea',-20,'caf','16:00'],['energie','Boisson énergisante','Energy drink',-30,'caf2','15:00'],['alcool','Alcool','Alcohol',-20,'alcool','21:00'],
+  ['repas','Gros repas','Big meal',-15,'repas','21:30'],['sieste','Sieste','Nap',-15,'sieste','15:30'],['ecranlit','Téléphone au lit','Phone in bed',-15],
+  ['stress','Journée très stressante','Very stressful day',-15],['travail','Travail tard le soir','Working late',-15],['sucre','Sucré le soir','Sweets in the evening',-5],
+  ['tabac','Cigarette le soir','Cigarette in the evening',-10],['bruit','Bruit ou lumière dans la chambre','Noise or light in the bedroom',-15],['tardsport','Sport intense juste avant de dormir','Hard workout right before bed',-10]]}
+const somK=k=>somCat().find(x=>x[0]===k);
+function esDevine(t){const n=norm(t),c=somCat().find(x=>norm(x[1])===n||norm(x[2])===n);if(c)return c[3];const g=esGuess(t);return g?g[3]:0}
+/* devine le type d'une activité tapée à la main : renvoie une ligne du catalogue (ou null) */
+function esGuess(t){const n=norm(t),non=/\b(pas|no|sans|without|avoid|evit\w*|zero|aucun\w*|stop)\b/.test(n);
+  const R=[[/energ|red bull|monster/,'energie'],[/cafe|coffee|caffeine|cafeine|\bthe\b|\btea\b|expresso|espresso|cola|matcha/,'cafe'],[/alcool|alcohol|\bvin\b|wine|biere|beer|cocktail|whisky|vodka|apero/,'alcool'],
+    [/sieste|nap\b|napping/,'sieste'],[/repas|diner|dinner|meal|pizza|burger|fast.?food|manger tard|eat late/,'repas'],[/sport|muscu|gym|course|running|run\b|velo|bike|cycling|natation|swim|foot|tennis|basket|fitness|crossfit|hiit|danse|dance/,'sport'],
+    [/marche|walk|promenade|balade/,'marche'],[/soleil|sun|lumiere du jour|daylight|dehors|outside/,'jour'],[/bain|bath|douche|shower|sauna/,'bain'],[/medit|respir|breath|yoga|relax|etire|stretch/,'respi'],
+    [/lecture|lire|livre|\bread|book/,'lire'],[/tisane|camomille|chamomile|herbal|verveine|infusion/,'tisane'],[/telephone|phone|ecran|screen|tiktok|instagram|reseaux|social|serie|netflix|jeu video|video game|tv\b|tele/,'ecranlit'],
+    [/stress|angoiss|anxi|dispute|argument/,'stress'],[/travail|work|boulot|devoirs|homework|revis/,'travail'],[/sucre|sugar|chocolat|chocolate|bonbon|candy|gateau|cake|dessert/,'sucre'],
+    [/cigarette|tabac|nicotine|smok|vape|fumer/,'tabac'],[/bruit|noise|lumiere|light/,'bruit'],[/reveil|wake/,'reveil'],[/coucher|bedtime|au lit tot/,'couche']];
+  const hit=R.find(([re])=>re.test(n));if(!hit)return null;const c=somK(hit[1]);
+  if(non){if(c[3]<0)return [c[0]+'-non',c[1],c[2],Math.round(-c[3]*.8)];if(c[0]==='ecranlit')return somK('ecran')}return c}
+const heureTxt=t=>{const m=norm(t).match(/(\d{1,2})\s*(?:h|:)\s*(\d{2})?|(\d{1,2})\s*(am|pm)/);if(!m)return null;let h=+(m[1]||m[3]),mn=+(m[2]||0);if(m[4]==='pm'&&h<12)h+=12;if(h>23||mn>59)return null;return `${pad(h)}:${pad(mn)}`};
+/* type horaire d'un élément */
+const esType=x=>{const c=x.k&&somK(x.k);return c?.[4]||null};
+/* heure de coucher habituelle : moyenne des 7 dernières nuits notées */
+function esCoucher(s){const d0=deIso(s),v=[];for(let i=0;i<8;i++){const x=logL(iso(agAjJ(d0,-i)));if(x?.dodo?.c){let m=hm(x.dodo.c);if(m<12*60)m+=1440;v.push(m)}}
+  return v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):23*60}
+/* effet (en minutes) d'une activité faite à une heure donnée, selon l'écart avec le coucher */
+function esHoraire(ty,t,bed){let m=hm(t);if(m<5*60)m+=1440;const g=Math.max(0,(bed-m)/60);
+  switch(ty){case 'caf':case 'caf2':{const k=ty==='caf2'?1.5:1,v=-60*k*Math.pow(2,-g/5);return v>-5?0:Math.max(-90,Math.round(v/5)*5)}
+    case 'alcool':return g<1?-30:g<3?-25:g<5?-15:-5;
+    case 'sport':return g<1?-10:g<2?0:g<4?10:15;
+    case 'repas':return g<1?-25:g<2?-15:g<3?-5:0;
+    case 'sieste':return g<6?-30:g<8?-15:-5;
+    case 'bain':return g<.75?0:g<=2.5?10:0;
+    case 'lum':return m<=10*60?10:m<=13*60?5:0}return 0}
+function esEff(x,l,s){const ty=esType(x);if(x.man!=null)return x.man;if(ty){const t=(l.rh&&l.rh[x.id])||x.h||somK(x.k)[5];return esHoraire(ty,t,esCoucher(s))}return x.e||0}
+const esFmt=e=>{const a=Math.abs(e),t=a>=60?`${Math.floor(a/60)} h${a%60?' '+pad(a%60):''}`:`${a} min`;return e>0?`+${t}`:e<0?`−${t}`:'±0'};
 const hmin=h=>{const m=Math.round(h*60);return `${Math.floor(m/60)} h ${String(m%60).padStart(2,'0')}`};
+const hLib=t=>{const [h,m]=t.split(':');return LG==='fr'?`${+h} h${m!=='00'?' '+m:''}`:new Date(2000,0,1,+h,+m).toLocaleTimeString('en-US',{hour:'numeric',minute:m!=='00'?'2-digit':undefined})};
 function esDodo(s){const V=vieD(),l=logL(s)||{},d0=deIso(s),n=[];for(let i=0;i<7;i++){const x=logL(iso(agAjJ(d0,-i)));if(x?.dodo)n.push(dureeDodo(x.dodo)/60)}
-  const [o1,o2]=V.dodoObj,base=n.length?n.reduce((a,b)=>a+b,0)/n.length:(o1+o2)/2,act=V.regles.filter(r=>l.r&&l.r[r.id]),eff=act.reduce((a,r)=>a+(r.e||0),0);
+  const [o1,o2]=V.dodoObj,base=n.length?n.reduce((a,b)=>a+b,0)/n.length:(o1+o2)/2,act=V.regles.filter(r=>l.r&&l.r[r.id]),eff=act.reduce((a,r)=>a+esEff(r,l,s),0);
   return {base,eff,est:Math.max(3,Math.min(11,base+eff/60)),nb:n.length,act}}
-function esBarre(E,o1,o2){const p=h=>(Math.max(3,Math.min(11,h))-3)/8*100,z=[[3,5,'court',L('Court','Short')],[5,o1,'juste',L('Un peu juste','A bit short')],[o1,o2,'ideal',L('Idéal','Ideal')],[o2,11,'long',L('Long','Long')]].filter(x=>x[1]>x[0]);
-  const de=esDer==null?E.est:esDer,q=E.est<5?L('court','short'):E.est<o1?L('un peu juste','a bit short'):E.est<=o2?L('idéal','ideal'):L('long','long');
-  return `<div class="es"><div class="es-t"><span>${L('Estimation pour cette nuit','Estimate for tonight')}</span><b>≈ ${hmin(E.est)}</b>${E.eff?`<em class="${E.eff>0?'up':'dn'}">${esFmt(E.eff)}</em>`:''}</div>
-    <div class="es-b">${z.map(([a,b,k])=>`<i class="${k}" style="left:${p(a)}%;width:${p(b)-p(a)}%"></i>`).join('')}<span class="es-m" data-f="${p(de)}" data-t="${p(E.est)}" style="left:${p(de)}%"></span></div>
-    <div class="es-z">${z.map(([a,b,,n])=>`<span style="left:${(p(a)+p(b))/2}%">${n}</span>`).join('')}</div>
-    <p class="note">${E.act.length?L(`Ta nuit s’annonce <b>${q}</b>. `,`Your night looks <b>${q}</b>. `):''}${E.nb?L(`Calculé à partir de ta moyenne des ${E.nb} dernières nuits (${hmin(E.base)})`,`Based on your average of the last ${E.nb} nights (${hmin(E.base)})`):L(`Calculé à partir de ton objectif (${hmin(E.base)})`,`Based on your goal (${hmin(E.base)})`)}${E.act.length?L(', plus ce que tu as coché.',', plus what you ticked.'):L('. Coche ce que tu as fait aujourd’hui pour l’ajuster.','. Tick what you did today to adjust it.')} ${L('Effets moyens tirés d’études sur le sommeil, pas un avis médical.','Average effects from sleep studies, not medical advice.')}</p></div>`}
-function esSugg(r){const deja=new Set(r.map(x=>norm(x.t))),l=somCat().filter(x=>!deja.has(norm(x[1]))&&!deja.has(norm(x[2]))).slice(0,5);if(!l.length)return '';
-  return `<div class="es-s"><span>${L('Suggestions','Suggestions')}</span>${l.map(x=>`<button data-a="regleS" data-k="${x[0]}" class="${x[3]>0?'up':'dn'}"><i class="ph ph-plus"></i>${esc(L(x[1],x[2]))} <b>${esFmt(x[3])}</b></button>`).join('')}</div>`}
-function esAnime(){const m=$('#m-dodo .es-m');if(!m)return;const t=+m.dataset.t;esDer=(t/100)*8+3;if(REDUIT||+m.dataset.f===t){m.style.left=t+'%';return}requestAnimationFrame(()=>requestAnimationFrame(()=>m.style.left=t+'%'))}
-$('#appli').addEventListener('click',e=>{const b=e.target.closest('[data-a="regleE"],[data-a="regleS"]');if(!b)return;e.stopPropagation();const V=vieD();
-  if(b.dataset.a==='regleS'){const x=somCat().find(y=>y[0]===b.dataset.k);if(!x)return;V.regles.push({id:uid('r'),t:L(x[1],x[2]),e:x[3]});sauve();return majMod('dodo')}
-  const r=V.regles.find(x=>x.id===b.dataset.id);if(!r)return;popNombre(b,esc(r.t),L('Effet estimé sur ta nuit, en minutes','Estimated effect on your night, in minutes'),()=>r.e||0,v=>{r.e=v;sauve();majMod('dodo')},5,-90,90)},true);
-{const V=vieD();let ch=false;V.regles.forEach(r=>{if(r.e==null){r.e=esDevine(r.t);ch=true}});if(ch)sauve()}
+/* une ligne de la liste */
+function esLi(x,l,s){const on=l.r&&l.r[x.id],ty=esType(x),e=esEff(x,l,s),t=ty?((l.rh&&l.rh[x.id])||x.h||somK(x.k)[5]):null;
+  return `<li class="${on?'fait':''}"><button class="rc ${on?'on':''}" data-a="regle" data-id="${x.id}" aria-label="${esc(x.t)}"><i class="ph-bold ph-check"></i></button><span>${esc(x.t)}${ty&&on?`<small class="es-h">${L('à','at')} ${hLib(t)}</small>`:''}</span><button class="es-e ${e>0?'up':e<0?'dn':''}" data-a="regleE" data-id="${x.id}" aria-label="${L('Effet sur ta nuit, touche pour régler','Effect on your night, tap to adjust')}">${ty?'<i class="ph ph-clock"></i>':''}${esFmt(e)}</button><button class="x" data-a="regleX" data-id="${x.id}" aria-label="${L('Supprimer','Delete')}"><i class="ph ph-x"></i></button></li>`}
+function esSugg(r){const deja=new Set(r.map(x=>x.k).filter(Boolean)),dejaT=new Set(r.map(x=>norm(x.t)));const l=somCat().filter(x=>!deja.has(x[0])&&!dejaT.has(norm(x[1]))&&!dejaT.has(norm(x[2])));if(!l.length)return '';const vis=esTout?l:l.slice(0,6);
+  return `<div class="es-s"><span>${L('Idées','Ideas')}</span>${vis.map(x=>`<button data-a="regleS" data-k="${x[0]}" class="${x[3]>0?'up':'dn'}"><i class="ph ph-plus"></i>${esc(L(x[1],x[2]))}${x[4]?' <i class="ph ph-clock" aria-label="'+L('selon l’heure','depends on the time')+'"></i>':''}</button>`).join('')}${l.length>6?`<button class="es-plus" data-a="regleT">${esTout?L('Moins','Less'):L(`+ ${l.length-6} autres`,`+ ${l.length-6} more`)}</button>`:''}</div>`}
+/* fenêtre de réglage : heure (si l'activité en dépend) et effet */
+function esPop(b,x){const V=vieD(),s=iso(jRef),l=logJ(),ty=esType(x),bed=esCoucher(s);
+  const h=()=>{const t=ty?((l.rh&&l.rh[x.id])||x.h||somK(x.k)[5]):null,auto=ty?esHoraire(ty,t,bed):(x.e0??x.e??0),e=x.man!=null?x.man:ty?auto:(x.e||0);
+    let g='';if(ty){let m=hm(t);if(m<5*60)m+=1440;const gg=Math.max(0,(bed-m)/60);g=L(`soit ${hmin(gg)} avant ton coucher habituel (${hLib(mh(bed%1440))})`,`that’s ${hmin(gg)} before your usual bedtime (${hLib(mh(bed%1440))})`)}
+    return `<h4>${esc(x.t)}</h4>${ty?`<label class="es-pl">${L('À quelle heure ?','At what time?')}<input type="time" id="es-t" value="${t}"></label><p class="es-pn">${g}. ${L('Effet estimé','Estimated effect')} : <b>${esFmt(auto)}</b>.</p>`:''}
+      <p class="es-pl">${L('Effet sur ta nuit','Effect on your night')}${x.man!=null||!ty?'':` <small>(${L('automatique','automatic')})</small>`}</p>
+      <div class="es-v"><button class="rnd" data-x="-5" aria-label="−5 min"><i class="ph ph-minus"></i></button><label class="es-in"><input id="es-n" type="number" inputmode="numeric" step="1" min="-240" max="240" value="${e}"><span>min</span></label><button class="rnd" data-x="5" aria-label="+5 min"><i class="ph ph-plus"></i></button></div>
+      <div class="es-q">${[-60,-30,-15,15,30,60].map(v=>`<button data-x="=${v}">${esFmt(v)}</button>`).join('')}</div>
+      ${ty&&x.man!=null?`<button class="pilule es-auto" data-x="auto"><i class="ph ph-arrow-counter-clockwise"></i>${L('Revenir au calcul automatique','Back to automatic')}</button>`:''}
+      <p class="note">${L('Moyennes tirées d’études sur le sommeil. Si ça ne te correspond pas, mets ta propre valeur, à la minute près.','Averages from sleep studies. If it doesn’t fit you, set your own value, to the minute.')}</p>`};
+  const maj=()=>{sauve();majMod('dodo')};
+  const lie=()=>{const ti=pop.querySelector('#es-t'),ni=pop.querySelector('#es-n');
+    ti?.addEventListener('change',()=>{if(!ti.value)return;l.rh=l.rh||{};l.rh[x.id]=ti.value;x.h=ti.value;maj();pop.innerHTML=h();lie()});
+    ni?.addEventListener('change',()=>{const v=Math.round(+ni.value);if(!isFinite(v))return;const c=Math.max(-240,Math.min(240,v));if(ty)x.man=c;else x.e=c;maj();pop.innerHTML=h();lie()})};
+  ouvrePop(b,h(),e=>{const k=e.target.closest('[data-x]')?.dataset.x;if(!k)return;const cur=x.man!=null?x.man:ty?esEff({...x,man:undefined},l,s):(x.e||0);
+    let v=k==='auto'?null:k[0]==='='?+k.slice(1):Math.max(-240,Math.min(240,cur+(+k)));if(ty){if(v==null)delete x.man;else x.man=v}else x.e=v??0;maj();pop.innerHTML=h();lie()});lie()}
+function esAnime(){}
+$('#appli').addEventListener('click',e=>{const b=e.target.closest('[data-a="regleE"],[data-a="regleS"],[data-a="regleT"],[data-a="dodoSt"]');if(!b)return;e.stopPropagation();const V=vieD();if(b.dataset.a==='dodoSt')return dodoStyle(b);
+  if(b.dataset.a==='regleT'){esTout=!esTout;return majMod('dodo')}
+  if(b.dataset.a==='regleS'){const x=somK(b.dataset.k);if(!x)return;const r={id:uid('r'),t:L(x[1],x[2]),e:x[3],k:x[0]};V.regles.push(r);sauve();return majMod('dodo')}
+  const r=V.regles.find(x=>x.id===b.dataset.id);if(r)esPop(b,r)},true);
+/* nouvelle activité tapée : on devine son type et son heure */
+function esNouv(t){const g=esGuess(t),h=heureTxt(t),r={id:uid('r'),t,e:g?g[3]:0};if(g&&somK(g[0])){r.k=g[0];if(h&&g[4])r.h=h}return r}
+{const V=vieD();let ch=false;V.regles.forEach(r=>{if(r.k==null){const c=somCat().find(x=>norm(x[1])===norm(r.t)||norm(x[2])===norm(r.t));if(c){r.k=c[0];ch=true}}if(r.e==null){r.e=esDevine(r.t);ch=true}});if(ch)sauve()}
+
+function dodoAff(s){const E=esDodo(s),l=logL(s)||{},n=l.dodo?dureeDodo(l.dodo)/60:0;return {nuit:n,eff:E.eff,hv:n?Math.max(1,Math.min(12,n+E.eff/60)):E.eff?E.est:0}}
+const DD_COUL={lavande:null,rose:['#FFB3D1','#FF7FB0'],menthe:['#A8F0D8','#5FD8B4'],ambre:['#FFD9A0','#FFB067'],ciel:['#BFE3FF','#7FB8FF']};
+const dodoCoul=k=>{const c=DD_COUL[k];return c?`--dg1:${c[0]};--dg2:${c[1]}`:''};
+function dodoStyle(b){const V=vieD(),st=V.dodoSt=V.dodoSt||{c:'aiguille',col:'lavande'},h=()=>`<h4>${L('Ton curseur','Your dial')}</h4><p>${L('Forme','Shape')}</p><div class="dd-f">${[['aiguille',L('Aiguille','Needle')],['fine',L('Fine','Thin')],['bulle',L('Bulle','Bubble')]].map(([k,n])=>`<button data-x="c:${k}" aria-pressed="${st.c===k}"><svg viewBox="0 0 40 40"><path d="M6 32 A16 16 0 0 1 34 32" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/>${k==='bulle'?'<circle cx="26" cy="15" r="6" fill="currentColor"/>':`<line x1="20" y1="32" x2="27" y2="13" stroke="currentColor" stroke-width="${k==='fine'?1.4:2.6}" stroke-linecap="round"/><circle cx="25" cy="18" r="${k==='fine'?2.5:4}" fill="none" stroke="currentColor" stroke-width="1.5"/>`}</svg>${n}</button>`).join('')}</div>
+  <p>${L('Couleur','Colour')}</p><div class="dd-c">${Object.keys(DD_COUL).map(k=>`<button data-x="col:${k}" aria-pressed="${(st.col||'lavande')===k}" style="background:linear-gradient(135deg,${(DD_COUL[k]||['#E9DDFF','#CDB8FF'])[0]},${(DD_COUL[k]||['#E9DDFF','#CDB8FF'])[1]})" aria-label="${k}"></button>`).join('')}</div>`;
+  ouvrePop(b,h(),e=>{const x=e.target.closest('[data-x]');if(!x)return;const [k,v]=x.dataset.x.split(':');st[k]=v;sauve();pop.innerHTML=h();const j=$('#dodo-j');if(j){j.dataset.st=st.c;j.setAttribute('style',dodoCoul(st.col))}})}
 
 /* =========================================================
    8. EXPORT / IMPORT

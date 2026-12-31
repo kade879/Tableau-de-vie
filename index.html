@@ -1941,6 +1941,106 @@ html.gl-ouvert{overflow:hidden}
 .es-s>span{font-size:12px;opacity:.75;margin-right:2px}
 .es-s button{display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;border:1px dashed rgba(255,255,255,.45);background:none;color:inherit;font:inherit;font-size:12.5px;transition:background .2s}
 .es-s button:hover{background:rgba(255,255,255,.12)}
+/* ================= SANTÉ (soins) ================= */
+html.sa-mode #appli{background:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201440%20900%22%20preserveAspectRatio=%22xMidYMax%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22q%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23fff%22%20stop-opacity=%22.9%22/%3E%3Cstop%20offset=%22.5%22%20stop-color=%22%23f2b9c6%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23d98aa0%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id=%22a%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23e6d8ff%22/%3E%3Cstop%20offset=%22.5%22%20stop-color=%22%239f7fdc%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%235d3f9c%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id=%22c%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23fff%22%20stop-opacity=%22.95%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23dcd6e6%22%20stop-opacity=%22.55%22/%3E%3C/linearGradient%3E%3CradialGradient%20id=%22p%22%20cx=%22.35%22%20cy=%22.3%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23fff%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23ead7d4%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Cg%20opacity=%22.9%22%3E%3Cpath%20d=%22M-20%20900%20L30%20640%20L90%20560%20L130%20650%20L120%20900Z%22%20fill=%22url%28%23q%29%22/%3E%3Cpath%20d=%22M30%20640%20L90%20560%20L84%20900%20L40%20900Z%22%20fill=%22%23fff%22%20opacity=%22.28%22/%3E%3Cpath%20d=%22M90%20900%20L150%20700%20L200%20660%20L230%20730%20L210%20900Z%22%20fill=%22url%28%23q%29%22%20opacity=%22.85%22/%3E%3Cpath%20d=%22M150%20900%20L175%20780%20L215%20760%20L235%20900Z%22%20fill=%22url%28%23q%29%22%20opacity=%22.7%22/%3E%3C/g%3E%3Cg%20opacity=%22.85%22%3E%3Cpath%20d=%22M1250%20900%20L1290%20760%20L1340%20720%20L1370%20800%20L1360%20900Z%22%20fill=%22url%28%23a%29%22/%3E%3Cpath%20d=%22M1330%20900%20L1380%20700%20L1430%20680%20L1450%20760%20L1440%20900Z%22%20fill=%22url%28%23a%29%22/%3E%3Cpath%20d=%22M1290%20760%20L1340%20720%20L1336%20900%20L1300%20900Z%22%20fill=%22%23fff%22%20opacity=%22.2%22/%3E%3C/g%3E%3Cg%20opacity=%22.7%22%3E%3Cpath%20d=%22M1330%20520%20L1360%20400%20L1385%20380%20L1400%20410%20L1390%20540Z%22%20fill=%22url%28%23c%29%22/%3E%3Cpath%20d=%22M1380%20540%20L1400%20450%20L1420%20440%20L1430%20470%20L1425%20550Z%22%20fill=%22url%28%23c%29%22/%3E%3C/g%3E%3Ccircle%20cx=%22250%22%20cy=%22820%22%20r=%2214%22%20fill=%22url%28%23p%29%22/%3E%3Ccircle%20cx=%221180%22%20cy=%22860%22%20r=%2210%22%20fill=%22url%28%23p%29%22/%3E%3Ccircle%20cx=%221110%22%20cy=%22120%22%20r=%229%22%20fill=%22url%28%23p%29%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22330%22%20cy=%22150%22%20r=%226%22%20fill=%22url%28%23p%29%22%20opacity=%22.7%22/%3E%3C/svg%3E") center bottom/cover no-repeat fixed,radial-gradient(120% 70% at 50% 100%,#efdccb 0,#e9d0c3 30%,transparent 62%),linear-gradient(180deg,#d9b7c8 0,#e8c4cf 30%,#f1d9d3 62%,#ecdccb 100%)}
+html.sa-mode #rail{background:rgba(92,70,82,.34);border-color:rgba(255,255,255,.35)}
+.sa{--ink:#4a3440;--vf:rgba(86,68,78,.46);color:#fff;padding-bottom:60px}
+.sa .ap-tete .surt,.sa .ap-tete h1{color:var(--ink)}
+.sa-demo{background:rgba(255,255,255,.35);border-color:rgba(255,255,255,.6);color:var(--ink)}
+.sa-verre{position:relative;background:var(--vf);border:1px solid rgba(255,255,255,.32);border-bottom:0;border-radius:26px 26px 18px 18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 30px 60px -30px rgba(70,30,50,.55);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2)}
+.sa-drip{position:absolute;left:0;right:0;top:100%;width:100%;height:22px;fill:var(--vf);pointer-events:none;margin-top:-1px}
+.sa-drip.big{height:30px}
+.sa-roll{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-areas:"hero pills" "hero rout";gap:18px 22px;perspective:1600px;margin-bottom:46px}
+.sa-hero{grid-area:hero;padding:30px 34px 40px;min-height:300px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.sa-hd{display:flex;align-items:center;gap:10px;font-size:13px;opacity:.85}
+.sa-perle{width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#d9c9cf);box-shadow:0 0 10px rgba(255,255,255,.6)}
+.sa-hero h2{margin:0;font:500 clamp(30px,4vw,50px)/1.04 Inter,system-ui,sans-serif;letter-spacing:.01em;text-transform:uppercase}
+.sa-hero p{margin:0;max-width:44ch;font-size:15px;opacity:.85;line-height:1.5}
+.sa-btn{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin-top:6px;padding:11px 22px;border-radius:18px;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.12);color:#fff;font:500 15px Inter,system-ui,sans-serif;box-shadow:inset 0 1px 0 rgba(255,255,255,.4);transition:background .2s}
+.sa-btn:hover{background:rgba(255,255,255,.22)}
+.sa-pills{grid-area:pills;display:grid;gap:10px;align-content:start}
+.sa-pill{display:flex;align-items:center;gap:12px;padding:8px 18px 8px 8px;border-radius:22px;border:1px solid rgba(255,255,255,.4);background:rgba(110,80,95,.5);color:#fff;font:500 15px Inter,system-ui,sans-serif;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 14px 30px -18px rgba(70,30,50,.6);transition:background .25s,transform .25s}
+.sa-pill span{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f7d4de,#c9849a);box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}
+.sa-pill small{margin-left:auto;font-size:12.5px;opacity:.8}
+.sa-pill:hover{transform:translateX(-3px)}.sa-pill.on{background:rgba(255,255,255,.34);color:var(--ink)}
+.sa-rout{grid-area:rout;padding:20px 22px 22px;border-radius:30px 30px 18px 18px;transform:perspective(900px) rotateY(-14deg);transform-origin:left center}
+.sa-rout h3{margin:0 0 12px;font:500 22px Inter,system-ui,sans-serif}
+.sa-rb{margin:10px 0}.sa-rb>div:first-child{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px}.sa-rb small{opacity:.75}
+.sa-rt{height:6px;border-radius:3px;background:rgba(255,255,255,.18)}.sa-rt i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#f4b8c8,#ffe3ea);box-shadow:0 0 10px rgba(255,190,210,.8);transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.sa-tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.sa-tags button{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.35);color:var(--ink);font:500 13.5px Inter,system-ui,sans-serif;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.sa-tags button small{opacity:.6}.sa-tags button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sa-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:34px 18px;perspective:1600px;margin-bottom:10px}
+.sa-c{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:14px 12px 14px;border-radius:24px 24px 14px 14px;background:var(--vf);border:1px solid rgba(255,255,255,.3);border-bottom:0;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 24px 40px -26px rgba(70,30,50,.6);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);cursor:grab}
+.sa-m{width:118px;height:118px;border-radius:50%;display:grid;place-items:center;margin:4px 0 10px;background:radial-gradient(circle at 40% 35%,rgba(255,255,255,.55),rgba(255,255,255,.12) 60%,rgba(255,255,255,.05));box-shadow:inset 0 0 0 1px rgba(255,255,255,.35),inset 0 -10px 20px rgba(0,0,0,.08)}
+.sa-p{width:100px;height:auto;overflow:visible}
+.sa-c h4{margin:0;font:500 13px/1.25 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.sa-t{margin:4px 0 10px;font-size:12px;opacity:.7}
+.sa-a{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:auto}
+.sa-ok{display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.08);color:#fff;font:500 12.5px Inter,system-ui,sans-serif;transition:all .25s}
+.sa-ok:hover{background:rgba(255,255,255,.18)}
+.sa-ok.on{background:linear-gradient(135deg,#ffd9e3,#f4a9bf);color:#5a2c3c;border-color:transparent;box-shadow:0 0 16px rgba(255,180,205,.75)}
+.sa-fq{width:100%;font-size:11.5px;opacity:.7}
+.sa-ed{position:absolute;right:8px;top:8px;width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;display:grid;place-items:center;opacity:.7}
+.sa-ed:hover{opacity:1}
+.sa-c::before{content:"";position:absolute;left:14px;top:14px;width:8px;height:8px;border-radius:50%;background:#f7c2d0;box-shadow:0 0 8px #f7c2d0}
+.sa-nv{justify-content:center;gap:10px;min-height:260px;border:1.5px dashed rgba(255,255,255,.7);background:rgba(255,255,255,.18);color:var(--ink);font:500 14px Inter,system-ui,sans-serif;cursor:pointer}
+.sa-nv::before{display:none}.sa-nv i{font-size:28px}
+.sa-fant{opacity:.4}
+.sa-astuce{color:var(--ink);opacity:.75;margin:14px 0 44px}
+.sa-bib{padding:22px 24px 26px;border-radius:26px 26px 18px 18px}
+.sa-bib h3{margin:0;font:500 20px Inter,system-ui,sans-serif}.sa-bib>p{margin:4px 0 14px;opacity:.8;font-size:14px}
+.sa-bg{margin:12px 0}.sa-bg h4{margin:0 0 8px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.sa-bg div{display:flex;flex-wrap:wrap;gap:7px}
+.sa-bg button{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.38);background:rgba(255,255,255,.08);color:#fff;font:500 13px Inter,system-ui,sans-serif}
+.sa-bg button:hover:not(:disabled){background:rgba(255,255,255,.2)}.sa-bg button:disabled{opacity:.55}
+.sa-fp{display:grid;place-items:center;height:150px;border-radius:20px;background:linear-gradient(180deg,#d9b7c8,#f1d9d3)}.sa-fp .sa-p{width:130px}
+@media (max-width:860px){.sa-roll{grid-template-columns:minmax(0,1fr);grid-template-areas:"hero" "pills" "rout"}.sa-rout{transform:none}.sa-pills{grid-template-columns:repeat(3,minmax(0,1fr))}.sa-pill{padding:8px;flex-direction:column;gap:6px;font-size:13px}.sa-pill small{margin:0}}
+@media (max-width:520px){.sa-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 12px}.sa-m{width:96px;height:96px}.sa-p{width:82px}.sa-hero{padding:24px 22px 34px}}
+/* ================= MÉNAGE ================= */
+.mn-h{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:24px}
+.mn-jauge{position:relative;width:118px;height:118px}.mn-jauge svg{width:100%;height:100%;transform:rotate(-90deg)}
+.mn-jauge circle{fill:none;stroke-width:9;stroke-linecap:round}.mn-jauge .f{stroke:rgba(255,255,255,.16)}.mn-jauge .v{stroke:#fff;filter:drop-shadow(0 0 6px rgba(255,255,255,.7))}
+.mn-jauge>div{position:absolute;inset:0;display:grid;place-content:center;grid-auto-flow:column;align-items:baseline}.mn-jauge b{font:300 36px Inter,system-ui,sans-serif}.mn-jauge small{opacity:.8}
+.mn-ht h3{margin:0 0 6px;font:400 clamp(22px,2.4vw,28px)/1.15 "Cormorant Garamond",Georgia,serif}
+.mn-ch{display:flex;gap:10px}.mn-ch>div{display:grid;justify-items:center;min-width:92px;padding:12px 10px;border-radius:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)}
+.mn-ch b{font:400 28px Inter,system-ui,sans-serif}.mn-ch span{font-size:12px;opacity:.8;text-align:center}.mn-ch .rouge b{color:#ffd0d0}
+.mn-f{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
+.mn-f button{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:inherit;font:500 13.5px Inter,system-ui,sans-serif}
+.mn-f button small{opacity:.6}.mn-f button.on{background:rgba(255,255,255,.92);color:var(--encre)}
+.mn-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.mn-c{padding:16px;border-radius:22px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.25);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:background .3s}
+.mn-c.retard,.mn-c.jamais{border-color:rgba(255,190,190,.55)}.mn-c.fait{background:rgba(255,255,255,.2)}
+.mn-ct{display:flex;align-items:center;gap:12px}
+.mn-ct .ic,.mn-rc .ic{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.16);font-size:22px}
+.mi{width:23px;height:23px}
+.mn-n{flex:1;min-width:0;display:grid;text-align:left;border:0;background:none;color:inherit;padding:0;font:inherit;cursor:pointer}
+.mn-n b{font-weight:500;font-size:15px}.mn-n small{font-size:12px;opacity:.7}
+.mn-ok{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.55);background:none;color:transparent;display:grid;place-items:center;font-size:18px;transition:all .25s}
+.mn-ok:hover{color:rgba(255,255,255,.6)}.mn-ok.on{background:#fff;color:var(--encre);border-color:#fff;box-shadow:0 0 16px rgba(255,255,255,.7)}
+.mn-e{margin:12px 0 6px;font-size:12.5px;opacity:.85}.mn-c.retard .mn-e,.mn-c.jamais .mn-e{color:#ffd7d7;opacity:1}
+.mn-b{height:5px;border-radius:3px;background:rgba(255,255,255,.14);overflow:hidden}.mn-b i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,rgba(255,255,255,.55),#fff)}
+.mn-c.retard .mn-b i,.mn-c.auj .mn-b i,.mn-c.jamais .mn-b i{background:linear-gradient(90deg,#ffc6c6,#ff9d9d)}
+.mn-tr{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:3px;margin-top:10px}
+.mn-tr i{aspect-ratio:1;border-radius:4px;background:rgba(255,255,255,.1)}.mn-tr i.on{background:rgba(255,255,255,.85)}.mn-tr i.auj{outline:1.5px solid rgba(255,255,255,.6);outline-offset:1px}
+.mn-vide{opacity:.8}
+.mn-ry h3 .ph{margin-right:8px}
+.mn-rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:12px 0}
+.mn-rc{padding:14px;border-radius:18px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.mn-rc h4{margin:0 0 8px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.mn-rc ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.mn-rc li{display:flex;align-items:center;gap:10px}.mn-rc .ic{width:36px;height:36px;border-radius:11px;font-size:18px}.mn-rc .mi{width:19px;height:19px}
+.mn-rc li>span:nth-child(2){flex:1;display:grid}.mn-rc b{font-weight:500;font-size:14px}.mn-rc small{font-size:12px;opacity:.7;line-height:1.35}
+.mn-rc .rnd{flex:none;width:34px;height:34px}.mn-rc .rnd.on{opacity:.55}
+.mn-ics{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}
+.mn-ics button{height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:inherit;display:grid;place-items:center;font-size:20px}
+.mn-ics button[aria-pressed=true]{background:rgba(255,255,255,.9);color:var(--encre)}
+.mn-fq{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.mn-fq .champ{width:90px}
+@media (max-width:760px){.mn-h{grid-template-columns:auto minmax(0,1fr)}.mn-ch{grid-column:1/-1}.mn-ch>div{flex:1;min-width:0}}
+@media (prefers-reduced-motion:reduce){.sa-rt i,.sa-pill{transition:none}}
+.sa-demo .pilule{color:var(--ink);border-color:rgba(74,52,64,.3);background:rgba(255,255,255,.5)}
+.sa-hero{background:radial-gradient(120% 90% at 80% 110%,rgba(240,205,190,.35),transparent 60%),linear-gradient(160deg,rgba(255,255,255,.2),transparent 45%),var(--vf)}
+@media (max-width:860px){.sa-roll{row-gap:36px}}
 </style>
 </head>
 <body>
@@ -4310,19 +4410,19 @@ function pilSVG(x){const c=x.c||'#F2A7C3',cl=mixHex(c,'#ffffff',.55),cf=mixHex(c
 
 /* ---------- barre à gauche et pages ---------- */
 let vueA='tableau',jRef=new Date();
-const RAIL=[['tableau','squares-four',L('Tableau','Board')],['jour','sun-horizon',L('Ma journée','My day')],['suivi','chart-line-up',L('Suivi','Tracking')],['livres','books',L('Lectures','Library')],['objectifs','target',L('Objectifs','Goals')],['gratitude','hand-heart',L('Gratitude','Gratitude')],['finance','wallet',L('Finances','Finance')]];
+const RAIL=[['tableau','squares-four',L('Tableau','Board')],['jour','sun-horizon',L('Ma journée','My day')],['suivi','chart-line-up',L('Suivi','Tracking')],['livres','books',L('Lectures','Library')],['objectifs','target',L('Objectifs','Goals')],['gratitude','hand-heart',L('Gratitude','Gratitude')],['sante','flower-lotus',L('Santé','Health')],['menage','broom',L('Ménage','Cleaning')],['finance','wallet',L('Finances','Finance')]];
 $('#rail').innerHTML=RAIL.map(([k,i,n])=>`<button data-rv="${k}" class="${k==='tableau'?'act':''}"><i class="ph ph-${i}"></i><span>${n}</span></button>`).join('')+`<span class="r-sep"></span><button data-rv="fond"><i class="ph ph-palette"></i><span>${L('Fond','Theme')}</span></button>`;
 function majRail(){$$('#rail [data-rv]').forEach(b=>b.classList.toggle('act',b.dataset.rv===vueA));document.body.classList.toggle('rail-on',vueA!=='tableau'||railVu)}
 let railVu=false;
 new IntersectionObserver(es=>{es.forEach(e=>{railVu=e.isIntersecting});majRail()},{rootMargin:'0px 0px -35% 0px'}).observe($('#tableau'));
 $('#rail').addEventListener('click',e=>{const b=e.target.closest('[data-rv]');if(b)ouvreVue(b.dataset.rv)});
-const RENDUS={gratitude:()=>rendGrat(),finance:()=>rendFin(),jour:()=>rendJour(),suivi:()=>rendSuivi(),livres:()=>rendLivres(),objectifs:()=>rendButs()};
+const RENDUS={sante:()=>rendSante(),menage:()=>rendMenage(),gratitude:()=>rendGrat(),finance:()=>rendFin(),jour:()=>rendJour(),suivi:()=>rendSuivi(),livres:()=>rendLivres(),objectifs:()=>rendButs()};
 function ouvreVue(k){if(k==='fond')return ouvreFond();if(k==='tableau')return fermeAppli();if(k==='finance')finAvant();else if(finMode)sortFin();
-  const ap=$('#appli'),premier=ap.hidden,change=vueA!==k;vueA=k;majRail();bulle.classList.remove('on');
+  const ap=$('#appli'),premier=ap.hidden,change=vueA!==k;vueA=k;document.documentElement.classList.toggle('sa-mode',k==='sante');majRail();bulle.classList.remove('on');
   const go=()=>{RENDUS[k]();ap.scrollTop=0;entree()};
   if(premier){ap.hidden=false;document.documentElement.classList.add('app-ouverte');go();if(!REDUIT&&window.gsap)gsap.fromTo(ap,{opacity:0},{opacity:1,duration:.4,ease:'power2.out'})}
   else if(change&&!REDUIT&&window.gsap)gsap.to('#ap-in',{opacity:0,y:-10,duration:.18,ease:'power2.in',onComplete:()=>{gsap.set('#ap-in',{opacity:1,y:0});go()}});else go()}
-function fermeAppli(){const ap=$('#appli');if(finMode)sortFin();vueA='tableau';majRail();if(ap.hidden)return;
+function fermeAppli(){const ap=$('#appli');document.documentElement.classList.remove('sa-mode');if(finMode)sortFin();vueA='tableau';majRail();if(ap.hidden)return;
   const fin=()=>{ap.hidden=true;document.documentElement.classList.remove('app-ouverte');$('#ap-in').innerHTML='';window.ScrollTrigger?.refresh()};
   if(!REDUIT&&window.gsap)gsap.to(ap,{opacity:0,duration:.3,ease:'power2.in',onComplete:()=>{gsap.set(ap,{opacity:1});fin()}});else fin()}
 function entree(){if(REDUIT||!window.gsap)return;const t=$('#ap-in');gsap.fromTo(t.querySelector('.ap-tete'),{opacity:0,y:16},{opacity:1,y:0,duration:.6,ease:'power3.out'});
@@ -5675,6 +5775,223 @@ const dodoCoul=k=>{const c=DD_COUL[k];return c?`--dg1:${c[0]};--dg2:${c[1]}`:''}
 function dodoStyle(b){const V=vieD(),st=V.dodoSt=V.dodoSt||{c:'aiguille',col:'lavande'},h=()=>`<h4>${L('Ton curseur','Your dial')}</h4><p>${L('Forme','Shape')}</p><div class="dd-f">${[['aiguille',L('Aiguille','Needle')],['fine',L('Fine','Thin')],['bulle',L('Bulle','Bubble')]].map(([k,n])=>`<button data-x="c:${k}" aria-pressed="${st.c===k}"><svg viewBox="0 0 40 40"><path d="M6 32 A16 16 0 0 1 34 32" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/>${k==='bulle'?'<circle cx="26" cy="15" r="6" fill="currentColor"/>':`<line x1="20" y1="32" x2="27" y2="13" stroke="currentColor" stroke-width="${k==='fine'?1.4:2.6}" stroke-linecap="round"/><circle cx="25" cy="18" r="${k==='fine'?2.5:4}" fill="none" stroke="currentColor" stroke-width="1.5"/>`}</svg>${n}</button>`).join('')}</div>
   <p>${L('Couleur','Colour')}</p><div class="dd-c">${Object.keys(DD_COUL).map(k=>`<button data-x="col:${k}" aria-pressed="${(st.col||'lavande')===k}" style="background:linear-gradient(135deg,${(DD_COUL[k]||['#E9DDFF','#CDB8FF'])[0]},${(DD_COUL[k]||['#E9DDFF','#CDB8FF'])[1]})" aria-label="${k}"></button>`).join('')}</div>`;
   ouvrePop(b,h(),e=>{const x=e.target.closest('[data-x]');if(!x)return;const [k,v]=x.dataset.x.split(':');st[k]=v;sauve();pop.innerHTML=h();const j=$('#dodo-j');if(j){j.dataset.st=st.c;j.setAttribute('style',dodoCoul(st.col))}})}
+
+/* =====================================================================
+   MÉNAGE et SANTÉ (soins) : deux onglets séparés
+   ===================================================================== */
+const MI_SVG={
+  aspi:'<rect x="2.5" y="12" width="9" height="7.5" rx="3.75"/><circle cx="5.5" cy="20" r="1.1"/><path d="M10.5 13.5C13 7.5 16 5 19.5 5"/><path d="M19.5 5v12.5"/><path d="M16.5 18h6"/>',
+  serp:'<path d="M16 2.5l-5 11"/><path d="M6.5 13.5h8.5l2 7.5H4.5z"/><path d="M7.5 17v4M10.5 17v4M13.5 17v4"/>',
+  plumeau:'<path d="M14 10l7-7"/><path d="M14 10c-3-1.2-7.2.8-10.2 6 2 1 4 3 5.2 5.2C14 18.2 16 14 14 10z"/><path d="M8.8 13.2l-3 3M11.2 15l-3 3"/>',
+  frigo:'<rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M6 10h12M9 5.5v2.5M9 12.5v3.5"/>',
+  vitre:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 3v18M4 12h16"/><path d="M6.5 7.5l2-2M14.5 15.5l3-3"/>',
+  eponge:'<rect x="3.5" y="8" width="17" height="9" rx="3"/><path d="M3.5 12h17"/><circle cx="8" cy="14.6" r=".7"/><circle cx="12" cy="14.4" r=".7"/><circle cx="16" cy="14.6" r=".7"/>',
+  vaisselle:'<circle cx="10" cy="13" r="7"/><circle cx="10" cy="13" r="3.4"/><path d="M20 3v18M18 3v5a2 2 0 0 0 4 0V3"/>',
+  fer:'<path d="M2.5 17.5h17v-3a6 6 0 0 0-6-6H7"/><path d="M2.5 17.5l2-6a3 3 0 0 1 3-2.5"/><path d="M10 8.5V5.5h6"/>'};
+const menIc=k=>MI_SVG[k]?`<svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${MI_SVG[k]}</svg>`:`<i class="ph ph-${k}" aria-hidden="true"></i>`;
+const MEN_IC=['aspi','serp','plumeau','broom','vaisselle','eponge','frigo','oven','washing-machine','fer','bed','bathtub','toilet','shower','vitre','trash','plant','wind','couch','cooking-pot','snowflake','t-shirt','basket','sparkle'];
+const MEN_P=()=>[['partout',L('Partout','Everywhere'),'house'],['cuisine',L('Cuisine','Kitchen'),'cooking-pot'],['sdb',L('Salle de bain','Bathroom'),'bathtub'],['chambre',L('Chambre','Bedroom'),'bed'],['salon',L('Salon','Living room'),'couch'],['linge',L('Linge','Laundry'),'washing-machine']];
+/* [clé, fr, en, icône, pièce, tous les n jours, conseil fr, conseil en] — repères courants d'entretien */
+function menCat(){return [
+  ['vaisselle','Faire la vaisselle','Do the dishes','vaisselle','cuisine',1,'Le soir, pour repartir d’une cuisine nette.','In the evening, to wake up to a clean kitchen.'],
+  ['plan','Essuyer le plan de travail','Wipe the counters','eponge','cuisine',1,'Après chaque repas préparé.','After every cooked meal.'],
+  ['lit','Faire le lit','Make the bed','bed','chambre',1,'Laisse d’abord aérer 10 minutes.','Let it air for 10 minutes first.'],
+  ['aerer','Aérer les pièces','Air the rooms','wind','partout',1,'10 minutes, même en hiver.','10 minutes, even in winter.'],
+  ['poubelle','Sortir les poubelles','Take out the trash','trash','cuisine',3,'Avant qu’elle déborde ou sente.','Before it overflows or smells.'],
+  ['linge','Faire une lessive','Do a load of laundry','washing-machine','linge',4,'Deux fois par semaine en moyenne.','About twice a week.'],
+  ['serviettes','Laver les serviettes','Wash the towels','t-shirt','sdb',4,'Toutes les 3 ou 4 utilisations.','Every 3 or 4 uses.'],
+  ['draps','Laver les draps','Wash the sheets','bed','chambre',7,'Une fois par semaine, à 60 °C si possible.','Once a week, at 60 °C if you can.'],
+  ['aspi','Passer l’aspirateur','Vacuum','aspi','partout',7,'Une à deux fois par semaine.','Once or twice a week.'],
+  ['serp','Passer la serpillière','Mop the floors','serp','partout',7,'Après l’aspirateur, jamais avant.','After vacuuming, never before.'],
+  ['poussiere','Faire la poussière','Dust','plumeau','salon',7,'Du haut vers le bas.','From top to bottom.'],
+  ['sdb','Nettoyer la salle de bain','Clean the bathroom','bathtub','sdb',7,'Lavabo, douche, robinets.','Sink, shower, taps.'],
+  ['wc','Nettoyer les toilettes','Clean the toilet','toilet','sdb',7,'Une fois par semaine au moins.','At least once a week.'],
+  ['plantes','Arroser les plantes','Water the plants','plant','salon',7,'Touche la terre avant : sèche, on arrose.','Touch the soil first: dry means water.'],
+  ['micro','Nettoyer le micro-ondes','Clean the microwave','cooking-pot','cuisine',14,'Un bol d’eau citronnée chauffé 3 minutes.','Heat a bowl of lemon water for 3 minutes.'],
+  ['eponge','Changer l’éponge','Replace the sponge','eponge','cuisine',14,'Elle garde beaucoup de bactéries.','Sponges hold a lot of bacteria.'],
+  ['frigo','Nettoyer le frigo','Clean the fridge','frigo','cuisine',30,'Vide, lave à l’eau et au vinaigre blanc.','Empty it, wash with water and white vinegar.'],
+  ['lavelinge','Entretenir le lave-linge','Clean the washing machine','washing-machine','linge',30,'Joint, bac à lessive, et un cycle à vide chaud.','Seal, detergent drawer and a hot empty cycle.'],
+  ['plinthes','Plinthes et interrupteurs','Skirting boards and switches','sparkle','partout',30,'Les endroits qu’on touche ou qu’on oublie.','The spots we touch or forget.'],
+  ['canape','Aspirer le canapé','Vacuum the sofa','couch','salon',30,'Retire les coussins pour aller au fond.','Take the cushions off to reach inside.'],
+  ['four','Nettoyer le four','Clean the oven','oven','cuisine',90,'Bicarbonate et eau en pâte, une nuit.','Baking soda paste, left overnight.'],
+  ['vitres','Laver les vitres','Clean the windows','vitre','partout',90,'Par temps couvert, pour éviter les traces.','On a cloudy day, to avoid streaks.'],
+  ['matelas','Aspirer le matelas','Vacuum the mattress','bed','chambre',90,'Un peu de bicarbonate avant, pour les odeurs.','A little baking soda first, for odours.'],
+  ['hotte','Filtre de la hotte','Range hood filter','fer','cuisine',90,'Lave-vaisselle ou eau très chaude.','Dishwasher or very hot water.'],
+  ['retourner','Retourner le matelas','Flip the mattress','bed','chambre',180,'Il s’use plus régulièrement.','It wears more evenly.'],
+  ['rideaux','Laver les rideaux','Wash the curtains','wind','salon',180,'Au printemps et à l’automne.','In spring and autumn.'],
+  ['congel','Dégivrer le congélateur','Defrost the freezer','snowflake','cuisine',180,'Dès qu’il y a plus de 3 mm de givre.','Once the frost is over 3 mm thick.'],
+  ['couette','Laver la couette et les oreillers','Wash duvet and pillows','bed','chambre',180,'Deux fois par an.','Twice a year.'],
+  ['placards','Grand tri des placards','Big closet clear-out','basket','partout',365,'Ce que tu n’as pas porté depuis un an peut partir.','What you haven’t worn in a year can go.']]}
+const menK=k=>menCat().find(x=>x[0]===k);
+const frqTxt=f=>f===1?L('Chaque jour','Every day'):f===7?L('Chaque semaine','Every week'):f===14?L('Toutes les 2 semaines','Every 2 weeks'):f===30?L('Chaque mois','Every month'):f===90?L('Tous les 3 mois','Every 3 months'):f===180?L('Tous les 6 mois','Every 6 months'):f===365?L('Chaque année','Every year'):L(`Tous les ${f} jours`,`Every ${f} days`);
+let menF='tout';
+function menD(){if(D.menage&&D.menage.v===1)return D.menage;
+  const auj=new Date(),j=n=>iso(agAjJ(auj,-n)),M=D.menage={v:1,t:[]};
+  const ex=[['vaisselle',[0,1,2,3,4,5,6,8,9,10,11,12,13]],['lit',[0,1,3,4,5,7,8,10,12]],['aspi',[5,12]],['serp',[9]],['draps',[8]],['sdb',[3,10]],['wc',[6,13]],['poussiere',[2,9]],['linge',[1,5,9,13]],['plantes',[4,11]],['frigo',[26]],['vitres',[100]]];
+  ex.forEach(([k,h])=>{const c=menK(k);M.t.push({id:uid('t'),k,n:L(c[1],c[2]),ic:c[3],p:c[4],f:c[5],h:h.map(j).sort(),ex:1})});return M}
+const menDer=t=>t.h.length?t.h[t.h.length-1]:null;
+function menEtat(t){const a=iso(new Date()),der=menDer(t);if(!der)return {k:'jamais',r:0,frac:1,txt:L('Pas encore fait','Not done yet')};
+  const ecoule=Math.round((deIso(a)-deIso(der))/864e5),r=t.f-ecoule,frac=Math.min(1,ecoule/t.f);
+  if(ecoule===0)return {k:'fait',r,frac:0,txt:L('Fait aujourd’hui','Done today')};
+  if(r<0)return {k:'retard',r,frac:1,txt:L(`En retard de ${-r} jour${-r>1?'s':''}`,`${-r} day${-r>1?'s':''} overdue`)};
+  if(r===0)return {k:'auj',r,frac:1,txt:L('À faire aujourd’hui','Due today')};
+  if(r===1)return {k:'bientot',r,frac,txt:L('À faire demain','Due tomorrow')};
+  return {k:'ok',r,frac,txt:L(`Dans ${r} jours`,`In ${r} days`)}}
+function rendMenage(){const M=menD(),a=iso(new Date()),ex=M.t.some(t=>t.ex),P=MEN_P();
+  const et=M.t.map(t=>[t,menEtat(t)]),retard=et.filter(([,e])=>e.k==='retard'||e.k==='jamais').length,auj=et.filter(([,e])=>e.k==='auj').length,lun0=iso(agAjJ(new Date(),-lun(new Date())));
+  const semaine=M.t.reduce((s,t)=>s+t.h.filter(d=>d>=lun0).length,0),aJour=et.filter(([,e])=>!['retard','jamais','auj'].includes(e.k)).length,pct=M.t.length?Math.round(aJour/M.t.length*100):100;
+  const ordre={retard:0,jamais:1,auj:2,bientot:3,ok:4,fait:5},vis=et.filter(([t])=>menF==='tout'||t.p===menF).sort((x,y)=>ordre[x[1].k]-ordre[y[1].k]||x[1].r-y[1].r);
+  const pieces=P.filter(([k])=>M.t.some(t=>t.p===k));
+  $('#ap-in').innerHTML=`<div class="men">
+    <header class="ap-tete"><div><p class="surt">${L('Ménage','Cleaning')}</p><h1>${L('Une maison qui respire','A home that breathes')}</h1></div><span class="esp"></span><button class="pilule plein" data-mn="add"><i class="ph ph-plus"></i>${L('Nouvelle tâche','New task')}</button></header>
+    ${ex?`<div class="demo-b"><i class="ph ph-info"></i><span>${L('Ce sont des exemples. Coche tes vraies tâches, ajoute les tiennes, puis efface-les.','These are examples. Tick your real chores, add your own, then clear them.')}</span><button class="pilule" data-mn="ex"><i class="ph ph-eraser"></i>${L('Effacer les exemples','Clear the examples')}</button></div>`:''}
+    <div class="ap-g">
+      <section class="mod verre c12 mn-h"><div class="mn-jauge" style="--p:${pct}"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" class="f"/><circle cx="60" cy="60" r="50" class="v" pathLength="100" stroke-dasharray="${pct} 100"/></svg><div><b data-cu="${pct}">${pct}</b><small>%</small></div></div>
+        <div class="mn-ht"><h3>${pct>=90?L('Tout est à jour, profite.','Everything is up to date, enjoy.'):pct>=60?L('La maison va bien.','The home is doing well.'):L('Quelques tâches t’attendent.','A few chores are waiting.')}</h3><p class="note">${L('Part des tâches à jour. Une tâche redevient « à faire » quand son rythme est dépassé.','Share of chores up to date. A chore is due again once its rhythm has passed.')}</p></div>
+        <div class="mn-ch"><div class="${retard?'rouge':''}"><b>${retard}</b><span>${L('en retard','overdue')}</span></div><div><b>${auj}</b><span>${L('aujourd’hui','today')}</span></div><div><b>${semaine}</b><span>${L('faites cette semaine','done this week')}</span></div></div></section>
+      <section class="c12 mn-zone">
+        <div class="mn-f"><button class="${menF==='tout'?'on':''}" data-mn="f" data-k="tout">${L('Tout','All')} <small>${M.t.length}</small></button>${pieces.map(([k,n,i])=>`<button class="${menF===k?'on':''}" data-mn="f" data-k="${k}"><i class="ph ph-${i}"></i>${n} <small>${M.t.filter(t=>t.p===k).length}</small></button>`).join('')}</div>
+        ${vis.length?`<div class="mn-g">${vis.map(([t,e])=>menCarte(t,e,a)).join('')}</div>`:`<p class="mn-vide">${L('Aucune tâche ici. Ajoute-en depuis « Le bon rythme » plus bas.','No chores here. Add some from “The right rhythm” below.')}</p>`}
+      </section>
+      <section class="mod verre c12 mn-ry"><div class="mod-t"><h3><i class="ph ph-calendar-check"></i>${L('Le bon rythme','The right rhythm')}</h3><span class="esp"></span></div>
+        <p class="note">${L('Les fréquences conseillées pour une maison propre et saine. Touche + pour suivre une tâche.','Recommended frequencies for a clean, healthy home. Tap + to track a chore.')}</p>
+        <div class="mn-rg">${[1,3,4,7,14,30,90,180,365].map(f=>{const l=menCat().filter(c=>c[5]===f);if(!l.length)return '';return `<div class="mn-rc"><h4>${frqTxt(f)}</h4><ul>${l.map(c=>{const suivi=M.t.some(t=>t.k===c[0]);return `<li><span class="ic">${menIc(c[3])}</span><span><b>${esc(L(c[1],c[2]))}</b><small>${esc(L(c[6],c[7]))}</small></span><button class="rnd ${suivi?'on':''}" data-mn="suivre" data-k="${c[0]}" aria-label="${suivi?L('Déjà suivi','Already tracked'):L('Suivre cette tâche','Track this chore')}" ${suivi?'disabled':''}><i class="ph ph-${suivi?'check':'plus'}"></i></button></li>`}).join('')}</ul></div>`}).join('')}</div>
+        <p class="note">${L('Repères courants, à adapter à ton logement, à tes animaux et au nombre de personnes chez toi.','Common guidelines, to adapt to your home, pets and household size.')}</p></section>
+    </div></div>`;
+  if(!REDUIT&&window.gsap){$$('.mn-c .mn-b i').forEach(i=>gsap.from(i,{width:0,duration:1,ease:'power3.out',delay:.3}));gsap.from('.mn-jauge .v',{strokeDasharray:'0 100',duration:1.4,ease:'power3.out',delay:.2})}}
+function menCarte(t,e,a){const jours=Array.from({length:14},(_,i)=>iso(agAjJ(new Date(),i-13))),fait=new Set(t.h);
+  return `<article class="mn-c ${e.k}" data-id="${t.id}"><div class="mn-ct"><span class="ic">${menIc(t.ic)}</span><button class="mn-n" data-mn="edit" data-id="${t.id}"><b>${esc(t.n)}</b><small>${frqTxt(t.f)}</small></button>
+    <button class="mn-ok ${e.k==='fait'?'on':''}" data-mn="fait" data-id="${t.id}" aria-label="${e.k==='fait'?L('Annuler pour aujourd’hui','Undo for today'):L('Marquer comme fait','Mark as done')}"><i class="ph-bold ph-check"></i></button></div>
+    <p class="mn-e">${e.txt}</p><div class="mn-b"><i style="width:${Math.round(e.frac*100)}%"></i></div>
+    <div class="mn-tr" aria-label="${L('14 derniers jours','Last 14 days')}">${jours.map(d=>`<i class="${fait.has(d)?'on':''} ${d===a?'auj':''}" title="${deIso(d).toLocaleDateString(LOC,{weekday:'short',day:'numeric'})}"></i>`).join('')}</div></article>`}
+function formMen(t){const M=menD(),v=t?{...t}:{n:'',ic:'broom',p:'partout',f:7};
+  formV({titre:t?L('Modifier la tâche','Edit the chore'):L('Nouvelle tâche','New chore'),large:true,
+    html:`<div><label class="lib" for="mn-nm">${L('Nom','Name')}</label><input class="champ" id="mn-nm" name="n" maxlength="50" value="${esc(v.n)}" placeholder="${L('Nettoyer la litière, laver la voiture…','Clean the litter box, wash the car…')}"></div>
+      <div><span class="lib">${L('Icône','Icon')}</span><input type="hidden" name="ic" value="${v.ic}"><div class="mn-ics">${MEN_IC.map(k=>`<button type="button" data-mi="${k}" aria-pressed="${k===v.ic}" aria-label="${k}">${menIc(k)}</button>`).join('')}</div></div>
+      <div><span class="lib">${L('Pièce','Room')}</span>${champChoix('p',MEN_P(),v.p)}</div>
+      <div><label class="lib" for="mn-f">${L('Rythme : tous les combien de jours ?','Rhythm: every how many days?')}</label><div class="mn-fq"><input class="champ" id="mn-f" name="f" type="number" min="1" max="730" value="${v.f}">${[1,7,14,30,90,180,365].map(f=>`<button type="button" class="pilule" data-fq="${f}">${frqTxt(f)}</button>`).join('')}</div></div>`,
+    init:d=>{d.querySelectorAll('[data-mi]').forEach(b=>b.addEventListener('click',()=>{d.querySelector('[name=ic]').value=b.dataset.mi;d.querySelectorAll('[data-mi]').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+      d.querySelectorAll('[data-fq]').forEach(b=>b.addEventListener('click',()=>{d.querySelector('[name=f]').value=b.dataset.fq}))},
+    ok:f=>{const n=f.n.value.trim();if(!n)return L('Donne un nom à la tâche.','Give the chore a name.');const fr=Math.max(1,Math.min(730,Math.round(+f.f.value)||7)),o={n,ic:f.ic.value,p:f.p.value,f:fr};
+      if(t){Object.assign(t,o);delete t.ex}else M.t.push({id:uid('t'),...o,h:[]});sauve();rendMenage();toast(t?L('Tâche modifiée','Chore updated'):L('Tâche ajoutée','Chore added'))},
+    suppr:t?()=>{const i=M.t.indexOf(t);M.t.splice(i,1);sauve();rendMenage();annuler(L('Tâche supprimée','Chore deleted'),()=>{M.t.splice(i,0,t);sauve();rendMenage()})}:null})}
+$('#appli').addEventListener('click',e=>{const b=e.target.closest('[data-mn]');if(!b||vueA!=='menage')return;const M=menD(),a=b.dataset.mn,t=b.dataset.id&&M.t.find(x=>x.id===b.dataset.id);
+  if(a==='add')return formMen();if(a==='edit'&&t)return formMen(t);
+  if(a==='f'){menF=b.dataset.k;return rendMenage()}
+  if(a==='ex'){const av=M.t.slice();M.t=M.t.filter(x=>!x.ex);sauve();rendMenage();return annuler(L('Exemples effacés','Examples cleared'),()=>{M.t=av;sauve();rendMenage()})}
+  if(a==='suivre'){const c=menK(b.dataset.k);if(!c||M.t.some(x=>x.k===c[0]))return;M.t.push({id:uid('t'),k:c[0],n:L(c[1],c[2]),ic:c[3],p:c[4],f:c[5],h:[]});sauve();toast(L('Tâche ajoutée à ton suivi','Chore added to your tracker'));return rendMenage()}
+  if(a==='fait'&&t){const d=iso(new Date()),i=t.h.indexOf(d);if(i>=0)t.h.splice(i,1);else{t.h.push(d);t.h.sort();delete t.ex;etincelles(b)}sauve();
+    const y=$('#appli').scrollTop;rendMenage();$('#appli').scrollTop=y;const nb=$(`.mn-c[data-id="${t.id}"] .mn-ok`);if(nb&&!REDUIT&&window.gsap)gsap.fromTo(nb,{scale:.7},{scale:1,duration:.6,ease:'back.out(3)'})}});
+
+/* ---------------------------- SANTÉ (soins) ---------------------------- */
+const SA_TAGS=()=>[['nett',L('Nettoyer','Cleanse')],['trait',L('Traiter','Treat')],['hydr',L('Hydrater','Moisturise')],['prot',L('Protéger','Protect')],['rasage',L('Rasage et barbe','Shave and beard')],['yeux',L('Yeux et lèvres','Eyes and lips')],['corps',L('Corps','Body')],['cheveux',L('Cheveux','Hair')],['bouche',L('Dents','Teeth')],['masque',L('Masques et gommages','Masks and scrubs')],['parfum',L('Parfum et déo','Scent and deodorant')]];
+const SA_MOM=()=>[['matin',L('Matin','Morning'),'sun'],['soir',L('Soir','Evening'),'moon'],['deux',L('Matin et soir','Morning and evening'),'circle-half'],['semaine',L('Pas tous les jours','Not every day'),'calendar-blank']];
+const SA_FORMES=()=>[['goutte',L('Compte-gouttes','Dropper')],['tube',L('Tube','Tube')],['pot',L('Pot','Jar')],['pompe',L('Pompe','Pump')],['flacon',L('Flacon','Bottle')],['spray',L('Spray','Spray')],['stick',L('Stick','Stick')],['rasoir',L('Rasoir','Razor')],['brosse',L('Brosse','Brush')],['parfum',L('Parfum','Perfume')]];
+const SA_COUL=['#F6C9D4','#E9A7B9','#F3D9A4','#E8B44E','#C8B6F2','#9C7FE0','#BFE6F2','#B9E5CF','#F7F3EE','#C9C9CF'];
+/* [clé, fr, en, tag, moment, forme, couleur, tous les n jours si pas quotidien] */
+function saCat(){return [
+  ['nett','Nettoyant doux','Gentle cleanser','nett','deux','tube','#BFE6F2'],['micel','Eau micellaire','Micellar water','nett','soir','flacon','#F7F3EE'],['huiled','Huile démaquillante','Cleansing oil','nett','soir','pompe','#F3D9A4'],['salic','Nettoyant à l’acide salicylique','Salicylic acid cleanser','nett','soir','tube','#B9E5CF'],
+  ['hyal','Sérum acide hyaluronique','Hyaluronic acid serum','trait','matin','goutte','#F7F3EE'],['vitc','Sérum vitamine C','Vitamin C serum','trait','matin','goutte','#E8B44E'],['niac','Sérum niacinamide','Niacinamide serum','trait','deux','goutte','#BFE6F2'],['retinol','Rétinol','Retinol','trait','soir','goutte','#C8B6F2'],['aha','Exfoliant AHA ou BHA','AHA or BHA exfoliant','trait','semaine','flacon','#F6C9D4',3],['bouton','Soin anti-imperfections','Blemish treatment','trait','soir','tube','#B9E5CF'],
+  ['creme','Crème hydratante','Moisturiser','hydr','deux','pot','#F6C9D4'],['nuit','Crème de nuit','Night cream','hydr','soir','pot','#C8B6F2'],['gel','Gel hydratant léger','Light gel moisturiser','hydr','matin','pot','#BFE6F2'],
+  ['spf','Écran solaire SPF 50','Sunscreen SPF 50','prot','matin','tube','#F3D9A4'],['levspf','Baume à lèvres SPF','Lip balm SPF','prot','matin','stick','#E9A7B9'],
+  ['mousse','Mousse ou gel à raser','Shaving foam or gel','rasage','matin','spray','#F7F3EE'],['rasoir','Rasage','Shave','rasage','matin','rasoir','#C9C9CF'],['apres','Baume après-rasage','Aftershave balm','rasage','matin','flacon','#BFE6F2'],['barbe','Huile à barbe','Beard oil','rasage','matin','goutte','#E8B44E'],['tondeuse','Tailler la barbe','Trim the beard','rasage','semaine','rasoir','#C9C9CF',7],
+  ['yeux','Contour des yeux','Eye cream','yeux','deux','tube','#F7F3EE'],['levres','Baume à lèvres','Lip balm','yeux','soir','stick','#E9A7B9'],['patch','Patchs yeux','Eye patches','yeux','semaine','pot','#F3D9A4',7],
+  ['douche','Gel douche','Shower gel','corps','matin','flacon','#B9E5CF'],['lait','Lait pour le corps','Body lotion','corps','soir','pompe','#F7F3EE'],['mains','Crème mains','Hand cream','corps','soir','tube','#F6C9D4'],['gomcorps','Gommage corps','Body scrub','corps','semaine','pot','#F3D9A4',7],['ongles','Soin des ongles','Nail care','corps','semaine','goutte','#E9A7B9',7],
+  ['shamp','Shampooing','Shampoo','cheveux','semaine','flacon','#C8B6F2',2],['apshamp','Après-shampooing','Conditioner','cheveux','semaine','flacon','#F6C9D4',2],['masquec','Masque cheveux','Hair mask','cheveux','semaine','pot','#E8B44E',7],['huilec','Huile pour cheveux','Hair oil','cheveux','soir','goutte','#F3D9A4'],
+  ['dents','Brossage des dents','Brush teeth','bouche','deux','brosse','#BFE6F2'],['fil','Fil dentaire','Floss','bouche','soir','brosse','#F7F3EE'],['bdb','Bain de bouche','Mouthwash','bouche','soir','flacon','#B9E5CF'],
+  ['masque','Masque visage','Face mask','masque','semaine','pot','#B9E5CF',7],['gomme','Gommage visage','Face scrub','masque','semaine','tube','#F6C9D4',7],
+  ['deo','Déodorant','Deodorant','parfum','matin','stick','#F7F3EE'],['parfum','Parfum','Perfume','parfum','matin','parfum','#E9A7B9']]}
+const saK=k=>saCat().find(x=>x[0]===k);
+let saTag='tout',saMomF='tout';
+function saD(){if(D.sante&&D.sante.v===1)return D.sante;
+  const S=D.sante={v:1,it:[],log:{}},auj=new Date();
+  ['nett','hyal','spf','creme','retinol','dents','deo','masque'].forEach(k=>{const c=saK(k);S.it.push({id:uid('s'),k,n:L(c[1],c[2]),tag:c[3],mom:c[4],forme:c[5],c:c[6],f:c[7]||null,ex:1})});
+  for(let i=1;i<9;i++){const d=iso(agAjJ(auj,-i)),l=S.log[d]={};S.it.forEach((x,j)=>{if(x.mom==='semaine'){if(i===4)l[x.id]=1;return}const p=.62+((j*7+i*3)%10)/30;['m','s'].forEach(s=>{if(saBesoin(x,s)&&((i*13+j*5+(s==='m'?1:2))%10)/10<p)l[x.id+':'+s]=1})})}
+  return S}
+const saBesoin=(x,s)=>x.mom==='deux'||(x.mom==='matin'&&s==='m')||(x.mom==='soir'&&s==='s');
+const saDer=(S,x)=>{const ds=Object.keys(S.log).filter(d=>S.log[d][x.id]).sort();return ds[ds.length-1]||null};
+function saStats(S){const a=iso(new Date()),l=S.log[a]||{},quot=S.it.filter(x=>x.mom!=='semaine');
+  const m=quot.filter(x=>saBesoin(x,'m')),s=quot.filter(x=>saBesoin(x,'s')),mf=m.filter(x=>l[x.id+':m']).length,sf=s.filter(x=>l[x.id+':s']).length;
+  let tot=0,n=0;for(let i=0;i<7;i++){const d=iso(agAjJ(new Date(),-i)),ld=S.log[d]||{},bes=m.length+s.length;if(!bes)continue;tot+=(m.filter(x=>ld[x.id+':m']).length+s.filter(x=>ld[x.id+':s']).length)/bes;n++}
+  const heb=S.it.filter(x=>x.mom==='semaine'),hebOk=heb.filter(x=>{const d=saDer(S,x);return d&&(deIso(a)-deIso(d))/864e5<(x.f||7)}).length;
+  return {m:[mf,m.length],s:[sf,s.length],reg:n?Math.round(tot/n*100):0,heb:[hebOk,heb.length]}}
+/* dessin d'un produit : flacon en verre, couleur du soin, bouchon or rose, cristal derrière */
+function saProd(x,u){const c=x.c||'#F6C9D4',or='url(#'+u+'o)',verre=`fill="${c}" fill-opacity=".55" stroke="#fff" stroke-opacity=".7" stroke-width="1.2"`,ref=`<path d="M0 0" />`;
+  const cr=`<g opacity=".85"><path d="M62 82 L70 40 L80 30 L88 44 L84 84 Z" fill="url(#${u}k)"/><path d="M70 40 L80 30 L78 84 L62 82 Z" fill="#fff" opacity=".25"/><path d="M84 84 L90 56 L98 52 L100 86 Z" fill="url(#${u}k)" opacity=".8"/></g>`;
+  let b='';switch(x.forme){
+    case 'goutte':b=`<rect x="34" y="44" width="26" height="40" rx="6" ${verre}/><rect x="36" y="58" width="22" height="24" rx="4" fill="${c}"/><rect x="38" y="36" width="18" height="9" rx="2" fill="${or}"/><path d="M40 36 Q40 20 47 18 Q54 20 54 36 Z" fill="#f4f1f2"/><rect x="38" y="48" width="3" height="30" rx="1.5" fill="#fff" opacity=".6"/>`;break;
+    case 'tube':b=`<path d="M33 30 H61 L57 78 H37 Z" ${verre}/><path d="M35 42 H59 L56.5 76 H37.5 Z" fill="${c}"/><rect x="38" y="78" width="18" height="10" rx="2" fill="${or}"/><rect x="37" y="34" width="3" height="38" rx="1.5" fill="#fff" opacity=".6"/>`;break;
+    case 'pot':b=`<rect x="26" y="56" width="44" height="30" rx="8" ${verre}/><rect x="28" y="62" width="40" height="22" rx="6" fill="${c}"/><rect x="24" y="46" width="48" height="12" rx="4" fill="${or}"/><rect x="30" y="62" width="4" height="18" rx="2" fill="#fff" opacity=".55"/>`;break;
+    case 'pompe':b=`<rect x="32" y="44" width="30" height="42" rx="8" ${verre}/><rect x="34" y="56" width="26" height="28" rx="6" fill="${c}"/><rect x="42" y="32" width="10" height="12" fill="${or}"/><path d="M38 28 H58 V33 H38 Z" fill="${or}"/><path d="M58 30 H64 V34" stroke="#d9a48f" stroke-width="3" fill="none"/><rect x="35" y="48" width="3" height="32" rx="1.5" fill="#fff" opacity=".6"/>`;break;
+    case 'spray':b=`<rect x="32" y="36" width="30" height="50" rx="7" ${verre}/><rect x="34" y="40" width="26" height="44" rx="5" fill="${c}"/><rect x="37" y="24" width="20" height="13" rx="3" fill="${or}"/><rect x="51" y="27" width="9" height="4" rx="2" fill="#f4f1f2"/><rect x="36" y="44" width="3" height="34" rx="1.5" fill="#fff" opacity=".6"/>`;break;
+    case 'stick':b=`<rect x="36" y="46" width="22" height="40" rx="5" ${verre}/><rect x="38" y="50" width="18" height="34" rx="4" fill="${c}"/><path d="M39 46 V36 Q47 28 55 36 V46 Z" fill="${c}" stroke="#fff" stroke-opacity=".6"/><rect x="36" y="44" width="22" height="5" rx="2" fill="${or}"/>`;break;
+    case 'rasoir':b=`<rect x="44" y="40" width="7" height="46" rx="3.5" fill="${or}"/><rect x="45.5" y="46" width="4" height="30" rx="2" fill="${c}" opacity=".8"/><rect x="32" y="26" width="31" height="14" rx="4" fill="#f4f1f2" stroke="#fff"/><path d="M34 33 H61" stroke="${c}" stroke-width="2.5"/>`;break;
+    case 'brosse':b=`<rect x="44" y="40" width="7" height="46" rx="3.5" fill="${c}" stroke="#fff" stroke-opacity=".6"/><rect x="43" y="22" width="9" height="20" rx="3" fill="${c}"/>${[0,1,2,3].map(i=>`<rect x="${37}" y="${24+i*4.4}" width="7" height="2.6" rx="1.3" fill="#fff"/>`).join('')}<rect x="45" y="46" width="2" height="30" rx="1" fill="#fff" opacity=".5"/>`;break;
+    case 'parfum':b=`<rect x="28" y="46" width="38" height="40" rx="8" ${verre}/><rect x="31" y="54" width="32" height="29" rx="6" fill="${c}"/><rect x="41" y="36" width="12" height="10" fill="${or}"/><rect x="38" y="26" width="18" height="11" rx="3" fill="#f4f1f2" stroke="#fff"/><rect x="32" y="50" width="4" height="28" rx="2" fill="#fff" opacity=".55"/>`;break;
+    default:b=`<rect x="34" y="40" width="26" height="46" rx="8" ${verre}/><rect x="36" y="52" width="22" height="32" rx="6" fill="${c}"/><rect x="40" y="28" width="14" height="13" rx="3" fill="${or}"/><rect x="37" y="44" width="3" height="34" rx="1.5" fill="#fff" opacity=".6"/>`}
+  return `<svg class="sa-p" viewBox="0 0 110 100" aria-hidden="true"><defs><linearGradient id="${u}o" x1="0" x2="1"><stop offset="0" stop-color="#b98270"/><stop offset=".45" stop-color="#f3cdbd"/><stop offset="1" stop-color="#a9705f"/></linearGradient>
+    <linearGradient id="${u}k" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".5" stop-color="${['soir','semaine'].includes(x.mom)?'#b89be8':'#f4b8c8'}"/><stop offset="1" stop-color="${['soir','semaine'].includes(x.mom)?'#7b5bbf':'#e08aa5'}"/></linearGradient></defs>${cr}${b}<ellipse cx="54" cy="90" rx="30" ry="3.5" fill="#000" opacity=".12"/></svg>`}
+const DRIP='<svg class="sa-drip" viewBox="0 0 200 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H200V5c-7 0-9 3-10.5 9s-5.5 8-7 0-3.5-9-12.5-9H96c-5 0-7 2-8 7.5s-3.5 9-5.5 2-3-9.5-10-9.5H34c-5 0-7 2.5-8.5 7s-4.5 5.5-5.5 0S17 5 9 5H0Z"/></svg>';
+function saCarte(S,x,a){const l=S.log[a]||{},u='p'+x.id.replace(/\W/g,''),T=SA_TAGS().find(t=>t[0]===x.tag);
+  let acts='';if(x.mom==='semaine'){const d=saDer(S,x),j=d?Math.round((deIso(a)-deIso(d))/864e5):null,f=x.f||7,on=!!l[x.id];
+    acts=`<button class="sa-ok ${on?'on':''}" data-sa="fait" data-id="${x.id}" data-s=""><i class="ph-bold ph-check"></i>${on?L('Fait','Done'):j==null?L('Pas encore','Not yet'):j>=f?L('À faire','Due'):L(`Il y a ${j} j`,`${j} d ago`)}</button><small class="sa-fq">${f===7?L('1 fois par semaine','Once a week'):L(`Tous les ${f} jours`,`Every ${f} days`)}</small>`}
+  else acts=['m','s'].filter(s=>saBesoin(x,s)).map(s=>{const on=!!l[x.id+':'+s];return `<button class="sa-ok ${on?'on':''}" data-sa="fait" data-id="${x.id}" data-s="${s}" aria-pressed="${on}"><i class="ph ph-${s==='m'?'sun':'moon'}"></i>${s==='m'?L('Matin','Morning'):L('Soir','Evening')}</button>`}).join('');
+  return `<article class="sa-c" data-id="${x.id}"><button class="sa-ed" data-sa="edit" data-id="${x.id}" aria-label="${L('Modifier','Edit')}"><i class="ph ph-dots-three"></i></button>
+    <div class="sa-m">${saProd(x,u)}</div><h4>${esc(x.n)}</h4><p class="sa-t">${esc(T?T[1]:x.tag)}</p><div class="sa-a">${acts}</div>${DRIP}</article>`}
+function rendSante(anim=true){const S=saD(),a=iso(new Date()),st=saStats(S),ex=S.it.some(x=>x.ex),tags=SA_TAGS().filter(([k])=>S.it.some(x=>x.tag===k)),autres=[...new Set(S.it.map(x=>x.tag).filter(t=>!SA_TAGS().some(([k])=>k===t)))];
+  const vis=S.it.filter(x=>(saTag==='tout'||x.tag===saTag)&&(saMomF==='tout'||(saMomF==='matin'?saBesoin(x,'m')&&x.mom!=='semaine':saMomF==='soir'?saBesoin(x,'s')&&x.mom!=='semaine':x.mom==='semaine')));
+  const n=k=>S.it.filter(x=>k==='matin'?saBesoin(x,'m')&&x.mom!=='semaine':k==='soir'?saBesoin(x,'s')&&x.mom!=='semaine':x.mom==='semaine').length;
+  const barre=(t,v,tot,txt)=>`<div class="sa-rb"><div><span>${t}</span><small>${txt}</small></div><div class="sa-rt"><i style="width:${tot?Math.round(v/tot*100):0}%"></i></div></div>`;
+  const h=new Date().getHours(),salut=h<12?L('Ta routine du matin','Your morning routine'):h<18?L('Ta journée en douceur','Your gentle day'):L('Ta routine du soir','Your evening routine');
+  $('#ap-in').innerHTML=`<div class="sa">
+    <header class="ap-tete"><div><p class="surt">${L('Santé','Health')}</p><h1>${L('Tes soins','Your care')}</h1></div></header>
+    ${ex?`<div class="demo-b sa-demo"><i class="ph ph-info"></i><span>${L('Ce sont des exemples. Garde ce qui te ressemble, ajoute tes soins, puis efface-les.','These are examples. Keep what suits you, add your own, then clear them.')}</span><button class="pilule" data-sa="ex"><i class="ph ph-eraser"></i>${L('Effacer les exemples','Clear the examples')}</button></div>`:''}
+    <div class="sa-roll">
+      <section class="sa-hero sa-verre"><div class="sa-hd"><span class="sa-perle"></span>${L('Soin de soi','Self-care')}</div><h2>${salut}</h2><p>${L('Matin, soir, et ce qui revient chaque semaine. Pour tout le monde, à ton rythme.','Morning, evening and what comes back each week. For everyone, at your pace.')}</p>
+        <button class="sa-btn" data-sa="add"><i class="ph ph-plus"></i>${L('Ajouter un soin','Add a step')}</button>${DRIP.replace('sa-drip','sa-drip big')}</section>
+      <div class="sa-pills">${SA_MOM().filter(m=>m[0]!=='deux').map(([k,t,i])=>`<button class="sa-pill ${saMomF===k?'on':''}" data-sa="mom" data-k="${k}"><span><i class="ph ph-${i}"></i></span>${t}<small>${n(k)}</small></button>`).join('')}</div>
+      <section class="sa-rout sa-verre"><h3>${L('Ma routine','My routine')}</h3>
+        ${barre(L('Matin','Morning'),st.m[0],st.m[1],`${st.m[0]}/${st.m[1]}`)}${barre(L('Soir','Evening'),st.s[0],st.s[1],`${st.s[0]}/${st.s[1]}`)}
+        ${barre(L('Régularité sur 7 jours','Consistency over 7 days'),st.reg,100,st.reg+' %')}${st.heb[1]?barre(L('Soins de la semaine','Weekly care'),st.heb[0],st.heb[1],`${st.heb[0]}/${st.heb[1]}`):''}${DRIP}</section>
+    </div>
+    <div class="sa-tags"><button class="${saTag==='tout'?'on':''}" data-sa="tag" data-k="tout">${L('Tous','All')}<small>${S.it.length}</small></button>${tags.map(([k,t])=>`<button class="${saTag===k?'on':''}" data-sa="tag" data-k="${k}">${t}<small>${S.it.filter(x=>x.tag===k).length}</small></button>`).join('')}${autres.map(t=>`<button class="${saTag===t?'on':''}" data-sa="tag" data-k="${esc(t)}">${esc(t)}<small>${S.it.filter(x=>x.tag===t).length}</small></button>`).join('')}</div>
+    <div class="sa-g" id="sa-g">${vis.map(x=>saCarte(S,x,a)).join('')}<button class="sa-c sa-nv" data-sa="add"><i class="ph ph-plus"></i><span>${L('Créer un carré','Create a card')}</span></button></div>
+    <p class="note sa-astuce">${L('Maintiens et fais glisser un carré pour changer l’ordre de ta routine.','Hold and drag a card to reorder your routine.')}</p>
+    <section class="sa-bib sa-verre"><h3>${L('Idées de soins, pour tout le monde','Care ideas, for everyone')}</h3><p>${L('Touche pour ajouter à ta routine. Tu pourras tout modifier ensuite.','Tap to add it to your routine. You can change everything afterwards.')}</p>
+      ${SA_TAGS().map(([k,t])=>{const l=saCat().filter(c=>c[3]===k);return `<div class="sa-bg"><h4>${t}</h4><div>${l.map(c=>{const deja=S.it.some(x=>x.k===c[0]);return `<button data-sa="lib" data-k="${c[0]}" ${deja?'disabled aria-pressed="true"':''}><i class="ph ph-${deja?'check':'plus'}"></i>${esc(L(c[1],c[2]))}</button>`}).join('')}</div></div>`}).join('')}${DRIP}</section>
+  </div>`;
+  if(anim)saRoule();saTri()}
+function saRoule(){if(REDUIT||!window.gsap)return;const els=$$('#ap-in .sa-roll>*, #ap-in .sa-tags, #ap-in .sa-g>.sa-c, #ap-in .sa-bib');
+  gsap.fromTo(els,{rotationY:62,opacity:0,transformOrigin:'50% 50% -900px'},{rotationY:0,opacity:1,duration:1.6,ease:'power3.out',stagger:.07,clearProps:'transform,opacity'})}
+function saTri(){const g=$('#sa-g');if(!g||!window.Sortable)return;Sortable.create(g,{animation:220,delay:180,delayOnTouchOnly:false,filter:'.sa-nv',draggable:'.sa-c:not(.sa-nv)',ghostClass:'sa-fant',
+  onEnd:()=>{const S=saD(),ids=[...g.querySelectorAll('.sa-c[data-id]')].map(e=>e.dataset.id),vis=S.it.filter(x=>ids.includes(x.id)),autres=S.it.filter(x=>!ids.includes(x.id));vis.sort((a,b)=>ids.indexOf(a.id)-ids.indexOf(b.id));S.it=[...vis,...autres];sauve()}})}
+function formSa(x,base){const S=saD(),v=x?{...x}:base?{n:L(base[1],base[2]),tag:base[3],mom:base[4],forme:base[5],c:base[6],f:base[7]||7}:{n:'',tag:'hydr',mom:'deux',forme:'goutte',c:'#F6C9D4',f:7};
+  const prev=()=>saProd(v,'prev');
+  formV({titre:x?L('Modifier le soin','Edit the step'):L('Nouveau carré','New card'),large:true,
+    html:`<div class="sa-fp" id="sa-fp">${prev()}</div>
+      <div><label class="lib" for="sa-n">${L('Nom','Name')}</label><input class="champ" id="sa-n" name="n" maxlength="50" value="${esc(v.n)}" placeholder="${L('Acide hyaluronique, mousse à raser…','Hyaluronic acid, shaving foam…')}"></div>
+      <div><label class="lib" for="sa-tg">${L('Tag','Tag')}</label><input class="champ" id="sa-tg" name="tag" list="sa-tl" maxlength="30" value="${esc((SA_TAGS().find(t=>t[0]===v.tag)||[0,v.tag])[1])}"><datalist id="sa-tl">${SA_TAGS().map(([,t])=>`<option value="${t}">`).join('')}</datalist><small class="note">${L('Choisis dans la liste ou crée ton propre tag.','Pick from the list or create your own tag.')}</small></div>
+      <div><span class="lib">${L('Quand ?','When?')}</span>${champChoix('mom',SA_MOM(),v.mom)}</div>
+      <div class="sa-fqz" ${v.mom==='semaine'?'':'hidden'}><label class="lib" for="sa-f">${L('Tous les combien de jours ?','Every how many days?')}</label><input class="champ" id="sa-f" name="f" type="number" min="1" max="60" value="${v.f||7}"></div>
+      <div><span class="lib">${L('Forme','Shape')}</span>${champChoix('forme',SA_FORMES(),v.forme)}</div>
+      <div><span class="lib">${L('Couleur','Colour')}</span><input type="hidden" name="c" value="${v.c}"><div class="gb-sw sa-sw">${SA_COUL.map(c=>`<button type="button" data-c="${c}" style="--c:${c}" aria-pressed="${c.toLowerCase()===v.c.toLowerCase()}" aria-label="${c}"></button>`).join('')}<label class="gb-perso" style="--c:${v.c}"><input type="color" value="${v.c}" aria-label="${L('Autre couleur','Other colour')}"><i class="ph ph-eyedropper"></i></label></div></div>`,
+    init:d=>{const maj=()=>{v.forme=d.querySelector('[name=forme]').value;v.c=d.querySelector('[name=c]').value;v.mom=d.querySelector('[name=mom]').value;d.querySelector('.sa-fqz').hidden=v.mom!=='semaine';d.querySelector('#sa-fp').innerHTML=prev()};
+      d.querySelectorAll('[data-ch]').forEach(b=>b.addEventListener('click',()=>setTimeout(maj)));
+      const sw=d.querySelector('.sa-sw'),set=c=>{d.querySelector('[name=c]').value=c;sw.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c.toLowerCase()===c.toLowerCase()));sw.querySelector('.gb-perso').style.setProperty('--c',c);maj()};
+      sw.querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',()=>set(b.dataset.c)));sw.querySelector('input[type=color]').addEventListener('input',e=>set(e.target.value))},
+    ok:f=>{const n=f.n.value.trim();if(!n)return L('Donne un nom à ce soin.','Give this step a name.');const tt=f.tag.value.trim(),tk=(SA_TAGS().find(t=>norm(t[1])===norm(tt))||[tt||L('Autre','Other')])[0];
+      const o={n,tag:tk,mom:f.mom.value,forme:f.forme.value,c:f.c.value,f:f.mom.value==='semaine'?Math.max(1,Math.min(60,Math.round(+f.f.value)||7)):null};
+      if(x){Object.assign(x,o);delete x.ex}else S.it.push({id:uid('s'),k:base?.[0],...o});sauve();rendSante();toast(x?L('Soin modifié','Step updated'):L('Soin ajouté','Step added'))},
+    suppr:x?()=>{const i=S.it.indexOf(x);S.it.splice(i,1);sauve();rendSante();annuler(L('Soin retiré','Step removed'),()=>{S.it.splice(i,0,x);sauve();rendSante()})}:null})}
+function saMaj(){const y=$('#appli').scrollTop;rendSante(false);$('#appli').scrollTop=y}
+$('#appli').addEventListener('click',e=>{const b=e.target.closest('[data-sa]');if(!b||vueA!=='sante')return;const S=saD(),a=b.dataset.sa,x=b.dataset.id&&S.it.find(y=>y.id===b.dataset.id);
+  if(a==='add')return formSa();if(a==='edit'&&x)return formSa(x);
+  if(a==='lib'){const c=saK(b.dataset.k);if(!c||S.it.some(y=>y.k===c[0]))return;S.it.push({id:uid('s'),k:c[0],n:L(c[1],c[2]),tag:c[3],mom:c[4],forme:c[5],c:c[6],f:c[7]||null});sauve();toast(L('Ajouté à ta routine','Added to your routine'));return saMaj()}
+  if(a==='tag'){saTag=b.dataset.k;return saMaj()}
+  if(a==='mom'){saMomF=saMomF===b.dataset.k?'tout':b.dataset.k;return saMaj()}
+  if(a==='ex'){const av=S.it.slice(),lg=JSON.parse(JSON.stringify(S.log));const ids=new Set(S.it.filter(y=>y.ex).map(y=>y.id));S.it=S.it.filter(y=>!y.ex);for(const d in S.log){for(const k in S.log[d])if(ids.has(k.split(':')[0]))delete S.log[d][k]}sauve();saMaj();return annuler(L('Exemples effacés','Examples cleared'),()=>{S.it=av;S.log=lg;sauve();saMaj()})}
+  if(a==='fait'&&x){const d=iso(new Date()),l=S.log[d]=S.log[d]||{},k=b.dataset.s?x.id+':'+b.dataset.s:x.id;if(l[k])delete l[k];else{l[k]=1;delete x.ex;etincelles(b)}sauve();saMaj();
+    const nb=$(`.sa-c[data-id="${x.id}"] [data-s="${b.dataset.s}"]`);if(nb&&!REDUIT&&window.gsap)gsap.fromTo(nb,{scale:.85},{scale:1,duration:.5,ease:'back.out(3)'})}});
 
 /* =========================================================
    8. EXPORT / IMPORT

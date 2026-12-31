@@ -2041,6 +2041,47 @@ html.sa-mode #rail{background:rgba(92,70,82,.34);border-color:rgba(255,255,255,.
 .sa-demo .pilule{color:var(--ink);border-color:rgba(74,52,64,.3);background:rgba(255,255,255,.5)}
 .sa-hero{background:radial-gradient(120% 90% at 80% 110%,rgba(240,205,190,.35),transparent 60%),linear-gradient(160deg,rgba(255,255,255,.2),transparent 45%),var(--vf)}
 @media (max-width:860px){.sa-roll{row-gap:36px}}
+/* ================= ACCUEIL : aujourd'hui ================= */
+.auj{display:grid;gap:18px;margin:0 0 40px}
+.aj-s{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.aj-d{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:14px;letter-spacing:.02em;opacity:.9}.aj-d .ph{font-size:20px}
+.aj-salut h2{margin:0;font:400 clamp(44px,6vw,76px)/1 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em}
+.aj-p{margin:8px 0 0;font-size:16px;opacity:.88}
+.aj-go .ph-arrow-right{margin-left:2px}
+.aj-fr{padding:16px 18px 18px;border-radius:26px;cursor:pointer;transition:transform .3s var(--ease,ease)}
+.aj-fr:hover{transform:translateY(-2px)}.aj-fr:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.aj-ft{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.aj-ft span{display:flex;align-items:center;gap:8px;font-weight:500}.aj-ft small{font-size:13px;opacity:.85}
+.aj-ent{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.aj-ent span{padding:4px 10px;border-radius:999px;font-size:12.5px;background:color-mix(in srgb,var(--c) 30%,transparent);border:1px solid color-mix(in srgb,var(--c) 70%,transparent)}
+.aj-piste{position:relative}
+.aj-h{position:absolute;left:0;right:0;top:0;height:16px;font-size:11px;opacity:.7}.aj-h span{position:absolute;transform:translateX(-50%);white-space:nowrap}.aj-h span:first-child{transform:none}
+.aj-z{position:absolute;left:0;right:0;top:18px;bottom:0;border-radius:12px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 1px,transparent 1px calc(100%/6))}
+.aj-b{position:absolute;display:flex;align-items:center;padding:0 8px;border-radius:9px;overflow:hidden;background:color-mix(in srgb,var(--c) 34%,rgba(255,255,255,.08));border:1px solid color-mix(in srgb,var(--c) 75%,transparent);box-shadow:0 0 12px -4px var(--c);font-size:12px;white-space:nowrap}
+.aj-b b{font-weight:500;overflow:hidden;text-overflow:ellipsis}.aj-b .ph{margin-right:4px}.aj-b.passe{opacity:.55}.aj-b.fait b{text-decoration:line-through}
+.aj-now{position:absolute;top:-4px;bottom:-4px;width:2px;margin-left:-1px;border-radius:1px;background:#ff8a8a;box-shadow:0 0 8px #ff8a8a}
+.aj-now::before{content:"";position:absolute;top:-3px;left:-3px;width:8px;height:8px;border-radius:50%;background:#ff8a8a}
+.aj-cartes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1.3fr);gap:18px}
+.aj-c{padding:16px 18px;border-radius:24px;display:flex;flex-direction:column;gap:12px}
+.aj-ct{display:flex;align-items:center;justify-content:space-between}.aj-ct span{display:flex;align-items:center;gap:8px;font-weight:500}.aj-ct small{opacity:.8;font-size:13px}
+.aj-ev{display:flex;align-items:center;gap:14px}
+.aj-verre{flex:none;width:48px;height:62px;overflow:visible}.aj-eaux{transition:y .8s cubic-bezier(.2,.8,.2,1)}
+.aj-seg{flex:1;display:grid;grid-auto-flow:column;gap:4px}.aj-seg i{height:8px;border-radius:4px;background:rgba(255,255,255,.18)}.aj-seg i.on{background:rgba(255,255,255,.9)}
+.aj-plus{align-self:flex-start}
+.aj-ml{display:grid;gap:8px}
+.aj-ml button{display:flex;align-items:center;gap:12px;padding:8px 12px;border-radius:16px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:inherit;font:inherit;text-align:left;transition:background .25s}
+.aj-ml button:hover{background:rgba(255,255,255,.14)}.aj-ml button.on{background:rgba(255,255,255,.88);color:var(--encre)}
+.aj-ml .ck{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1.5px solid currentColor;font-size:13px}
+.aj-ml span:last-child{display:grid}.aj-ml b{font-weight:500;font-size:14px}.aj-ml small{font-size:12px;opacity:.75}
+.aj-ag{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.aj-an{position:relative;display:grid;justify-items:center;text-align:center}
+.aj-an svg{width:100%;max-width:74px;transform:rotate(-90deg)}
+.aj-an circle{fill:none;stroke-width:6;stroke-linecap:round}.aj-an .f{stroke:rgba(255,255,255,.16)}.aj-an .v{stroke:#fff;filter:drop-shadow(0 0 4px rgba(255,255,255,.7))}
+.aj-an>i{position:absolute;top:0;width:100%;max-width:74px;aspect-ratio:1;display:grid;place-items:center;font-size:20px}
+.aj-an b{margin-top:6px;font-size:13px;font-weight:500}.aj-an small{font-size:11.5px;opacity:.75}
+#tableau.avec-auj .barre{margin-top:6px}
+@media (max-width:1000px){.aj-cartes{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.aj-ans{grid-column:1/-1}}
+@media (max-width:600px){.aj-cartes{grid-template-columns:minmax(0,1fr)}.aj-s{align-items:flex-start}}
+@media (prefers-reduced-motion:reduce){.aj-eaux,.aj-fr{transition:none}}
 </style>
 </head>
 <body>
@@ -5992,6 +6033,53 @@ $('#appli').addEventListener('click',e=>{const b=e.target.closest('[data-sa]');i
   if(a==='ex'){const av=S.it.slice(),lg=JSON.parse(JSON.stringify(S.log));const ids=new Set(S.it.filter(y=>y.ex).map(y=>y.id));S.it=S.it.filter(y=>!y.ex);for(const d in S.log){for(const k in S.log[d])if(ids.has(k.split(':')[0]))delete S.log[d][k]}sauve();saMaj();return annuler(L('Exemples effacés','Examples cleared'),()=>{S.it=av;S.log=lg;sauve();saMaj()})}
   if(a==='fait'&&x){const d=iso(new Date()),l=S.log[d]=S.log[d]||{},k=b.dataset.s?x.id+':'+b.dataset.s:x.id;if(l[k])delete l[k];else{l[k]=1;delete x.ex;etincelles(b)}sauve();saMaj();
     const nb=$(`.sa-c[data-id="${x.id}"] [data-s="${b.dataset.s}"]`);if(nb&&!REDUIT&&window.gsap)gsap.fromTo(nb,{scale:.85},{scale:1,duration:.5,ease:'back.out(3)'})}});
+
+/* =====================================================================
+   ACCUEIL : bonjour selon l'heure, frise du jour, eau, médicaments, anneaux
+   ===================================================================== */
+const SAL_P=()=>({matin:L(['Une journée toute neuve commence.','Commence doucement, tout va bien.','Un verre d’eau, et c’est parti.','Prends le temps de bien démarrer.','Aujourd’hui, une chose à la fois.','Le matin est à toi.','Respire, la journée est devant toi.'],['A brand new day begins.','Start gently, all is well.','A glass of water, and off you go.','Take time to start well.','Today, one thing at a time.','The morning is yours.','Breathe, the day is ahead of you.']),
+  aprem:L(['Tu es à la moitié, continue comme ça.','Une petite pause te ferait du bien.','Pense à boire un verre d’eau.','Ce que tu as fait ce matin compte.','Doucement, tu avances bien.','Encore un peu, et la soirée arrive.','Un pas après l’autre.'],['You’re halfway there, keep going.','A short break would do you good.','Remember to drink some water.','What you did this morning counts.','Gently, you’re doing well.','A bit more, and the evening is here.','One step at a time.']),
+  soir:L(['Tu peux ralentir maintenant.','Pense à ce qui t’a fait du bien aujourd’hui.','La journée est faite, bravo.','Prépare-toi une nuit douce.','Pose ton téléphone, respire.','Demain est un autre jour.','Repose-toi, tu l’as mérité.'],['You can slow down now.','Think of what felt good today.','The day is done, well done.','Get ready for a gentle night.','Put your phone down, breathe.','Tomorrow is another day.','Rest, you’ve earned it.'])});
+function salut(){const n=new Date(),h=n.getHours(),k=h>=5&&h<12?'matin':h>=12&&h<18?'aprem':'soir',P=SAL_P()[k];
+  return {k,t:k==='matin'?L('Bonjour','Good morning'):k==='aprem'?L('Bon après-midi','Good afternoon'):L('Bonsoir','Good evening'),ic:k==='matin'?'sun-horizon':k==='aprem'?'sun':'moon-stars',p:P[(n.getDate()+n.getMonth())%P.length]}}
+function anneau(v,lab,txt,ic){const r=Math.max(0,Math.min(1,v||0));return `<div class="aj-an"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" class="f"/><circle cx="32" cy="32" r="26" class="v" pathLength="100" style="opacity:${r>0?1:0}" stroke-dasharray="${Math.round(r*100)} 100"/></svg><i class="ph ph-${ic}"></i><b>${lab}</b><small>${txt}</small></div>`}
+function rendAuj(){const z=$('#auj');if(!z)return;const n=new Date(),s=iso(n),V=vieD(),l=logL(s)||{},S=salut();
+  /* frise */
+  const Lj=agDuJour(n),ent=Lj.filter(e=>e.j),pl=agPlace(Lj),deb=Math.min(6*60,...pl.map(e=>e.deb)),fin=24*60,span=fin-deb,nl=Math.max(1,...pl.map(e=>e.nc||1)),mn=n.getHours()*60+n.getMinutes();
+  const pc=m=>((m-deb)/span*100).toFixed(2),heures=[];for(let h=Math.ceil(deb/60);h<=24;h+=3)heures.push(h);
+  const blocs=pl.map(e=>`<span class="aj-b ${e.fait?'fait':''} ${e.fin<=mn?'passe':''}" style="--c:${e.c};left:${pc(e.deb)}%;width:max(10px,calc(${pc(Math.min(fin,e.fin))}% - ${pc(e.deb)}%));top:${(e.col||0)/nl*100}%;height:calc(${100/nl}% - 4px)" title="${esc(e.titre||'')} · ${agFmtH(e.deb)}"><b>${e.act?`<i class="ph ph-${esc(e.a.icone)}"></i>`:''}${esc(e.titre||'')}</b></span>`).join('');
+  const proch=pl.filter(e=>e.deb>=mn).sort((a,b)=>a.deb-b.deb)[0],enCours=pl.filter(e=>e.deb<=mn&&e.fin>mn)[0];
+  /* eau, médicaments, anneaux */
+  const obj=V.eauObj*V.verre,ml=l.eau||0,nv=Math.round(ml/V.verre),sup=V.supps.slice().sort((a,b)=>hm(a.heure)-hm(b.heure)),pris=suppsPris(l);
+  const dd=l.dodo?dureeDodo(l.dodo)/60:0,habs=V.habs||[],hf=habs.filter(h=>habFait(h,s)).length;
+  z.innerHTML=`<div class="aj-s"><div class="aj-salut"><p class="aj-d"><i class="ph ph-${S.ic}"></i>${cap(n.toLocaleDateString(LOC,{weekday:'long',day:'numeric',month:'long'}))}</p><h2>${S.t}</h2><p class="aj-p">${S.p}</p></div>
+      <button class="pilule plein aj-go" data-h="jour"><i class="ph ph-sun-horizon"></i>${L('Ouvrir ma journée','Open my day')}<i class="ph ph-arrow-right"></i></button></div>
+    <section class="aj-fr verre" data-h="jour" role="button" tabindex="0" aria-label="${L('Ta journée, ouvrir le détail','Your day, open the details')}">
+      <div class="aj-ft"><span><i class="ph ph-clock"></i>${L('Ta journée','Your day')}</span><small>${enCours?L('En ce moment','Right now')+DP+esc(enCours.titre||''):proch?L('Ensuite','Next')+DP+esc(proch.titre||'')+' · '+agFmtH(proch.deb):pl.length?L('Plus rien de prévu aujourd’hui','Nothing else planned today'):L('Rien de prévu aujourd’hui','Nothing planned today')}</small></div>
+      ${ent.length?`<div class="aj-ent">${ent.map(e=>`<span style="--c:${e.c}">${esc(e.titre||'')}</span>`).join('')}</div>`:''}
+      <div class="aj-piste" style="height:${18+nl*30}px"><div class="aj-h">${heures.map(h=>`<span style="left:${pc(h*60)}%">${h<24?agFmtH(h*60):''}</span>`).join('')}</div><div class="aj-z">${blocs}${mn>=deb?`<span class="aj-now" style="left:${pc(mn)}%"></span>`:''}</div></div></section>
+    <div class="aj-cartes">
+      <section class="aj-c verre aj-eau"><div class="aj-ct"><span><i class="ph ph-drop"></i>${L('Eau','Water')}</span><small>${nv} / ${V.eauObj}</small></div>
+        <div class="aj-ev"><svg class="aj-verre" viewBox="0 0 48 62" aria-hidden="true"><defs><clipPath id="aj-cv"><path d="M5 4h38l-4.5 52a4 4 0 0 1-4 3.6h-21a4 4 0 0 1-4-3.6z"/></clipPath><linearGradient id="aj-gv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6e8ff" stop-opacity=".85"/><stop offset="1" stop-color="#93b7ff"/></linearGradient></defs><g clip-path="url(#aj-cv)"><rect class="aj-eaux" x="0" y="${(4+56*(1-Math.min(1,ml/obj))).toFixed(1)}" width="48" height="62" fill="url(#aj-gv)"/></g><path d="M5 4h38l-4.5 52a4 4 0 0 1-4 3.6h-21a4 4 0 0 1-4-3.6z" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.8)" stroke-width="2"/><path d="M11 10l3 40" stroke="rgba(255,255,255,.45)" stroke-width="2" stroke-linecap="round"/></svg><div class="aj-seg">${Array.from({length:V.eauObj},(_,i)=>`<i class="${i<nv?'on':''}"></i>`).join('')}</div></div>
+        <button class="pilule aj-plus" data-h="verre"><i class="ph ph-plus"></i>${L('Un verre','A glass')}</button></section>
+      <section class="aj-c verre aj-med"><div class="aj-ct"><span><i class="ph ph-pill"></i>${L('Médicaments','Medication')}</span><small>${sup.length?`${pris} / ${sup.length}`:''}</small></div>
+        ${sup.length?`<div class="aj-ml">${sup.map(x=>{const pr=l.pris&&l.pris[x.id];return `<button class="${pr?'on':''}" data-h="sup" data-id="${x.id}" aria-pressed="${!!pr}"><span class="ck">${pr?'<i class="ph-bold ph-check"></i>':''}</span><span><b>${esc(x.nom)}</b><small>${pr?L('Pris à ','Taken at ')+agFmtH(hm(pr)):agFmtH(hm(x.heure))}</small></span></button>`}).join('')}</div>`:`<p class="note">${L('Ajoute tes médicaments dans Ma journée.','Add your medication in My day.')}</p>`}</section>
+      <section class="aj-c verre aj-ans"><div class="aj-ct"><span><i class="ph ph-circles-three"></i>${L('Tes anneaux','Your rings')}</span><small>${L('aujourd’hui','today')}</small></div>
+        <div class="aj-ag">${anneau(ml/obj,L('Eau','Water'),`${nv}/${V.eauObj}`,'drop')}${anneau(dd/(V.dodoObj?.[0]||7),L('Sommeil','Sleep'),dd?hmin(dd):'–','moon')}${anneau((l.pages||0)/(V.pagesObj||20),L('Lecture','Reading'),`${l.pages||0} p.`,'book-open')}${anneau(habs.length?hf/habs.length:0,L('Habitudes','Habits'),`${hf}/${habs.length}`,'check-circle')}</div></section>
+    </div>`}
+function majAuj(anim){rendAuj();if(anim&&!REDUIT&&window.gsap){gsap.from('#auj .aj-an .v',{strokeDasharray:'0 100',duration:1.2,ease:'power3.out',stagger:.08});gsap.from('#auj .aj-b',{opacity:0,y:8,duration:.5,stagger:.04,ease:'power2.out'})}}
+{const t=$('#tableau'),barre=t&&t.querySelector('.barre');if(t){const z=document.createElement('section');z.id='auj';z.className='auj';
+  if(barre)barre.insertAdjacentElement('beforebegin',z);else t.prepend(z);t.classList.add('avec-auj');
+  majAuj(false);let vu=false;const io=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!vu){vu=true;majAuj(true)}},{threshold:.2});io.observe(z);
+  setInterval(()=>{if($('#appli').hidden&&!document.hidden)rendAuj()},60000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)rendAuj()});
+  new MutationObserver(()=>{if($('#appli').hidden)majAuj(true)}).observe($('#appli'),{attributes:true,attributeFilter:['hidden']});
+  z.addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(!b)return;const V=vieD(),s=iso(new Date()),a=b.dataset.h;
+    if(a==='jour'){return ouvreJour(new Date())}
+    if(a==='verre'){const l=logJ(s),av=l.eau||0,obj=V.eauObj*V.verre;l.eau=av+V.verre;sauve();rendAuj();etincelles($('#auj [data-h="verre"]'));if(av<obj&&l.eau>=obj)toast(L('Objectif d’eau atteint, bravo','Water goal reached, well done'));return}
+    if(a==='sup'){e.stopPropagation();const l=logJ(s);l.pris=l.pris||{};const id=b.dataset.id;if(l.pris[id])delete l.pris[id];else{const n=new Date();l.pris[id]=`${pad(n.getHours())}:${pad(n.getMinutes())}`}sauve();rendAuj();
+      const nb=$(`#auj [data-h="sup"][data-id="${id}"]`);if(nb&&!REDUIT&&window.gsap)gsap.fromTo(nb,{scale:.94},{scale:1,duration:.5,ease:'back.out(3)'})}});
+  z.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.aj-fr')){e.preventDefault();ouvreJour(new Date())}})}}
 
 /* =========================================================
    8. EXPORT / IMPORT

@@ -4773,6 +4773,15 @@ $('#appli').addEventListener('submit',e=>{const f=e.target.closest('form[data-f]
   if(f.dataset.f==='regle'){V.regles.push(esNouv(t));sauve();majMod('dodo');$('#m-dodo .chk-add input')?.focus()}
   if(f.dataset.f==='achat'){V.courses.achat.push({id:uid('a'),nom:t,i:'shopping-bag',ok:false});sauve();majMod('crs');$('#m-crs .chk-add input')?.focus()}
   if(f.dataset.f==='etape'){const g=V.buts.find(x=>x.id===f.dataset.id);if(!g)return;g.etapes.push({id:uid('t'),t,ok:false});sauve();majBut(g);$(`[data-but-c="${g.id}"] .chk-add input`)?.focus()}});
+/* coller plusieurs lignes dans une liste à cocher : une ligne = un élément */
+$('#appli').addEventListener('paste',e=>{const i=e.target.closest?.('form.chk-add[data-f] input');if(!i)return;
+  const txt=(e.clipboardData||window.clipboardData)?.getData('text')||'';if(!/[\r\n]/.test(txt))return;
+  const a=i.selectionStart??i.value.length,b=i.selectionEnd??i.value.length,tout=i.value.slice(0,a)+txt+i.value.slice(b),ml=i.maxLength>0?i.maxLength:200;
+  const lignes=tout.split(/\r\n|\r|\n|\u2028/).map(l=>l.replace(/^\s*(?:[-–—•·*+▪◦○●■□☐☑☒✓✔➤→>]+|\[[ xX✓]?\]|\(?\d{1,2}[.)])\s*/,'').replace(/\s+/g,' ').trim()).filter(Boolean).map(l=>l.slice(0,ml));
+  if(lignes.length<2)return;e.preventDefault();const f=i.closest('form'),k=f.dataset.f,V=vieD();
+  if(k==='etape'){const g=V.buts.find(x=>x.id===f.dataset.id);if(!g)return;lignes.forEach(t=>g.etapes.push({id:uid('t'),t,ok:false}));sauve();majBut(g);$(`[data-but-c="${g.id}"] .chk-add input`)?.focus()}
+  else if(k==='regle'){lignes.forEach(t=>V.regles.push(esNouv(t)));sauve();majMod('dodo');$('#m-dodo .chk-add input')?.focus()}
+  else if(k==='achat'){lignes.forEach(t=>V.courses.achat.push({id:uid('a'),nom:t,i:'shopping-bag',ok:false}));sauve();majMod('crs');$('#m-crs .chk-add input')?.focus()}});
 $('#appli').addEventListener('change',e=>{if(e.target.id==='dd-c'||e.target.id==='dd-l'){const V=vieD(),l=logJ(),c=$('#dd-c').value,lv=$('#dd-l').value;if(!c||!lv)return;l.dodo={c,l:lv};V.dernLever=lv;sauve();majMod('dodo')}});
 function changeJour(){if(REDUIT||!window.gsap)return rendJour();const g=$('#ap-in .ap-g');gsap.to(g,{opacity:0,x:-12,duration:.16,ease:'power2.in',onComplete:()=>{rendJour();const n=$('#ap-in .ap-g');gsap.fromTo(n,{opacity:0,x:14},{opacity:1,x:0,duration:.4,ease:'power3.out',clearProps:'transform,opacity'})}})}
 
